@@ -1,13 +1,13 @@
 ---
 title: "Changing Dental Insurance Networks? Don't Forget Your Website."
 date: 2026-11-30
-excerpt: "Joining or leaving a dental insurance network? Update your website, booking tools, and patient instructions so patients know what changes, when, and whom to ask."
+excerpt: 'Joining or leaving a dental insurance network? Update your website, booking tools, and patient instructions so patients know what changes, when, and whom to ask.'
 faq:
-  - q: "Should a dental practice list insurance companies on its website?"
-    a: "Yes, if it can keep the information accurate. Identify the specific networks and providers where relevant, rather than implying that every product sold by an insurance company is in network."
-  - q: "When should we update our website after leaving a dental insurance network?"
+  - q: 'Should a dental practice list insurance companies on its website?'
+    a: 'Yes, if it can keep the information accurate. Identify the specific networks and providers where relevant, rather than implying that every product sold by an insurance company is in network.'
+  - q: 'When should we update our website after leaving a dental insurance network?'
     a: "Coordinate the update with the confirmed effective date and the practice's notice obligations. If you announce a future change, distinguish current participation from the future arrangement and check the page again when the change takes effect."
-  - q: "Is accepting dental insurance the same as being in network?"
+  - q: 'Is accepting dental insurance the same as being in network?'
     a: "No. An office may work with a patient's insurance or help submit claims without participating in that plan's network. Explain your actual arrangement and how patients can verify their specific benefits."
 related:
   - dental-practice-new-patient-page

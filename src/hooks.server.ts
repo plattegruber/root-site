@@ -70,6 +70,12 @@ export const handleError: HandleServerError = async ({ error, event, status, mes
 	// Keep SvelteKit's default behaviour of logging the real error; the
 	// client only ever sees `message`.
 	console.error(error);
+	// Only failures on our side become events. Anything under 500 here is
+	// overwhelmingly scanners probing for /.env, /wp-login.php and the like
+	// (tens of thousands a month against a few hundred real pageviews), and
+	// a visitor who lands on a missing page still shows up as a $pageview of
+	// the 404 page from the browser SDK.
+	if (status < 500) return { message, status };
 	await captureServerEvent(event, {
 		event: 'server_error',
 		properties: {

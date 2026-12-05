@@ -36,3 +36,6 @@ apps/**/playwright-report/
 
 # Local Claude Code worktrees
 .claude/worktrees/
+
+# PostHog agent skills installed by `posthog-cli api skill install`
+.agents/

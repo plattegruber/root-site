@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { Prose } from '$lib/components/editorial';
 	import { site } from '$lib/config/site';
+	import { pageUpdated } from '$lib/config/pages';
 	import PageTitle from '../page-title.svelte';
 </script>
 
-<PageTitle title="Terms of use" updated={{ iso: '2026-10-27', display: 'October 27, 2026' }} />
+<PageTitle title="Terms of use" updated={pageUpdated('/dental-website-review/terms')} />
 
 <Prose>
 	<p>

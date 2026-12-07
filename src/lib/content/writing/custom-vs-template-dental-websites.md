@@ -71,7 +71,7 @@ Duda and Wix are template platforms. They're at the top. WordPress is at the bot
 
 The reason isn't that templates are magic. It's that hosted template platforms control the whole stack: they decide the hosting, the image handling, the script loading, and there's no plugin layer for anyone to bolt eleven things onto. A hand-built site can beat all of them, and mine do. But "custom" by itself buys you the ceiling, not the result.
 
-The speed question still matters — Google's own research found that as a page goes from one second to three, the probability of a visitor bouncing rises 32%, and at ten seconds it's up 123%. It matters a great deal. It just isn't decided by whether your site started as a template. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](/writing/why-your-dental-website-loads-too-slowly).
+The speed question still matters — Google's own research found that as a page goes from one second to three, the probability of a visitor bouncing rises 32%, and at ten seconds it's up 123%. It matters a great deal. It just isn't decided by whether your site started as a template. I wrote about what actually makes dental sites slow in [why your dental website is slow](/writing/why-your-dental-website-is-slow).
 
 ## What about duplicate content?
 

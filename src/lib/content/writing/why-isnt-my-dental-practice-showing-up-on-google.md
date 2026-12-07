@@ -96,7 +96,7 @@ There's a nastier variant. If the page is _also_ blocked in robots.txt, Google n
 
 How to check: open Google Search Console, run the URL Inspection tool on your homepage, and look at the Page Indexing report. If you don't have Search Console set up, that's the first thing to fix — it's free and it's the only place Google tells you what it actually thinks of your site.
 
-While you're there: a slow site won't get you removed, but it does hurt. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](/writing/why-your-dental-website-loads-too-slowly).
+While you're there: a slow site won't get you removed, but it does hurt. I wrote about what actually makes dental sites slow in [why your dental website is slow](/writing/why-your-dental-website-is-slow).
 
 ## Reviews: the bar moved in 2026
 

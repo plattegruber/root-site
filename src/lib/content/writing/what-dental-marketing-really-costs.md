@@ -110,7 +110,7 @@ After watching a lot of practices' setups, the same few leaks show up over and o
 
 **Ad spend with no tracking.** Paying $3,000 a month for Google Ads while having no idea which clicks become patients is the most common and most expensive leak. The ads might be working great. They might be funding your competitor's intern's salary. Without call tracking and a "how'd you find us" question, you genuinely cannot tell.
 
-**A website that drags everything down.** This is the quiet one. You can do everything else right and still lose patients because the site they land on is slow, confusing on a phone, or three years out of date. If [half your paid clicks bounce before the page loads](/writing/why-your-dental-website-loads-too-slowly), you're paying full price for half the patients. Fixing the site is usually cheaper than buying more ads to make up the difference.
+**A website that drags everything down.** This is the quiet one. You can do everything else right and still lose patients because the site they land on is slow, confusing on a phone, or three years out of date. If [half your paid clicks bounce before the page loads](/writing/why-your-dental-website-is-slow), you're paying full price for half the patients. Fixing the site is usually cheaper than buying more ads to make up the difference.
 
 **Paying for features you'll never use.** The chatbot. The "AI patient acquisition suite." The 24/7 live-chat widget. If a patient has a question at 2am, [they'll email you](/writing/you-dont-need-a-chatbot) — they don't want to talk to a purple bubble in the corner of your screen. A lot of marketing spend is just features bolted on to justify the invoice.
 

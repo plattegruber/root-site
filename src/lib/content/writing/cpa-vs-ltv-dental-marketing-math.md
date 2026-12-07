@@ -14,6 +14,10 @@ faq:
     a: "There's no ADA benchmark, despite what gets quoted. Consultants generally suggest 3–8% of gross revenue, more for new practices. Against the ADA's average general-practice gross billings of $965,660, that's roughly $29,000–$77,000 a year, or $2,400–$6,400 a month."
   - q: 'Where do dental patient calls actually come from?'
     a: "Overwhelmingly Google. In Patient Prism's 2026 analysis of 5 million attributed calls, 90% came from the Google ecosystem — and Google Business Profile alone drove 54%. Organic search and Google Ads accounted for another 36%. Meta ads and print combined were under 3%."
+related:
+  - what-is-a-new-dental-patient-worth
+  - what-dental-marketing-really-costs
+  - google-business-profile-for-dentists
 ---
 
 Cost per lead is easy to measure and mostly beside the point. The number that decides whether your marketing works is cost per _booked_ patient, and the gap between the two is enormous: across 11.5 million dental phone calls analyzed in 2026, only about 21 of every 100 callers ended up with an appointment. If you're paying $73 a lead and booking a third of them, your real acquisition cost is north of $200 — and that's the number to compare against what a patient is actually worth.
@@ -99,7 +103,7 @@ Why don't they book? The report categorizes 1.16 million lost opportunities:
 - **10.3%** service fit — you don't offer it, or you're out of area
 - **9.3%** connection failed — voicemail, hold, disconnect
 
-That insurance ratio is the one I'd stare at. A third of your lost bookings are financial, and they're overwhelmingly not "you're too expensive." They're "I couldn't work out whether you take my plan." That is a content problem, and it's fixable for free.
+That insurance ratio is the one I'd stare at. A third of your lost bookings are financial, and they're overwhelmingly not "you're too expensive." They're "I couldn't work out whether you take my plan." That is a content problem, and it's fixable for free: [what to put on your new patient page](/writing/dental-practice-new-patient-page) covers the insurance wording.
 
 > If you want to know what your own version of this funnel looks like, the [free website review](/#contact) covers the parts I can see from outside — whether your insurance list is findable, whether your phone number works on mobile, where your calls are likely coming from. Plain list, no pitch.
 
@@ -119,11 +123,11 @@ Here's the fact that doesn't help me sell websites.
 
 Of 5 million attributed patient calls in that same report, **90% came from the Google ecosystem — and Google Business Profile alone drove 54%.** Organic search and Google Ads together accounted for another 36%. Meta ads and print media combined came to under 3%.
 
-More than half of a practice's inbound demand arrives through a free Google listing. Not through your website. I build websites for a living and I think you should hear that plainly, because the conclusion it points to is the right one: **your Google Business Profile generates the calls, and your website's job is to not lose them.**
+More than half of a practice's inbound demand arrives through a free Google listing, which is why I wrote a [complete Google Business Profile guide for dentists](/writing/google-business-profile-for-dentists). Not through your website. I build websites for a living and I think you should hear that plainly, because the conclusion it points to is the right one: **your Google Business Profile generates the calls, and your website's job is to not lose them.**
 
 That's not an argument against having a good site. It's an argument about what the site is _for_. Roughly 45% of lost bookings in that dataset were financial-barrier or service-fit — insurance confusion and "do you even do this, are you even near me." Both of those are answered by pages on your website. A site that states your insurance list plainly and says where you are and what you do is attacking the largest addressable category of lost bookings in the data. A site that looks lovely and says "we accept most major insurance plans" is not.
 
-The fuller version of that argument is in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
+The fuller version of that argument is in [where new patients actually come from](/writing/how-dental-practices-get-found-online).
 
 <!-- PLACEHOLDER: simple funnel graphic of the 100 calls → 21 booked → 0.7 recovered figures -->
 

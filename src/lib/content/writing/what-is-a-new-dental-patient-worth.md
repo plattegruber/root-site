@@ -14,11 +14,15 @@ faq:
     a: "The widely-quoted 5.88 years isn't a measurement — it's 1 divided by a 17% annual attrition rate. Nobody tracked patients for 5.88 years. Any lifetime value assuming ten or twenty years of tenure is quietly assuming retention only the top decile of practices achieves."
   - q: 'Why do dental marketing companies quote such high lifetime values?'
     a: "Because lifetime value is the denominator in their return-on-investment pitch. A bigger LTV makes any marketing spend look justified. The figures circulating without sources — $10,000, $12,000, $15,000 per patient — require patient tenure and annual spend well above what the ADA's own research finds."
+related:
+  - cpa-vs-ltv-dental-marketing-math
+  - what-dental-marketing-really-costs
+  - how-much-does-a-dental-website-cost
 ---
 
 Less than you've been told, and the gap isn't small. The figure most dental marketing runs on is about $4,220 for a new patient, and it comes from a single 2017 article. That number is gross production — what you bill, before write-offs and before your 60% overhead — and it was calculated as a practice-wide ratio, not by following individual patients for a year. A defensible figure for a general practice is roughly **$500–$800 a year in production**, over about **five to six years**, which after overhead leaves somewhere around **$1,200–$2,000** you actually keep.
 
-That's still a real number worth marketing for. It's just about a quarter of what the pitch decks say.
+That's still a real number worth marketing for. It's just about a quarter of what the pitch decks say. (For the budget side of the same equation, see [what dental marketing really costs](/writing/what-dental-marketing-really-costs).)
 
 ## TL;DR
 
@@ -114,7 +118,7 @@ Three things follow, and none of them are "so don't market."
 
 **Notice that retention is cheaper than acquisition.** The average practice has 46% of its active patients with nothing on the books. Fixing that is free relative to buying new patients, and it moves the same number.
 
-And the honest self-interested note: at roughly $1,200–$2,000 of contribution per patient, a website costing $249 a month — $2,988 a year — pays for itself if it brings in two or three patients a year. I'd rather you do that math with the real figure than a flattering one. If it doesn't work out, don't buy the website.
+And the honest self-interested note: at roughly $1,200–$2,000 of contribution per patient, a website costing [$249 a month](/writing/what-root-costs) — $2,988 a year — pays for itself if it brings in two or three patients a year. I'd rather you do that math with the real figure than a flattering one. If it doesn't work out, don't buy the website.
 
 If you want help figuring out where your patients are actually coming from, [get in touch](/#contact). No pressure either way.
 

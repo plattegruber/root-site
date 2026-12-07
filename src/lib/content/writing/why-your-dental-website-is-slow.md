@@ -14,6 +14,10 @@ faq:
     a: "Because the weight is in what you can't see. A template with dozens of plugins, full-resolution photos that were never resized, a chat widget, a review widget, a tracking script for every vendor you've ever worked with, and a shared server a thousand miles from your patients. None of that shows on the page. All of it loads before the page becomes usable."
   - q: 'Can I make my dental website faster without rebuilding it?'
     a: "Often, partly. Compressing images and removing widgets and scripts you don't use can cut load time noticeably, and any vendor should be willing to do both. Moving off cheap shared hosting helps more. But if the site runs on a heavy template with a page builder, there's a floor you can't get under without rebuilding, because the slowness is the platform."
+related:
+  - custom-vs-template-dental-websites
+  - webflow-vs-wordpress-for-dental-practices
+  - how-to-tell-if-your-dental-website-is-doing-its-job
 ---
 
 It's 9:40 on a Tuesday night. Someone in your town has a molar that's been aching since lunch and has finally decided it isn't going away. They're on the couch with their phone, searching for a dentist who takes their insurance.
@@ -86,15 +90,15 @@ In rough order of effort:
 - **Remove what you don't use.** Every widget and tracking script you're not actively looking at. This alone often takes seconds off. Any vendor can do it in an afternoon.
 - **Compress the images.** Every photo on the site should be resized to the dimensions it's shown at and saved in a modern format. Also an afternoon of work.
 - **Get off bargain hosting.** Move the site somewhere that serves it from locations near your patients. This is a small monthly cost, not a project.
-- **If it's still slow, it's the platform.** A heavy template with a page builder has a floor. You can trim it, but you can't make it fast, because the weight is the tool it was built with. At that point the honest answer is a rebuild.
+- **If it's still slow, it's the platform.** A heavy template with a page builder has a floor. You can trim it, but you can't make it fast, because the weight is the tool it was built with. At that point the honest answer is a rebuild. (Template platforms are not the villain here; [custom vs template](/writing/custom-vs-template-dental-websites) has the field data.)
 
-If you're working with a vendor, you can hand them this list. Ask them what your LCP is on mobile. If they don't know, that's your answer about whether anyone has been paying attention.
+If you're working with a vendor, you can hand them this list. Ask them what your LCP is on mobile. If they don't know, that's your answer about whether anyone has been paying attention. If the answer is a rebuild, the [dental website design guide](/writing/dental-website-design-complete-guide) covers how to ask for evidence of speed in a proposal.
 
 ## Where root stands on this
 
 I build dental sites by hand, without a page builder, and host them on infrastructure that serves pages from close to your patients. Speed isn't a feature I add; it's what falls out of not adding the other stuff. Every site I build loads its main content in about a second on a phone, and I check, because it's the one thing on this list that a patient with a toothache actually feels.
 
-> Want to know what yours is doing? Send me your website address and I'll run it, tell you exactly what's in the wait, and what I'd fix first. [Get in touch](/#contact). No pitch attached, and you can take the list to your current vendor.
+> Want to know what yours is doing? Send me your website address and I'll run it, tell you exactly what's in the wait, and what I'd fix first. [Get in touch](/#contact). Or run the free [Dental Website Review](/dental-website-review) in ChatGPT for a first pass. No pitch attached, and you can take the list to your current vendor.
 
 ## Sources
 

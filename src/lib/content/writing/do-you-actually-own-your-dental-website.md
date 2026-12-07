@@ -13,6 +13,10 @@ faq:
     a: "They shouldn't, and courts have taken a dim view of it. In DSPT International v. Nahum the Ninth Circuit held it is bad faith to hold a domain name for ransom, and affirmed $152,000 in damages — noting it didn't matter whether the money was actually owed. Separately, ICANN's Transfer Policy says a registrar must not withhold an auth code solely because of a payment dispute."
   - q: 'What should I ask a dental website vendor before signing?'
     a: "Three questions cover most of it: whose registrar account is the domain in, does the contract contain a present assignment of copyright rather than only work-for-hire language, and what exactly do I take with me if I leave — domain, content, design, code, working files, photos? Then read the auto-renewal clause. The ADA recommends having your attorney review any website contract, and that's good advice."
+related:
+  - changing-dental-website-companies
+  - custom-vs-template-dental-websites
+  - how-much-does-a-dental-website-cost
 ---
 
 Probably not all of it. "Owning your website" is really five separate things — the domain, the content, the design and code, the accounts, and the data — and most practices own two of them without realizing the other three belong to someone else. The good news is that checking takes about twenty minutes, and US copyright law is more on your side than most vendor contracts imply.
@@ -49,7 +53,7 @@ Practices tend to think of the website as one object. It isn't. Here's what actu
 
 You can own the domain and the words and still have nothing you can take anywhere. That's the situation most template-platform practices are in, and I wrote about how that plays out in [custom vs template dental websites](/writing/custom-vs-template-dental-websites).
 
-The ADA is blunt about it, and worth quoting because it's the ADA saying it rather than a vendor: make sure you own your website, including everything from the domain name to the content and the code. Some practices that moved to a new vendor have had to start from scratch.
+The ADA is blunt about it, and worth quoting because it's the ADA saying it rather than a vendor: make sure you own your website, including everything from the domain name to the content and the code. Some practices that moved to a new vendor have had to start from scratch. The ownership table in my [dental website design guide](/writing/dental-website-design-complete-guide) is the version to put in a proposal.
 
 ## The domain: who is actually on it?
 
@@ -87,13 +91,13 @@ Another states that the client retains ownership of its domain name, but that th
 
 Neither of these is a scandal, and I want to be fair: publishing your terms is the honest thing to do, and both firms did. The point is what the terms reveal about the category. **"You own your website" and "you own your domain" are narrow statements.** A practice can own the domain and the words while owning none of the design, code, photos, video, ad creative, or working files.
 
-One pattern worth learning to spot: ownership granted in one clause and carved back in another. If §3 says you own the deliverables and §24 says title remains with the vendor, that's exactly what a lawyer is for.
+One pattern worth learning to spot: ownership granted in one clause and carved back in another. If §3 says you own the deliverables and §24 says title remains with the vendor, that's exactly what a lawyer is for. The pricing side of those same contracts — auto-renewals, per-edit fees, what leaving costs — is in [how much does a dental website cost](/writing/how-much-does-a-dental-website-cost).
 
 **Stock photos are their own trap.** Shutterstock's Standard and Enhanced licenses are not transferable to another party — the license belongs to whoever bought it, which is usually the vendor. Reusing those images on a new site isn't automatically covered.
 
 ## If you're leaving, do it in this order
 
-The sequencing genuinely matters and almost nobody mentions it.
+The sequencing genuinely matters and almost nobody mentions it. (The launch-day side of a move, email and redirects included, is in [changing dental website companies](/writing/changing-dental-website-companies).)
 
 ICANN's Transfer Policy imposes a **60-day inter-registrar transfer lock following a Change of Registrant** — a material change to the registrant's name, organization, or email. The policy itself advises registrars to tell you that if your goal is to move to a different registrar, you should **request the inter-registrar transfer first, and change the registrant afterward**, to avoid triggering the lock.
 

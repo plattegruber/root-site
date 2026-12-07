@@ -16,6 +16,10 @@ faq:
   - q: 'Is the guide really free?'
     a: 'Yes. Type your email on this page and the 21-page PDF arrives as an attachment, with a short note. There is no list and no follow-up sequence. If you want a second pair of eyes, you can reply with your website address and get three findings back within two business days, also free.'
 pillar: true
+related:
+  - when-a-new-dentist-joins-your-practice
+  - dental-insurance-network-change-website-checklist
+  - moving-your-dental-practice-online-checklist
 ---
 
 <script>
@@ -110,7 +114,7 @@ If you want to go deeper on that last one, I've written separately about [what b
 
 The third question is where most website reviews stop short. A click isn't the whole journey. The patient needs to know what happened. The office needs to receive the request. And whoever maintains the site should be able to show that both were checked.
 
-This is the part of the guide written for the conversation with your website provider, and it's built around questions whose answers you can evaluate without being technical.
+This is the part of the guide written for the conversation with your website provider, and it's built around questions whose answers you can evaluate without being technical. If that conversation turns into a rebuild, the [dental website design guide](/writing/dental-website-design-complete-guide) covers how to scope and compare proposals.
 
 **"How is the site performing on phones?"** A useful answer is dated reports for the homepage and the booking entry page, on mobile and desktop, that say which numbers are real-user data and which are lab tests, and name the first improvement. Google's thresholds for a good experience are public: main content in 2.5 seconds or less, interactions responding in 200 milliseconds, and a layout that doesn't jump. If your provider can't show you those numbers, that's an answer too. (I've written about [why dental websites end up slow](/writing/why-your-dental-website-is-slow) if you want the background.)
 
@@ -134,6 +138,8 @@ You'll find more than one problem. Everybody does. The guide's rule for choosing
 
 Choose one. Make the change. Repeat the same patient task after it's made. Then, and only then, pick the next one.
 
+The same test applies whenever the practice changes. I keep short checklists for the common cases: [a new dentist joining](/writing/when-a-new-dentist-joins-your-practice), [holiday hours](/writing/dental-practice-holiday-hours-checklist), [changing insurance networks](/writing/dental-insurance-network-change-website-checklist), and [moving the office](/writing/moving-your-dental-practice-online-checklist).
+
 ## The worksheet
 
 The last pages of the guide are a worksheet, and a filled-in copy showing the Stillwater call-link finding in the same fields: the page address, the date and device, the patient's question, what I tried, what happened, what should happen, the evidence, who's responsible, and the result after checking again.
@@ -148,4 +154,4 @@ That's the method. The guide has all of it in one printable file: the five check
 
 <GuideForm placement="post" card />
 
-If you'd rather have a second pair of eyes, reply to the email that arrives with your website address. I'll go through the public patient journey myself and send you three findings with screenshots within two business days: what's working, what's getting in the way, and what I'd change first. No charge, no obligation. Use it with your current provider, or [talk to me](/#contact) about taking care of the website.
+If you'd rather run the checks in ChatGPT, the free [Dental Website Review](/dental-website-review) app walks your site as eight kinds of patient. If you'd rather have a second pair of eyes, reply to the email that arrives with your website address. I'll go through the public patient journey myself and send you three findings with screenshots within two business days: what's working, what's getting in the way, and what I'd change first. No charge, no obligation. Use it with your current provider, or [talk to me](/#contact) about taking care of the website.

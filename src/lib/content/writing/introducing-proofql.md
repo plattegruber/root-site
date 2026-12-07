@@ -4,6 +4,10 @@ date: 2026-10-27
 excerpt: I built a tool to make my dental clients’ websites better. Then I realized it shouldn’t be just for them.
 image: /writing/proofql.png
 imageAlt: A list of generic five-star reviews, with one specific one surfaced in large type — “I’ve always hated going to the dentist, but they explained everything and never made me feel rushed” — for the search “nervous about a root canal”.
+related:
+  - google-business-profile-for-dentists
+  - will-chatgpt-and-gemini-send-you-patients
+  - how-to-tell-if-your-dental-website-is-doing-its-job
 ---
 
 _I built a tool to make my dental clients’ websites better. Then I realized it shouldn’t be just for them._
@@ -74,7 +78,7 @@ My job is to make those websites genuinely useful, not just attractive.
 
 And I kept coming back to reviews.
 
-Dental practices work hard to earn them. Patients take time out of their day to write them. Some of those reviews contain incredibly specific, helpful things that a new patient would love to know.
+Dental practices work hard to earn them (asking for reviews without steering the answer is covered in the [Google Business Profile guide](/writing/google-business-profile-for-dentists)). Patients take time out of their day to write them. Some of those reviews contain incredibly specific, helpful things that a new patient would love to know.
 
 Then we take all that valuable information and put five generic testimonials on the homepage.
 

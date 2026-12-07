@@ -9,6 +9,10 @@ faq:
     a: 'Yes, if the list is accurate and someone keeps it updated. Name actual network participation rather than making a broad promise about “all plans.” Patients should still confirm their specific benefits with the office and insurer.'
   - q: 'Should new-patient forms live on the website?'
     a: "The website can explain how to complete them and link to your practice's approved secure intake tool. The clinical history itself shouldn't be collected through an ordinary marketing contact form."
+related:
+  - how-to-tell-if-your-dental-website-is-doing-its-job
+  - dental-insurance-network-change-website-checklist
+  - when-a-new-dentist-joins-your-practice
 ---
 
 Someone finds your practice on Google. They like the photos. They see that you’re close to home. They tap “New Patients,” and the page says something about compassionate care and treating everyone like family.
@@ -55,7 +59,7 @@ A couple of specific sentences are more helpful than a page of “personalized, 
 
 “Most major insurance accepted” is one of those phrases that looks helpful but creates another phone call.
 
-If you’re in-network with specific plans, keep the list current and name them accurately. Don’t assume that working with one insurer means you participate in every plan it sells. Let people know that your team can help check their particular coverage, and avoid guaranteeing what an insurer will pay.
+If you’re in-network with specific plans, keep the list current and name them accurately. When that participation changes, the [insurance network change checklist](/writing/dental-insurance-network-change-website-checklist) covers every place the old answer hides. Don’t assume that working with one insurer means you participate in every plan it sells. Let people know that your team can help check their particular coverage, and avoid guaranteeing what an insurer will pay.
 
 For patients without insurance, say how to ask about self-pay pricing. If you offer a membership plan or payment options, link to the real terms. If you publish a new-patient price, be clear about what’s included and what could be separate.
 
@@ -77,7 +81,7 @@ Your address should be written out, not hidden inside a map. Include the suite n
 
 If the office has an accessible entrance, explain where it is. If someone should enter through a different door after a certain hour, say that too.
 
-Then check the hours against your Google Business Profile. A website that says you open at 7:00 while Google says 8:00 creates uncertainty before the patient gets to the chair.
+Then check the hours against your [Google Business Profile](/writing/google-business-profile-for-dentists). A website that says you open at 7:00 while Google says 8:00 creates uncertainty before the patient gets to the chair.
 
 None of this is exciting web design. It's the information a first-time visitor needs.
 
@@ -108,11 +112,11 @@ The things I'd leave off: generic stock photography, a long mission statement, o
 
 Ask whoever answers your phone a simple question: _What are the five things new patients ask us most often?_
 
-Open the new patient page on a phone. Can you find honest answers to those five questions in under a minute?
+Open the new patient page on a phone. Can you find honest answers to those five questions in under a minute? That's the same test as [how to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), applied to one page.
 
 If not, those are your next five website edits. You don't need a marketing campaign to make them. You don't necessarily need a new website, either.
 
-Then make somebody responsible for keeping the answers current. Insurance participation changes. Hours change. Forms change. A new dentist joins. The best page in the world is no help when the details are from last year.
+Then make somebody responsible for keeping the answers current. Insurance participation changes. Hours change. Forms change. [A new dentist joins](/writing/when-a-new-dentist-joins-your-practice). The best page in the world is no help when the details are from last year.
 
 That ongoing part is easy to underestimate. The page only earns its keep as long as it's right.
 

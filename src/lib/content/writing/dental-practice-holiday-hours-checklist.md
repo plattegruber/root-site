@@ -10,9 +10,9 @@ faq:
   - q: 'What should our website say about after-hours care?'
     a: 'Publish the contact instructions your practice has approved and can actually support. Explain whether messages are monitored, who the instructions apply to, and what patients should do next. Do not imply continuous coverage unless it exists.'
 related:
-  - google-business-profile-for-dentists
-  - dental-practice-new-patient-page
-  - how-to-tell-if-your-dental-website-is-doing-its-job
+  - when-a-new-dentist-joins-your-practice
+  - moving-your-dental-practice-online-checklist
+  - dental-insurance-network-change-website-checklist
 ---
 
 Your front desk knows the office is closing early before Thanksgiving. The sign on the door says so. Your website still says you're open until five, Google shows the usual hours, and the appointment form promises a reply within one business day.
@@ -103,6 +103,6 @@ Put a reopening check on one person's calendar, with a backup if they're away.
 
 Remove the expired website notice, restore the routine voicemail greeting, check booking availability, and confirm the public Google listing matches the reopened office. Review any response-time wording changed for the break. Make sure someone owns the accumulated requests.
 
-Then repeat the patient's journey: find the hours, tap the number, and follow the appointment link. That's a smaller version of the [dental website check](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), and it's what tells you the job is finished.
+Then repeat the patient's journey: find the hours, tap the number, and follow the appointment link. That's a smaller version of the [dental website check](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), and it's what tells you the job is finished. The same pattern — agree the facts, update every system, test as a patient — applies when [a new dentist joins](/writing/when-a-new-dentist-joins-your-practice) or [the practice moves](/writing/moving-your-dental-practice-online-checklist).
 
 If you would like a second look at the patient-facing parts of your site, [send root. your website address](/#contact). No obligation.

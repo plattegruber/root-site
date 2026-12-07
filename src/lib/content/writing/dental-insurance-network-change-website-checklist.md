@@ -106,7 +106,7 @@ Start with the insurance page, then check:
 - The homepage and any insurance-company logos.
 - The New Patients page and frequently asked questions.
 - Service pages that mention particular plans.
-- Dentist biographies if network participation differs by provider.
+- Dentist biographies if network participation differs by provider (see [when a new dentist joins](/writing/when-a-new-dentist-joins-your-practice)).
 - Downloadable welcome packets and payment-policy documents.
 - The appointment system, including insurance dropdowns and instructions.
 - Automated appointment messages that refer to insurance or payment.
@@ -148,7 +148,7 @@ If the website says the practice is no longer in network but a receptionist says
 
 Make the distinction clear. Explain whether the office participates in the network, whether it will see patients covered by that plan, and what it can help those patients verify.
 
-Also ask whoever handles payer relationships to check the insurer's public provider directory and report any incorrect listing through the appropriate channel. Updating your website won't automatically update someone else's directory.
+Also ask whoever handles payer relationships to check the insurer's public provider directory and report any incorrect listing through the appropriate channel. Updating your website won't automatically update someone else's directory. If your Google Business Profile shows insurance information, check it too; the [Google Business Profile guide](/writing/google-business-profile-for-dentists) covers that field.
 
 ## 7. Run three patient checks when the change goes live
 
@@ -162,7 +162,7 @@ Pick up your phone and try the website as three different people:
 
 Follow the booking and call links, too. Stop before submitting a real request. Don't put insurance identifiers, health history, or other private patient details into ordinary contact forms; use the practice's approved process for those conversations.
 
-Write down the page, the problem, the approved correction, and the date you checked it. A page that someone remembers editing is not the same as a page someone has verified.
+Write down the page, the problem, the approved correction, and the date you checked it. A page that someone remembers editing is not the same as a page someone has verified. That's the worksheet from [how to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job).
 
 ## Your website should change when your practice changes
 

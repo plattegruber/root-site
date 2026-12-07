@@ -2,6 +2,10 @@
 title: You don’t need a chatbot
 date: 2026-02-18
 excerpt: If a patient has a question at 2am, they’ll email you. They don’t want to talk to a purple bubble in the corner of your screen.
+related:
+  - will-chatgpt-and-gemini-send-you-patients
+  - dental-practice-new-patient-page
+  - how-to-tell-if-your-dental-website-is-doing-its-job
 ---
 
 A vendor will call you and explain that 70% of website visitors don’t
@@ -19,8 +23,8 @@ type, “Do you take Delta Dental PPO?” The chatbot is going to say,
 The patient is going to close the tab and search “dentist near me”
 again.
 
-The thing the chatbot is replacing isn’t a missed lead. It’s a clear
-page with your insurance list on it, and a phone number that connects
+The thing the chatbot is replacing isn’t a missed lead. It’s a [clear
+page with your insurance list on it](/writing/dental-practice-new-patient-page), and a phone number that connects
 to a person. Both of those are free. Neither of them lies.
 
 If you want to capture after-hours questions, put a contact form on
@@ -32,3 +36,7 @@ fine.
 The patients who want immediate answers are calling someone else
 already. A chatbot doesn’t solve that. A person answering the phone
 does.
+
+The AI that does matter for a practice is the kind patients use to
+find you, not a widget on your site. That one is covered in [will
+ChatGPT and Gemini send you patients?](/writing/will-chatgpt-and-gemini-send-you-patients)

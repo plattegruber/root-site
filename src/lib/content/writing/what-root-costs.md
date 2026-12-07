@@ -18,6 +18,10 @@ faq:
     a: "You email me and stop paying. The domain is already in your account under your name. I hand over the files and help move things wherever you're going. There's no notice period, no termination fee, and nothing you owe for the remainder of a term, because there isn't a term."
   - q: 'What is not included in the $249?'
     a: "Paid advertising and the ad spend behind it, professional photography, video production, and printed materials. Replying to your Google reviews also stays with you — they land better in your voice — though I'll show you how. I'll advise on all of it, but I don't run ad campaigns and I'd be suspicious of a web person who did both."
+related:
+  - how-much-does-a-dental-website-cost
+  - what-dental-marketing-really-costs
+  - why-i-only-build-websites-for-dental-practices
 ---
 
 $249 a month covers the build, the hosting, the security, every edit you ever ask for, the upkeep of your Google Business Profile, and articles for the site if you want them. No setup fee, no contract, no per-page charges. You can cancel any month and take the site with you.
@@ -63,7 +67,7 @@ I'd rather just say it's labor. The website and the Google listing together are 
 
 ## Why flat, and why no setup fee
 
-Most dental website companies charge $2,000 to $4,000 up front and then $89 to $300 a month. There's a logic to it — the build is the expensive part, so you charge for the build.
+Most dental website companies charge $2,000 to $4,000 up front and then $89 to $300 a month; [how much does a dental website cost](/writing/how-much-does-a-dental-website-cost) has the published prices behind that range. There's a logic to it — the build is the expensive part, so you charge for the build.
 
 The problem is what it does to the relationship afterward. Once you've paid four thousand dollars, you are going to stay, because leaving means writing off four thousand dollars. The vendor knows this. It's why edit requests start taking a week around month eighteen.
 
@@ -106,7 +110,7 @@ Being straight about the boundaries, because a list of everything included isn't
 - **Print work.** Not my thing.
 - **Replying to your reviews.** I keep the Google Business Profile accurate, complete, and current, and I'll show you how to answer reviews well. But the replies themselves are yours, because they work better when they sound like you.
 
-On that last point, one fact I think you should hear from the person selling you a website: analysis of five million attributed dental patient calls found that **54% came from Google Business Profile alone**. More than the website, the ads, and everything else combined. Your free Google listing generates the calls. That's why the listing is part of the service and not an add-on: the website's job is to not lose the patients the listing sends, and both have to be right for either to work.
+On that last point, one fact I think you should hear from the person selling you a website: analysis of five million attributed dental patient calls found that **54% came from Google Business Profile alone**. More than the website, the ads, and everything else combined. Your free Google listing generates the calls; [the Google Business Profile guide](/writing/google-business-profile-for-dentists) covers keeping it right. That's why the listing is part of the service and not an add-on: the website's job is to not lose the patients the listing sends, and both have to be right for either to work.
 
 That's the honest scope of what I'm selling. It's a real job and it matters, but it isn't the whole of getting patients, and I'd be suspicious of anyone who told you it was. The fuller picture is in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
 
@@ -117,7 +121,7 @@ That's the honest scope of what I'm selling. It's a real job and it matters, but
 - **Anyone who wants a big agency's process.** There are no account managers, no strategy decks, no quarterly reviews. There's me and an email address. Some people want the process, and that's a legitimate thing to want.
 - **Practices needing complex integrations.** If you need deep custom work with your practice management software, you may need a developer on retainer rather than a flat monthly.
 
-If you own and run your own practice and your website is a thing you'd like handled rather than a project you want to run, that's who this is built for. [What dental marketing really costs](/writing/what-dental-marketing-really-costs) puts the $249 in context against everything else you might spend on.
+If you own and run your own practice and your website is a thing you'd like handled rather than a project you want to run, that's who this is built for ([why I only build websites for dental practices](/writing/why-i-only-build-websites-for-dental-practices) explains the focus). [What dental marketing really costs](/writing/what-dental-marketing-really-costs) puts the $249 in context against everything else you might spend on.
 
 Happy to walk you through it if you're curious. [Get in touch](/#contact) — no pressure either way.
 

@@ -14,6 +14,10 @@ faq:
     a: "Webflow restructured its plans in May 2026. A single dental site needs a Basic site plan at $15/month billed yearly ($180/year) or Premium at $25/month ($300/year) if you want the CMS. Code export requires a paid Workspace plan on top, starting at $19/month. That's platform cost only — design and maintenance are separate."
   - q: 'Can I move my site off Webflow or WordPress later?'
     a: "WordPress exports cleanly — you own the database and files and can move to any host. The caveat is that page-builder layouts often don't survive the move, so your content is portable even when your design isn't. Webflow's code export gives you static HTML, CSS and JS, but is widely documented to exclude CMS content, forms, site search, and password protection, so you get a front-end snapshot rather than a working site."
+related:
+  - custom-vs-template-dental-websites
+  - do-you-actually-own-your-dental-website
+  - why-your-dental-website-is-slow
 ---
 
 For most dental practices this turns out to be the wrong question, because roughly 70% of dentist websites run on neither platform — they're on closed vendor systems like ProSites, Officite, or PBHS, where the real issue isn't Webflow versus WordPress but whether you can export anything at all. If you genuinely are choosing between the two: Webflow performs better in the field and requires no maintenance, WordPress gives you software you own outright and can take anywhere, and neither will sign a HIPAA business associate agreement.
@@ -92,9 +96,9 @@ Webflow genuinely beats WordPress here, by 23 points. That's real and I won't ta
 
 Three honest qualifications, though:
 
-**Next.js — a hand-coded JavaScript framework — is dead last at 35%.** Worse than WordPress. If you take nothing else from this post, take that: hand-built does not mean fast. It buys you the ceiling, not the result. Anyone selling you custom development on speed grounds should have to explain that number.
+**Next.js — a hand-coded JavaScript framework — is dead last at 35%.** Worse than WordPress. If you take nothing else from this post, take that: hand-built does not mean fast. It buys you the ceiling, not the result. Anyone selling you custom development on speed grounds should have to explain that number. I made the longer version of that argument in [custom vs template dental websites](/writing/custom-vs-template-dental-websites).
 
-**Webflow's pages aren't actually lighter.** Median page weight is 3 MB on Webflow and 3 MB on WordPress — both above the 2 MB web-wide median. Webflow's advantage is delivery, not restraint.
+**Webflow's pages aren't actually lighter.** Median page weight is 3 MB on Webflow and 3 MB on WordPress — both above the 2 MB web-wide median. Webflow's advantage is delivery, not restraint. (What that weight is made of, and how to check your own site in two minutes, is in [why your dental website is slow](/writing/why-your-dental-website-is-slow).)
 
 **Selection bias is doing some work.** Webflow's 61,832 origins skew toward design-led companies who paid someone competent. WordPress's 2.8 million includes every abandoned site on the internet. Half of WordPress sites already pass. "WordPress is slow" is wrong as stated; "WordPress is slower on average, mostly because of what gets bolted onto it" is right.
 
@@ -156,7 +160,7 @@ For a small dental site that's mostly static pages plus one contact form, that e
 
 **Consider a hand-built static site if** what you want is the smallest possible attack surface — no database, no PHP, no admin login, no plugin layer, so the entire 91%-of-vulnerabilities category structurally doesn't apply. That's what I build, and the honest framing is "there's nothing there to patch," not "it can't be hacked." And per that Next.js number: hand-built earns you speed, it doesn't inherit it.
 
-Whichever you pick, the things that actually get you patients are the same, and they're covered in [how dental practices get found online](/writing/how-dental-practices-get-found-online). The platform is a smaller decision than it feels like while you're making it.
+Whichever you pick, the things that actually get you patients are the same, and they're covered in [the dental SEO guide](/writing/how-dental-practices-get-found-online). The platform is a smaller decision than it feels like while you're making it. What to decide instead is in the [dental website design guide](/writing/dental-website-design-complete-guide).
 
 If you want an outside opinion on what you're currently running, [get in touch](/#contact). No pressure either way.
 

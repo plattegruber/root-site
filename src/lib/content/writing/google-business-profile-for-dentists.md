@@ -18,9 +18,9 @@ pillar: true
 image: /writing/google-business-profile-for-dentists.png
 imageAlt: 'Typographic card for Google Business Profile for Dentists: The Complete Guide, in serif type on cream.'
 related:
-  - dental-practice-new-patient-page
   - why-isnt-my-dental-practice-showing-up-on-google
-  - how-to-tell-if-your-dental-website-is-doing-its-job
+  - dental-practice-holiday-hours-checklist
+  - moving-your-dental-practice-online-checklist
 ---
 
 A patient finds your practice on Google. Before they open your website, they may check whether you're open, look at the entrance, read a few reviews, and tap the phone number.
@@ -29,7 +29,7 @@ Every one of those details can help them take the next step. Every one can also 
 
 That's the job of your Google Business Profile: help the right person find the practice, understand enough to choose it, and reach your team.
 
-This guide covers the whole job for an independent dental practice, from finding the right listing and securing access to handling reviews, checking appointments, and keeping the information accurate. If you already have a profile, use it as an audit. You don't need to start over.
+This guide covers the whole job for an independent dental practice, from finding the right listing and securing access to handling reviews, checking appointments, and keeping the information accurate. It is the detailed companion to the broader guide to [how patients find a dental practice online](/writing/how-dental-practices-get-found-online). If you already have a profile, use it as an audit. You don't need to start over.
 
 ## Check the essentials first
 
@@ -113,7 +113,7 @@ Before requesting a merge or removal, identify the entity each listing represent
 
 ### What to record when an associate joins or leaves
 
-Keep a small inventory: profile name and link, practice or practitioner, current location, account access, and who is responsible for updates.
+Keep a small inventory: profile name and link, practice or practitioner, current location, account access, and who is responsible for updates. The website side of that change is covered in [when a new dentist joins your practice](/writing/when-a-new-dentist-joins-your-practice).
 
 When an associate leaves, work with the dentist to establish what needs correcting on their profile and on the practice's. Do not rename a departing dentist's profile after the replacement or assume its reviews belong to the practice. If the history is unclear, resolve it with Google support before making irreversible changes.
 
@@ -173,7 +173,7 @@ A correct number that leads to an obsolete greeting is still unfinished work.
 
 ### Hours
 
-Set the ordinary weekly schedule and use special hours for holiday exceptions or short changes. Google provides [separate controls for those situations](https://support.google.com/business/answer/15300403?hl=en).
+Set the ordinary weekly schedule and use special hours for holiday exceptions or short changes. Google provides [separate controls for those situations](https://support.google.com/business/answer/15300403?hl=en). Before a closure, the [holiday hours checklist](/writing/dental-practice-holiday-hours-checklist) walks through Google, the website, the voicemail, and the appointment form together.
 
 Don't present the office as open 24 hours simply because someone can leave a voicemail overnight. Explain the after-hours contact process separately.
 
@@ -221,7 +221,7 @@ Complete the attributes offered to your profile accurately, particularly informa
 
 Insurance needs a little care. Google has [offered insurance-network information for US healthcare providers](https://blog.google/products-and-platforms/products/search/making-healthcare-options-more-accessible-search/), but that does not establish that every dental profile has the same controls today.
 
-If Google displays insurance information for your practice, check it. If your profile offers an Insurance editor, keep it current. Either way, keep an accurate explanation on your own website and give patients a way to confirm their specific plan.
+If Google displays insurance information for your practice, check it. If your profile offers an Insurance editor, keep it current. When your network participation changes, work through the [insurance network change checklist](/writing/dental-insurance-network-change-website-checklist) so the profile, the website, and the front desk say the same thing. Either way, keep an accurate explanation on your own website and give patients a way to confirm their specific plan.
 
 For the wording, separate being in-network with a plan from helping someone submit an out-of-network claim. Our guide to a [dental practice's new patient page](/writing/dental-practice-new-patient-page) covers those distinctions and the other answers patients need before calling.
 
@@ -352,7 +352,7 @@ Google can also update business information using reports from other sources. It
 
 ### Moving, buying, or renaming a practice
 
-For a normal move, update the existing profile. Google's [review-transfer guidance](https://support.google.com/business/answer/3098204?hl=en) says not to create a new profile solely because the location or ownership changes. Reviews remain for a same-name business under new management, and Google describes review transfer for same-name relocations.
+For a normal move, update the existing profile; the [moving checklist for dental practices](/writing/moving-your-dental-practice-online-checklist) covers the profile, the website, map links, and appointment reminders in one pass. Google's [review-transfer guidance](https://support.google.com/business/answer/3098204?hl=en) says not to create a new profile solely because the location or ownership changes. Reviews remain for a same-name business under new management, and Google describes review transfer for same-name relocations.
 
 A substantial rebrand or genuinely different business needs separate consideration. Before closing or replacing anything, establish whether the existing profile represents the continuing practice or an individual dentist. Don't promise a buyer that every listing and review will transfer identically.
 

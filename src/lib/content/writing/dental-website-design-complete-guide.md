@@ -18,9 +18,9 @@ pillar: true
 image: /writing/dental-website-design-complete-guide.png
 imageAlt: 'Cream typographic card reading Dental website design: a practice owner’s guide.'
 related:
-  - how-to-tell-if-your-dental-website-is-doing-its-job
-  - how-dental-practices-get-found-online
-  - google-business-profile-for-dentists
+  - custom-vs-template-dental-websites
+  - do-you-actually-own-your-dental-website
+  - how-much-does-a-dental-website-cost
 ---
 
 A dental website has to represent a real place: the people providing care, the patients they see, the services they offer, and the way the office works.
@@ -205,21 +205,21 @@ You do not need the website designer to replace the practice's professional advi
 
 ## Compare custom design, templates, and platforms by what they deliver
 
-“Custom” can describe several different things: a visual design, original code, a modified theme, or content written for the practice. Ask the provider what the word means in the proposal.
+“Custom” can describe several different things: a visual design, original code, a modified theme, or content written for the practice. Ask the provider what the word means in the proposal; [custom vs template dental websites](/writing/custom-vs-template-dental-websites) looks at what actually differs between the two, and it is not speed.
 
 An existing design system or template can provide a useful starting point. A custom build can offer more control over particular layouts and behavior. Either approach still needs accurate content, usable pages, performance work, accessibility, and someone able to maintain it.
 
 Review an actual example and ask the provider to demonstrate a change you expect to need. How would you add a dentist, revise hours, change an insurance statement, or replace the scheduling link? Who does that work, and is it included?
 
-A content-management system may suit a team that wants to edit directly. A managed service may suit a practice that wants to send a request and have someone handle it. Choose the arrangement your team will actually use.
+A content-management system may suit a team that wants to edit directly. A managed service may suit a practice that wants to send a request and have someone handle it. If you are weighing platforms, [Webflow vs WordPress for dental practices](/writing/webflow-vs-wordpress-for-dental-practices) compares the two most common choices, including the HIPAA question. Choose the arrangement your team will actually use.
 
 Evaluate extra features in the same way. A chat tool, video background, review widget, or booking embed should have a clear purpose and an owner. Ask what question it solves, how its information stays accurate, how it affects accessibility and loading, and what data it receives.
 
-For an AI chat tool, also ask what happens when it cannot answer and how it reaches a person. Avoid adding a feature whose promises exceed the office's ability to support it.
+For an AI chat tool, also ask what happens when it cannot answer and how it reaches a person; in most practices [a chatbot adds little](/writing/you-dont-need-a-chatbot) that a clear insurance page and a working phone number do not. Avoid adding a feature whose promises exceed the office's ability to support it.
 
 ## Compare the full cost and scope of each proposal
 
-A useful price comparison starts with the same definition of the work.
+A useful price comparison starts with the same definition of the work. For the market ranges and the vendor prices that are actually published, see [how much a dental website costs](/writing/how-much-does-a-dental-website-cost).
 
 Ask each provider to identify what is included, optional, and billed by another company. The main items are design and development, writing, clinical review, photography, integrations, migration, hosting, routine changes, support, and recovery if something breaks.
 
@@ -251,7 +251,7 @@ Get the answers into the proposal or agreement. They are part of what you are bu
 
 ## Separate ownership, access, and the ability to move
 
-“You own the website” needs a more specific explanation.
+“You own the website” needs a more specific explanation; [do you actually own your dental website?](/writing/do-you-actually-own-your-dental-website) walks through the five things ownership really means and what US copyright law says about each.
 
 ICANN's [domain-registration guidance](https://www.icann.org/resources/pages/faqs-84-2012-02-25-en) explains that paying for a domain does not necessarily make you its registered holder. Confirm the practice's registration details and its ability to recover access to the registrar account.
 
@@ -318,7 +318,7 @@ The [website migration guide](/writing/changing-dental-website-companies) covers
 
 The work continues when the practice changes.
 
-A new associate, revised hours, a different insurer arrangement, or a replacement booking system can make a previously accurate page wrong. Decide who at the office reports those changes and who updates the website and relevant business listings.
+A new associate, revised hours, a different insurer arrangement, or a replacement booking system can make a previously accurate page wrong. Decide who at the office reports those changes and who updates the website and relevant business listings. I keep short checklists for the common ones: [a new dentist joining](/writing/when-a-new-dentist-joins-your-practice), [holiday hours](/writing/dental-practice-holiday-hours-checklist), [an insurance network change](/writing/dental-insurance-network-change-website-checklist), and [an office move](/writing/moving-your-dental-practice-online-checklist).
 
 Define maintenance in concrete terms. Which party handles hosting, software updates where applicable, security patches, domain renewals, backups, broken connections, and recovery? Who receives alerts? Who responds when the appointment path fails? Ask what is backed up and how restoration has been checked.
 

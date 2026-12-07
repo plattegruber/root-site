@@ -15,11 +15,15 @@ faq:
     a: "Auto-renewal terms, what you owe if you cancel mid-term, and whether you can take the site with you. Some vendors state plainly that you can't — DocSites' own FAQ says that because their templates are proprietary, you may not take the website elsewhere after cancelling. Dental Intelligence, a dental software vendor, has terms that auto-renew annually and require you to pay out the remaining term if you leave early. Read those two sections before you read anything about design."
   - q: 'Does a more expensive dental website get more patients?'
     a: 'Not reliably, no. What gets patients is your Google Business Profile, recent reviews, and a site that loads fast and answers the insurance question. A $14,000 site that is slow and vague will lose to a $2,000 site that is quick and specific. Spend on the fundamentals first and treat design budget as a separate question.'
+related:
+  - what-dental-marketing-really-costs
+  - what-is-a-new-dental-patient-worth
+  - do-you-actually-own-your-dental-website
 ---
 
 There is no single number, and anyone who gives you one without asking about your practice is selling something. But here are the real ranges: the ADA puts a basic customized dental site at about $6,000, and up to $25,000 for a high-end build. Meanwhile, actual published vendor prices start far lower — $1,999 plus $89 a month at one dental vendor. The spread is roughly fourfold for something everyone calls "a professional dental website."
 
-I build dental websites for a living and charge $249 a month with no setup fee, so I have an obvious stake in this question. I'll show you my sources so you can check my arithmetic.
+I build dental websites for a living and charge [$249 a month with no setup fee](/whats-included), so I have an obvious stake in this question. I'll show you my sources so you can check my arithmetic.
 
 ## TL;DR
 
@@ -57,9 +61,9 @@ Now the market. Here is what dental vendors who publish prices actually charge:
 
 <p class="text-sm">Vendor prices checked on 5 December 2026 against each vendor's published pricing page; the ADA figures against its practice-management guidance.</p>
 
-The bottom three rows come from Smile Marketing's own breakdown of the market — a dental vendor describing its competitors, which is worth reading with that in mind, but the tiers match what I see.
+The bottom three rows come from Smile Marketing's own breakdown of the market — a dental vendor describing its competitors, which is worth reading with that in mind, but the tiers match what I see. If the quotes you are comparing split along custom-versus-template lines, [custom vs template dental websites](/writing/custom-vs-template-dental-websites) explains what actually differs, and it is not speed.
 
-So the honest range for a real, professionally built dental website in 2026 is roughly **$2,000 to $25,000 up front**, or **$89 to $800 a month** on a service model, and where you land depends far more on how much custom work and ongoing help is included than on how good the result is.
+So the honest range for a real, professionally built dental website in 2026 is roughly **$2,000 to $25,000 up front**, or **$89 to $800 a month** on a service model, and where you land depends far more on how much custom work and ongoing help is included than on how good the result is. The website is one line in a larger budget; [what dental marketing really costs](/writing/what-dental-marketing-really-costs) puts it next to ads, local SEO, and agency retainers.
 
 ## Why is it so hard to get a straight number?
 
@@ -98,7 +102,7 @@ The pattern is straightforward once you see it: **the infrastructure is nearly f
 
 That's not a criticism. Time is the expensive part and it should be. But it does mean that when a vendor itemizes "hosting and security" at $89 a month, they are describing labor and calling it infrastructure. Ask what the hours actually buy.
 
-For reference, US web design firms most commonly bill $100–$149 an hour. At that rate, a $249 monthly fee buys about two hours of professional time. I'd rather you think of my price that way than as "cheap," because the honest argument for it isn't that it's cheap — it's that a small practice needs about that much attention a month, spread across the site and the Google listing, and shouldn't have to buy it in four-figure blocks. ([The full breakdown of what that hour goes to is here.](/writing/what-root-costs))
+For reference, US web design firms most commonly bill $100–$149 an hour. At that rate, a $249 monthly fee buys about two hours of professional time. I'd rather you think of my price that way than as "cheap," because the honest argument for it isn't that it's cheap — it's that a small practice needs about that much attention a month, spread across the site and the Google listing, and shouldn't have to buy it in four-figure blocks. ([The full breakdown of what that hour goes to is here.](/writing/what-root-costs)) Whether any price on this page is worth paying depends on [what a new dental patient is actually worth](/writing/what-is-a-new-dental-patient-worth) to your practice, which is less than the industry quotes but still real money.
 
 > If you want to know what your current setup is actually costing you, there are two free ways to find out. [Dental Website Review](/dental-website-review) is my diagnostic framework as a ChatGPT plugin: give it your address and it tells you what to fix first, no sign-up. Or [tell me about your practice](/#contact) and I'll go through your site, your hosting, your Google Business Profile, and your reviews by hand and send you a plain list of what's working and what isn't. No pitch attached. Take the list to your current vendor if you like.
 
@@ -139,7 +143,7 @@ Six questions, in the order I'd ask them:
 5. **How many edits are included per month, and what's the typical turnaround?**
 6. **Will you put the turnaround in writing?**
 
-Question six is the one that separates vendors, and it's worth knowing that I could not find a single dental website company that publishes an edit turnaround commitment. Not one. Several promise "unlimited support"; none say how long support takes.
+Question six is the one that separates vendors, and it's worth knowing that I could not find a single dental website company that publishes an edit turnaround commitment. Not one. These six sit alongside the fuller scoping questions in the [dental website design guide](/writing/dental-website-design-complete-guide). Several promise "unlimited support"; none say how long support takes.
 
 Mine is: you email me, I do it, usually same day. That's the whole arrangement.
 

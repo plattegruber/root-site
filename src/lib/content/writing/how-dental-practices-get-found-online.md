@@ -19,8 +19,8 @@ image: /writing/how-dental-practices-get-found-online.png
 imageAlt: 'Cream typographic card reading Dental SEO: how patients find your practice online.'
 related:
   - google-business-profile-for-dentists
-  - dental-practice-new-patient-page
-  - how-to-tell-if-your-dental-website-is-doing-its-job
+  - why-isnt-my-dental-practice-showing-up-on-google
+  - will-chatgpt-and-gemini-send-you-patients
 ---
 
 A new patient might start with your name, a dental problem, an insurance directory, or a recommendation from a friend. They might compare practices in Google Maps, open a service page directly from search, or ask an AI assistant for help making a shortlist.
@@ -76,7 +76,7 @@ Google describes local ranking through [relevance, distance, and prominence](htt
 
 That makes your Google Business Profile an important place to work. Check that the practice controls it, the address and contact details are correct, the categories reflect what you actually do, and the hours and website link are current. Use real photographs so someone can recognize the building and get a feel for the office.
 
-Distance is a practical limit to expectations. A result seen at your front desk is not a reliable picture of what someone across town sees. If a report claims that you “rank number one,” ask which search, which location, and whether it describes a local listing or a website page.
+Distance is a practical limit to expectations. A result seen at your front desk is not a reliable picture of what someone across town sees. If the profile is accurate and you still do not appear for a search, [why your practice isn't showing up on Google](/writing/why-isnt-my-dental-practice-showing-up-on-google) works through the likely causes, starting with distance. If a report claims that you “rank number one,” ask which search, which location, and whether it describes a local listing or a website page.
 
 For a practice with multiple offices, inspect each real location separately. A wrong booking link at one location can be hidden by an otherwise healthy overall report.
 
@@ -184,7 +184,7 @@ Google's optimization guide also says there is no special AI schema requirement,
 
 ### ChatGPT and other assistants
 
-Different services have their own systems and access controls. Do not assume that a well-maintained Google Business Profile automatically supplies every assistant with everything it needs.
+Different services have their own systems and access controls. Do not assume that a well-maintained Google Business Profile automatically supplies every assistant with everything it needs. For what the 2026 data shows about where ChatGPT and Gemini actually get their answers about a practice, see [will ChatGPT and Gemini send you patients?](/writing/will-chatgpt-and-gemini-send-you-patients)
 
 OpenAI's [crawler documentation](https://developers.openai.com/api/docs/bots) distinguishes `OAI-SearchBot`, used for ChatGPT search discovery, from `GPTBot`, used for potential model-training collection. A site can allow the former while blocking the latter. Ask your provider to check both crawler rules and any firewall restrictions against your preferences. Allowing access is not a promise that an answer will mention you.
 
@@ -194,11 +194,11 @@ Keep the scale of the work proportionate. Record actual inaccuracies and identif
 
 ## Where paid search belongs
 
-Advertising can be part of a practice's patient-acquisition plan, but it needs its own objective and measurement. Google explicitly says [advertising does not improve organic search placement](https://support.google.com/google-ads/answer/3097241?hl=en).
+Advertising can be part of a practice's patient-acquisition plan, but it needs its own objective and measurement. For typical budgets and channel costs, see [what dental marketing really costs](/writing/what-dental-marketing-really-costs). Google explicitly says [advertising does not improve organic search placement](https://support.google.com/google-ads/answer/3097241?hl=en).
 
 Before paying for a campaign, define the appointment type, location, available capacity, spending limit, and what counts as success. Check the destination page and the office's response process. A campaign for a service at one location should lead to the right information and team for that location.
 
-Do not evaluate it solely by the number of clicks or forms submitted. Ask how many inquiries were relevant, how many became bookings, and how many of those appointments were attended. Use the same definitions when comparing periods or providers.
+Do not evaluate it solely by the number of clicks or forms submitted. Ask how many inquiries were relevant, how many became bookings, and how many of those appointments were attended. [CPA vs LTV](/writing/cpa-vs-ltv-dental-marketing-math) shows how large the gap between a lead and a booked patient is in the call data. Use the same definitions when comparing periods or providers.
 
 Paid and unpaid discovery can operate together. The decision to buy ads should follow the practice's goals and evidence, rather than a claim that spending unlocks better organic rankings.
 
@@ -216,7 +216,7 @@ If a form sends an appointment request, call it a request and explain the next s
 
 An illustrative example: a practice offers denture consultations, but its inquiry form gives no acknowledgment or explanation of what happens next. I would add a clear confirmation message, explain how the office responds, and verify that a coordinated test request reaches the responsible staff member. Then I would check that requests are being handled. That gives the practice a specific change and outcome to evaluate.
 
-For a fuller review, use [how to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job).
+For a fuller review, use [how to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), or run the same patient checks inside ChatGPT with the free [Dental Website Review](/dental-website-review) app.
 
 ## Measure discovery, inquiries, and appointments separately
 

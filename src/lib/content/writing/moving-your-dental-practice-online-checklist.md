@@ -10,9 +10,9 @@ faq:
   - q: 'Do we need a new website or domain name when our dental practice moves?'
     a: "No. Moving offices doesn't normally require a new domain or website. Keep working pages and links in place, and update the address, contact information, map links, and directions."
 related:
-  - google-business-profile-for-dentists
-  - dental-practice-new-patient-page
   - dental-practice-holiday-hours-checklist
+  - changing-dental-website-companies
+  - how-to-tell-if-your-dental-website-is-doing-its-job
 ---
 
 A patient has an appointment on Tuesday morning. They leave work early, put your practice into Google Maps, and drive to the building they've visited for years.
@@ -67,7 +67,7 @@ Don't leave two unlabeled addresses in the footer. Someone glancing at the botto
 
 For a relocation of the same dental practice, Google's instructions are specific: **update the existing Business Profile's address rather than create a new profile for the new location**.
 
-See Google's [guidance on relocated businesses and duplicates](https://support.google.com/business/answer/12756178?hl=en) and [editing a Business Profile](https://support.google.com/business/answer/3039617?hl=en).
+See Google's [guidance on relocated businesses and duplicates](https://support.google.com/business/answer/12756178?hl=en) and [editing a Business Profile](https://support.google.com/business/answer/3039617?hl=en). For the rest of the listing — categories, photos, the appointment link — see the [Google Business Profile guide for dentists](/writing/google-business-profile-for-dentists).
 
 Changing the address of a verified profile can require another verification. Plan for that possibility rather than expecting the new address to appear everywhere instantly.
 
@@ -132,7 +132,7 @@ A physical move is not a reason to abandon your website address.
 
 If your dental practice is keeping the same name and website, you can usually keep the domain and the page URLs exactly as they are. The changes are to the location information and the directions, not the entire website structure.
 
-This distinction matters because a website migration and an office relocation are different jobs. If somebody proposes a new domain, redesign, or set of replacement pages solely because you're changing buildings, ask what problem that actually solves.
+This distinction matters because a website migration and an office relocation are different jobs; if you are also changing website companies, [that handoff has its own checklist](/writing/changing-dental-website-companies). If somebody proposes a new domain, redesign, or set of replacement pages solely because you're changing buildings, ask what problem that actually solves.
 
 If some page URLs do change for other reasons, have your developer map the old pages to relevant new pages with permanent redirects. Google's [redirect guidance](https://developers.google.com/search/docs/crawling-indexing/301-redirects) explains why. Don't send every old link to the homepage just because it's easier.
 
@@ -179,7 +179,7 @@ Give them three tasks:
 2. Open the website on a phone and find parking and entrance instructions.
 3. Follow the appointment link and check which location the confirmation shows.
 
-Then ask them where they'd go if they had an appointment tomorrow.
+Then ask them where they'd go if they had an appointment tomorrow. (This is the same patient-task test as [how to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job).)
 
 If the answer is anything other than the new front door, you have a real problem to fix. It might be a stale reminder template, an old address inside a map URL, or one wrong sentence on the website.
 

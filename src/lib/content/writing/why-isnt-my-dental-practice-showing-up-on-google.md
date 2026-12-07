@@ -14,11 +14,15 @@ faq:
     a: "Google says edits usually take up to 10 minutes to review but can take up to 30 days. Practitioners report that changes to your business name or category are the most likely to be held for review. Practitioners also report that making many edits at once triggers review, because that's what listing hijackers do — so spread changes over several days."
   - q: 'Could my website be invisible to Google entirely?'
     a: "Yes, and it's more common than it should be. A noindex tag left on after launch removes the page from Google completely. The nasty version is when the page is also blocked in robots.txt, because then Google never crawls the page, never sees the noindex, and the page can linger in results in a broken state. Check Search Console's Page Indexing report."
+related:
+  - google-business-profile-for-dentists
+  - will-chatgpt-and-gemini-send-you-patients
+  - how-dental-practices-get-found-online
 ---
 
 Most likely because you're too far away from whoever is searching. Google names three local ranking factors — relevance, distance, and prominence — and distance is the one nobody selling SEO wants to discuss, because it can't be bought or optimized. A patient searching from across town sees a different map pack than a patient outside your door, and that's working as intended.
 
-That's not the whole answer, and there are real fixable causes further down. But if you're searching from your own office and wondering why you rank first for yourself and nowhere for your patients, you've found it.
+That's not the whole answer, and there are real fixable causes further down. (The wider picture of every route a patient takes to a practice is in [how dental practices get found online](/writing/how-dental-practices-get-found-online).) But if you're searching from your own office and wondering why you rank first for yourself and nowhere for your patients, you've found it.
 
 ## TL;DR
 
@@ -74,7 +78,7 @@ So roughly half of local ranking is your Business Profile and your reviews. Both
 
 **Whether your address is in the city of search.** Factor #4. If your address is in a suburb with its own name, you may be structurally disadvantaged for searches that name the bigger city next door.
 
-**Your hours.** Factor #5 is literally "business is open at time of search." If your hours are wrong on Google, you're invisible during the times you're actually open. This is free and takes two minutes and a startling number of practices have hours from three years ago.
+**Your hours.** Factor #5 is literally "business is open at time of search." If your hours are wrong on Google, you're invisible during the times you're actually open. This is free and takes two minutes and a startling number of practices have hours from three years ago. (Holiday exceptions have their own field; see the [holiday hours checklist](/writing/dental-practice-holiday-hours-checklist).)
 
 **Your map pin.** Factor #10. Drag it to the actual door. On a multi-tenant medical building, Google's guess is frequently the parking lot or the wrong wing.
 
@@ -125,7 +129,7 @@ That study is from 2018, on simulated desktop results, in one city, before AI Ov
 
 What _is_ current: about 68% of US Google searches now end without a click to any website. Search Engine Land reported in 2026 that Business Profile website clicks and calls were down year over year while direction requests rose.
 
-The map pack is getting smaller and more winner-take-all. That makes the free fundamentals more important, not less.
+The map pack is getting smaller and more winner-take-all. That makes the free fundamentals more important, not less. AI answers are part of that shift; [will ChatGPT and Gemini send you patients?](/writing/will-chatgpt-and-gemini-send-you-patients) covers what they draw on.
 
 <!-- PLACEHOLDER: side-by-side map pack results for the same query run from two addresses three miles apart, showing completely different practices -->
 

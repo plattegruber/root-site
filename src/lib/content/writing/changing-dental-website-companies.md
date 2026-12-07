@@ -2,6 +2,10 @@
 title: "Changing Dental Website Companies? Don't Cancel the Old One Yet."
 date: 2026-10-28
 excerpt: 'A practical handoff checklist for dental practices changing website companies: protect email, keep important links working, and test before canceling.'
+related:
+  - do-you-actually-own-your-dental-website
+  - moving-your-dental-practice-online-checklist
+  - dental-website-design-complete-guide
 ---
 
 You found someone to build a better website. The price makes sense. The new design looks good. You’re ready to tell your current company you’re leaving.
@@ -12,7 +16,7 @@ Your website bill might also cover your domain registration, email, appointment 
 
 Moving should be manageable. But “the new homepage is ready” isn’t enough to call it done.
 
-Here’s the handoff I’d want if I owned the practice.
+Here’s the handoff I’d want if I owned the practice. It expands the launch section of the broader [dental website design guide](/writing/dental-website-design-complete-guide).
 
 ## 1. Make a list of what the current company runs
 
@@ -34,7 +38,7 @@ If you don’t know whether the practice controls its accounts, start with [the 
 
 ## 2. Keep the domain and email moves separate where possible
 
-A new website does not automatically require a new domain, a different domain registrar, or a move to a new email provider.
+A new website does not automatically require a new domain, a different domain registrar, or a move to a new email provider. (Nor does a physical move; see [moving your dental practice](/writing/moving-your-dental-practice-online-checklist).)
 
 Ask your incoming developer which changes are actually necessary.
 

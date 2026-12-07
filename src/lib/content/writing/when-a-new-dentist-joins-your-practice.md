@@ -10,8 +10,8 @@ faq:
   - q: 'Is a team page enough, or does every dentist need a separate page?'
     a: "A small team page can work if patients can find each clinician and a clear next step. A dedicated page becomes useful when a dentist's background, schedule, or appointment information would otherwise be hard to explain. Don't create pages just to fill out the sitemap."
 related:
-  - dental-practice-new-patient-page
-  - google-business-profile-for-dentists
+  - dental-insurance-network-change-website-checklist
+  - dental-practice-holiday-hours-checklist
   - how-to-tell-if-your-dental-website-is-doing-its-job
 ---
 
@@ -94,7 +94,7 @@ Review the service pages, new patient instructions, insurance page, and appointm
 
 If the website says every patient sees the owner dentist, correct it. If a service page says something is available, make sure the practice can actually schedule it.
 
-Avoid broad promises such as “All our dentists accept all insurance.” Plan participation and benefits require precise handling. If there's uncertainty, explain how patients can check their specific plan with your team.
+Avoid broad promises such as “All our dentists accept all insurance.” Plan participation and benefits require precise handling. If there's uncertainty, explain how patients can check their specific plan with your team. If participation differs by provider or changes with the hire, the [insurance network change checklist](/writing/dental-insurance-network-change-website-checklist) covers the wording.
 
 **Don't make the website more ambitious than the schedule or policies behind it.**
 
@@ -149,7 +149,7 @@ Then try it as an existing patient who wants to know whether their usual dentist
 
 If either path is confusing, you have a concrete fix. It may be one sentence, one link, or one setting in the scheduling system.
 
-That is the last step of every useful website update: **check the thing a patient would actually try to do.**
+That is the last step of every useful website update: **check the thing a patient would actually try to do.** ([How to tell if your dental website is doing its job](/writing/how-to-tell-if-your-dental-website-is-doing-its-job) is the full version of that test.)
 
 ## A new face is a good reason to check the whole path
 

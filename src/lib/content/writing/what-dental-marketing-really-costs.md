@@ -14,6 +14,10 @@ faq:
     a: "The ADA's own marketing guidance says a return of 3:1 to 5:1 — three to five dollars in revenue for every dollar spent — indicates a successful campaign. Strong practices reach 5:1 or higher. Run the ratio on contribution after overhead, not gross production. If you're below 3:1, it's usually a sign the website, targeting, or follow-up needs work rather than a sign to quit marketing."
   - q: 'Do I need to hire a marketing agency?'
     a: "Not necessarily. Plenty of practices do well with a solid website, local SEO, consistent reviews, and a modest, well-tracked ad budget — no $4,000-a-month retainer required. An agency can help if you want hands-off paid advertising, but be cautious of long contracts and spend you can't measure. Start by tracking your own numbers; that tells you what, if anything, you actually need to buy."
+related:
+  - cpa-vs-ltv-dental-marketing-math
+  - what-is-a-new-dental-patient-worth
+  - how-much-does-a-dental-website-cost
 ---
 
 Most established dental practices spend somewhere between 3% and 7% of their revenue on marketing — call it $2,000 to $8,000 a month for a typical single-location office, more if you're new or growing fast. But the dollar figure isn't the real question. The real question is whether each new patient costs you less than they're worth, and for dentistry the math usually works: dental search ads ran about $73 per lead in LocaliQ's 2026 benchmarks, roughly one caller in five books, and a general-practice patient contributes somewhere around $1,200–$2,000 over the years they stay with you. That gap is the whole game.
@@ -52,11 +56,11 @@ That budget gets split across a handful of channels. Here's what each tends to r
 </table>
 </div>
 
-A quick word on that website line, since it's mine: practices regularly pay agencies $3,000–$4,000 a month for a bundle where the website is an afterthought built on a template. I build [custom sites by hand](/writing/dental-website-design-complete-guide) for a flat $249 a month — hosting, speed, security, edits, Google Business Profile management, and dentist-reviewed articles included, no setup fee, no contract. ([The full breakdown of the number is here.](/writing/what-root-costs)) I mention it not to pitch you mid-article, but because the website is the cheapest line on that table to get right and the most expensive one to get wrong. Every ad click and every search result lands there.
+A quick word on that website line, since it's mine: practices regularly pay agencies $3,000–$4,000 a month for a bundle where the website is an afterthought built on a template. I build [custom sites by hand](/writing/dental-website-design-complete-guide) for a flat [$249 a month](/whats-included) — hosting, speed, security, edits, Google Business Profile management, and dentist-reviewed articles included, no setup fee, no contract. ([The full breakdown of the number is here.](/writing/what-root-costs)) I mention it not to pitch you mid-article, but because the website is the cheapest line on that table to get right and the most expensive one to get wrong. Every ad click and every search result lands there. ([How much a dental website costs](/writing/how-much-does-a-dental-website-cost) has the published vendor prices behind that line.)
 
 ## How much does it cost to get one new patient?
 
-This is the number that actually tells you something. Cost per acquisition — CPA, sometimes called patient acquisition cost — is your total marketing spend divided by the new patients it brought in.
+This is the number that actually tells you something. Cost per acquisition — CPA, sometimes called patient acquisition cost — is your total marketing spend divided by the new patients it brought in. The deeper version, with the call data on how many leads become booked patients, is [CPA vs LTV](/writing/cpa-vs-ltv-dental-marketing-math).
 
 Start with what is actually measured. LocaliQ's 2026 search advertising benchmarks put dental search ads at **$72.97 per lead**, on a cost per click of $8.00 — the third-highest of the 23 industries tracked. Agency data broken out by campaign type runs from about **$8 per lead** for searches on your own practice name to **over $200** for Invisalign, with general "dentist" campaigns around $50 and implants around $108.
 

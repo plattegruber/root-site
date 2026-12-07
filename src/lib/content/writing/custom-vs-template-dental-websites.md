@@ -14,11 +14,15 @@ faq:
     a: "No. Google does not issue a duplicate-content penalty for this. What actually happens is that identical text across many sites gives Google nothing to distinguish you with, and it has to pick one version as canonical. The practical cost isn't a penalty, it's that boilerplate service copy shared with hundreds of practices can't rank for anything specific to your town."
   - q: 'Is a template dental website ever the right choice?'
     a: "Yes. If you need something live next week, your budget is tight, or your practice is new and still figuring out its positioning, a good template beats waiting six months for a custom build. The thing to check isn't the design — it's whether you can leave with the site, and how fast someone will change things when you ask."
+related:
+  - webflow-vs-wordpress-for-dental-practices
+  - do-you-actually-own-your-dental-website
+  - why-your-dental-website-is-slow
 ---
 
 Less than the people selling custom sites want you to think, and not in the places they claim. Template sites aren't inherently slower — in 2026 field data, the big template platforms actually outperform WordPress, which is what most "custom" dental sites are built on. And there is no credible evidence that custom sites convert better. The real difference is narrower and more boring: whether you can take the site with you, and how fast somebody will change something when you ask.
 
-I build custom dental sites by hand, so I'm arguing partly against my own book here. That's fine. The honest version of the argument is stronger than the one the industry uses.
+I build custom dental sites by hand, so I'm arguing partly against my own book here. That's fine. (How I'd scope either kind of project is in the [dental website design guide](/writing/dental-website-design-complete-guide).) The honest version of the argument is stronger than the one the industry uses.
 
 ## TL;DR
 
@@ -34,7 +38,7 @@ Start with definitions, because the word is doing a lot of unearned work.
 
 Most dental vendors sell three tiers: pre-designed, semi-custom, and custom. The middle one is where most practices land, and Elevate DDS — a dental web company — describes its own semi-custom product with unusual candour: these are built from scratch by the marketing company, then the elements get rearranged and client photos and videos dropped into the existing page templating for each client, which "gives the websites a more 'custom' feel."
 
-A more custom _feel_. That's an honest sentence and I'd rather practices read it than my characterization of it. Semi-custom sites run $3,500–$5,500 at that vendor. What you're buying is a shared skeleton with your photos in it.
+A more custom _feel_. That's an honest sentence and I'd rather practices read it than my characterization of it. Semi-custom sites run $3,500–$5,500 at that vendor (quoted from its site in July 2026); the wider price picture is in [how much does a dental website cost](/writing/how-much-does-a-dental-website-cost). What you're buying is a shared skeleton with your photos in it.
 
 You can also work out roughly how shared. DocSites advertises 1,000+ clients and 36 Standard designs. Distributed evenly, that's about **28 practices per design**. ProSites says it serves over 7,500 practices; it doesn't publish a template count. Great Dental Websites has built for 900+ practices since 2007 and openly sells Custom, Semi-Custom, and Pre-Designed as three separate products.
 
@@ -63,7 +67,7 @@ Here's what the April 2026 HTTP Archive data shows for the share of sites on eac
 </table>
 </div>
 
-Duda and Wix are template platforms. They're at the top. WordPress is at the bottom — and WordPress is the platform underneath the large majority of dental sites sold as custom.
+Duda and Wix are template platforms. They're at the top. WordPress is at the bottom — and WordPress is the platform underneath the large majority of dental sites sold as custom. If you're choosing between a hosted platform and WordPress specifically, see [Webflow vs WordPress for dental practices](/writing/webflow-vs-wordpress-for-dental-practices).
 
 The reason isn't that templates are magic. It's that hosted template platforms control the whole stack: they decide the hosting, the image handling, the script loading, and there's no plugin layer for anyone to bolt eleven things onto. A hand-built site can beat all of them, and mine do. But "custom" by itself buys you the ceiling, not the result.
 

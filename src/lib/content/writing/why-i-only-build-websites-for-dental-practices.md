@@ -14,6 +14,10 @@ faq:
     a: 'Then reply and tell me the URL. I''ll look at it and tell you honestly whether it needs a rebuild or just a few fixes. Sometimes the answer is "keep what you have," and I''ll say so.'
   - q: 'How long does a build take?'
     a: "About two to three weeks from kickoff. Custom, from scratch, with drafts along the way so nothing's a surprise at the end."
+related:
+  - what-root-costs
+  - how-much-does-a-dental-website-cost
+  - dental-website-design-complete-guide
 ---
 
 I only build dental websites because doing one thing well beats doing ten things adequately. I've seen enough practice sites to know where they break, what patients actually look for, and which "features" a vendor sold you that you never needed. A generalist starts every project from zero. I don't. That's the whole reason root. exists.
@@ -48,7 +52,7 @@ A generalist can learn all of this. They just learn it on your dime, once. I lea
 
 ## Isn't a specialist more expensive?
 
-Usually, yes. Specialists tend to charge more precisely because they know the field ([about:insider](https://aboutinsider.com/why-you-should-choose-a-niche-web-design-agency-over-a-generalist/)). That's the normal trade-off, and it's the one I decided not to make.
+Usually, yes. Specialists tend to charge more precisely because they know the field ([about:insider](https://aboutinsider.com/why-you-should-choose-a-niche-web-design-agency-over-a-generalist/)). That's the normal trade-off, and it's the one I decided not to make. (What the market actually charges is in [how much does a dental website cost](/writing/how-much-does-a-dental-website-cost).)
 
 root. is a flat **$249 a month**. Custom design, built by hand, no setup fee, no contract, cancel anytime. Hosting, speed, security, edits, and the upkeep of your Google Business Profile are included. You email me when something needs to change, and I change it. That's the entire arrangement. ([Here's the full breakdown of the number.](/writing/what-root-costs))
 
@@ -73,7 +77,7 @@ Part of focus is saying no. So, plainly:
 - I don't do "patient acquisition strategies." I build a clear website. Clear websites acquire patients.
 - I don't sell you a chatbot, a purple bubble in the corner, or a dashboard you'll never open.
 - I don't build for other industries. If your cousin runs a bakery and needs a site, I'm genuinely not your person. I'll wish him well.
-- I don't lock you in. No contract means I keep earning the $249 every month or you leave. That keeps me honest.
+- I don't lock you in. No contract means I keep earning the $249 every month or you leave. That keeps me honest. (And you [own the site](/writing/do-you-actually-own-your-dental-website): domain, content, code.)
 
 ## How focus shows up in the actual work
 

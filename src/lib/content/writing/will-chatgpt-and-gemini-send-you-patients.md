@@ -14,6 +14,10 @@ faq:
     a: "Some, but the loss is concentrated in informational searches — “is a root canal painful,” “how much is a crown” — where the reader wasn't booking today anyway. Appointment-intent searches still route through the map pack. The bigger risk isn't lost clicks; it's the AI confidently repeating outdated information about your practice."
   - q: "What's the most common AI-related mistake you see in dental practices?"
     a: "Stale directory data. Two-thirds of patients who used AI to research a provider hit wrong information, and most didn't verify it. Old hours on Yelp, a phone number from before you moved, an insurance list you updated on the website but nowhere else. Fixing that costs an afternoon and no money."
+related:
+  - how-dental-practices-get-found-online
+  - why-isnt-my-dental-practice-showing-up-on-google
+  - google-business-profile-for-dentists
 ---
 
 Yes, some — and more than a year earlier. As of mid-2026, 47% of patients say they've used an AI chatbot like ChatGPT or Gemini to help find a provider, up from 31% at the end of 2025. But the volume of actual clicks arriving at your website from these tools is still small, and the way to show up in them is almost entirely stuff you'd be fixing anyway: your Google Business Profile, your reviews, and a website that plainly states where you are, what you do, and which insurance you take.
@@ -64,9 +68,9 @@ Google's version is a different animal, and for a local business it's the more i
 
 AI Overviews — the paragraph Google writes at the top of some results — appeared on about one in five searches (18%) in Pew Research Center's March 2025 sample. When one shows up, people click a lot less. Pew Research found users clicked through on 8% of searches with an Overview present versus 15% without, and only about 1% clicked a link _inside_ the Overview itself.
 
-That sounds alarming until you look at which searches it eats. Overviews mostly answer informational questions: "is a root canal painful," "how much does a crown cost." The patient who was going to read that and not book anyway. The "dentist near me, I need an appointment" searcher still ends up in the map pack, because an AI paragraph can't get them an appointment.
+That sounds alarming until you look at which searches it eats. Overviews mostly answer informational questions: "is a root canal painful," "how much does a crown cost." The patient who was going to read that and not book anyway. The "dentist near me, I need an appointment" searcher still ends up in the [map pack](/writing/why-isnt-my-dental-practice-showing-up-on-google), because an AI paragraph can't get them an appointment.
 
-Google's AI Mode grounds its local answers directly in Maps data, which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
+Google's AI Mode grounds its local answers directly in Maps data, which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how patients find a practice online](/writing/how-dental-practices-get-found-online).
 
 One development worth knowing: Zocdoc and Google struck a deal letting patients book appointments inside Gemini. Booking is moving into the chat window. That's a longer-term shift, and it's another argument for making sure whatever directory data represents you is accurate.
 
@@ -94,11 +98,11 @@ This isn't a hallucination problem you can't touch. It's a stale-directory probl
 
 In order of return:
 
-1. **Make your website, Google Business Profile, and Yelp listing agree.** Name, address, phone, hours, insurance list. Identical. Boring. It is the single highest-leverage thing on this page.
+1. **Make your website, [Google Business Profile](/writing/google-business-profile-for-dentists), and Yelp listing agree.** Name, address, phone, hours, insurance list. Identical. Boring. It is the single highest-leverage thing on this page.
 2. **Claim and fill in your Yelp listing.** I've spent years telling dentists Yelp was mostly irrelevant. The OpenAI deal changed that, at least for now.
 3. **Keep reviews recent.** 75% of patients won't consider a provider below 4.0 stars, and 44% won't go below 4.5. Recency beats volume for both Google and the AI models.
 4. **Respond to negative reviews.** 66% of patients say a provider's response to a bad review affects their trust. That's a free trust signal most practices leave on the table.
-5. **Put plain answers on your site.** A page that clearly states "we accept Delta Dental PPO, MetLife, and Cigna" is machine-readable in a way that "we work with most major insurers" is not. Specificity is what gets you quoted.
+5. **Put plain answers on your site.** A page that clearly states "we accept Delta Dental PPO, MetLife, and Cigna" is machine-readable in a way that "we work with most major insurers" is not. Specificity is what gets you quoted. ([What to put on a new patient page](/writing/dental-practice-new-patient-page) covers that wording.)
 
 <!-- PLACEHOLDER: original screenshot of a ChatGPT answer naming a real practice with an incorrect detail, from a live query — anonymize the practice name -->
 
@@ -106,7 +110,7 @@ In order of return:
 
 Notice that none of these five are AI-specific. That's not me dodging the question — it's the actual finding. Every serious source I read, including Google's own guidance, lands in the same place: showing up in AI provider search takes the same fundamentals as ranking in ordinary search.
 
-So when someone quotes you $800 a month for an "AI visibility program," ask what they'll do that isn't on this list. Sometimes there's a real answer. Usually it's the fundamentals with a 2026 sticker on the box, and a dashboard. ([You don't need a chatbot](/writing/you-dont-need-a-chatbot) either, while we're on the subject.)
+So when someone quotes you $800 a month for an "AI visibility program," ask what they'll do that isn't on this list. Sometimes there's a real answer. Usually it's the fundamentals with a 2026 sticker on the box, and a dashboard. ([You don't need a chatbot](/writing/you-dont-need-a-chatbot) either, while we're on the subject.) If you want to see what ChatGPT itself makes of your site, my free [Dental Website Review](/dental-website-review) app runs the patient checks inside ChatGPT.
 
 If you want a second pair of eyes on where your practice actually stands, the [free website review](/#contact) is open. I'll tell you what I find either way. No pressure.
 

@@ -1,5 +1,3 @@
-import { error } from '@sveltejs/kit';
-import { posts } from '$lib/config/blog';
 import { site } from '$lib/config/site';
 import { articleSchema, breadcrumbSchema, faqSchema, serviceOffersSchema } from '$lib/seo';
 import type { PostMetadata } from '$lib/config/blog';
@@ -7,12 +5,13 @@ import type { PageLoad } from './$types';
 
 export const prerender = true;
 
-/** Tell the prerenderer every slug so each post page generates at build time. */
-export const entries = () => posts.map((p) => ({ slug: p.slug }));
-
-export const load: PageLoad = async ({ params, data }) => {
-	const post = posts.find((p) => p.slug === params.slug);
-	if (!post) error(404, 'Post not found');
+/**
+ * Universal load: the post summary arrives from +page.server.ts (which
+ * also owns `entries`); this file only pulls in the compiled body for the
+ * one post being rendered, so each post is its own lazy chunk.
+ */
+export const load: PageLoad = async ({ data }) => {
+	const { post } = data;
 
 	const mod = await import(`$lib/content/writing/${post.slug}.md`);
 	const { faq } = mod.metadata as PostMetadata;
@@ -45,7 +44,6 @@ export const load: PageLoad = async ({ params, data }) => {
 		],
 		// The same Q&A the FAQPage block describes, so markup and page agree.
 		faq: faq ?? [],
-		post,
 		Body: mod.default as typeof mod.default
 	};
 };

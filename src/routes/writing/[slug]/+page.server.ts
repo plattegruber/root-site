@@ -5,10 +5,18 @@ import { postFacts } from '$lib/server/reading-time';
 import type { PageServerLoad } from './$types';
 
 /**
- * The parts of a post page that need the Markdown source or the whole
- * post list: reading time, the h2 list for the contents box, and what to
- * read next. The universal load in +page.ts adds the rendered body.
+ * The parts of a post page that need the post list or the Markdown
+ * source: the post summary itself, reading time, the h2 list for the
+ * contents box, and what to read next. Keeping the list lookup here (and
+ * `entries` with it) means $lib/config/blog is never imported by browser
+ * code, so the client bundle for this route holds one lazy chunk per post
+ * body and nothing else. The universal load in +page.ts adds the rendered
+ * body and the per-page metadata.
  */
+
+/** Tell the prerenderer every slug so each post page generates at build time. */
+export const entries = () => posts.map((p) => ({ slug: p.slug }));
+
 export const load: PageServerLoad = ({ params }) => {
 	const post = posts.find((p) => p.slug === params.slug);
 	if (!post) error(404, 'Post not found');
@@ -30,5 +38,5 @@ export const load: PageServerLoad = ({ params }) => {
 		if (related.length === 3) break;
 	}
 
-	return { minutes, headings, related };
+	return { post, minutes, headings, related };
 };

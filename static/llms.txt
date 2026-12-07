@@ -31,6 +31,7 @@ root. is built for solo and independent practices (a second location under the s
 - [What Is a New Dental Patient Actually Worth?](https://root.site/writing/what-is-a-new-dental-patient-worth): where the widely quoted $4,220 figure comes from, why it is gross production rather than profit, and a defensible number (published 2026-07-27, updated 2026-10-27)
 - [CPA vs LTV: The Only Dental Marketing Math That Matters](https://root.site/writing/cpa-vs-ltv-dental-marketing-math): cost per lead versus cost per booked patient, and the gap between them (published 2026-08-31)
 - [Do You Actually Own Your Dental Website?](https://root.site/writing/do-you-actually-own-your-dental-website): the five things ownership means (domain, content, design, code, accounts), how to check each, and what US copyright law says (published 2026-08-03)
+- [Dental website monthly fees: what to pay, and what "no contract" really means](https://root.site/writing/dental-website-monthly-fee): published dental website fees run $89 to $725 a month; what the fee must include, what "no contract" hides (auto-renewal, notice windows, billing until transfer), and a dated table of the payment models (published 2026-12-06)
 
 ## Choosing and changing providers
 
@@ -38,12 +39,15 @@ root. is built for solo and independent practices (a second location under the s
 - [Webflow vs WordPress for Dental Practices](https://root.site/writing/webflow-vs-wordpress-for-dental-practices): a comparison for practice owners: 2026 pricing, security and speed data, and the HIPAA question (published 2026-08-24)
 - [Changing Dental Website Companies? Don't Cancel the Old One Yet.](https://root.site/writing/changing-dental-website-companies): a handoff checklist for changing website companies: protect email, keep links working, test before cancelling (published 2026-10-28)
 - [Why I Only Build Websites for Dental Practices](https://root.site/writing/why-i-only-build-websites-for-dental-practices): why root works with one industry and what that focus changes in the work (published 2026-07-06, updated 2026-10-27)
+- [Questions to ask a dental website company before you sign](https://root.site/writing/questions-to-ask-a-dental-website-company): fourteen questions for a dental website sales call, grouped by ownership, money, the work, search and privacy, each with the answer that should satisfy you (published 2026-12-06)
 
 ## Getting found
 
 - [Why Isn't My Dental Practice Showing Up on Google?](https://root.site/writing/why-isnt-my-dental-practice-showing-up-on-google): what decides the map pack (usually distance), what a practice can fix, and which industry statistics have no source (published 2026-07-20)
 - [Will ChatGPT and Gemini Send You Patients? AI Search for Dentists](https://root.site/writing/will-chatgpt-and-gemini-send-you-patients): whether patients find dentists through AI assistants, where the assistants get their answers, and what to fix first (published 2026-09-07)
 - [Why Your Dental Website Is Slow](https://root.site/writing/why-your-dental-website-is-slow): what is in the wait on a phone, why it is usually not the practice's fault, and how to check a site in two minutes (published 2026-09-14)
+- [Do dentists need a website? Yes, but a smaller one than you are being sold](https://root.site/writing/do-dentists-need-a-website): when a Google Business Profile alone is enough, what it cannot answer (insurance, forms, emergencies), the five-page minimum, and what it costs (published 2026-12-06)
+- [How to review your dental website with ChatGPT (and what it cannot see)](https://root.site/writing/how-to-review-your-dental-website-with-chatgpt): eight copy-ready prompts that walk a site as a patient, the four things an assistant cannot see, and what the free Dental Website Review app does differently (published 2026-12-06)
 
 ## Practice checklists
 

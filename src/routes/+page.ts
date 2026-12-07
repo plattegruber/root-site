@@ -1,4 +1,5 @@
 import { site } from '$lib/config/site';
+import { serviceOffersSchema, webPageSchema, ORG_ID } from '$lib/seo';
 
 /**
  * Statically prerender the homepage at build time. Cloudflare serves it
@@ -10,5 +11,15 @@ export const prerender = true;
 
 export const load = () => ({
 	title: site.title,
-	description: site.description
+	description: site.description,
+	// The home page shows the price, so it carries the Offer nodes.
+	jsonld: [
+		webPageSchema({
+			path: '/',
+			name: site.title,
+			description: site.description,
+			about: { '@id': ORG_ID }
+		}),
+		...serviceOffersSchema()
+	]
 });

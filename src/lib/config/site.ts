@@ -26,7 +26,7 @@ export const site = {
 	name: 'root.',
 	title: 'root. — The dental web agency for solo practices',
 	tagline: 'The dental web agency for solo practices',
-	description: `Your website and Google presence, taken care of. Custom website, ongoing updates, Google Business Profile management, and articles reviewed by a dentist, for independent dental practices. ${price} a month, no setup fee, no contract.`,
+	description: `The dental web agency for solo practices. Custom website, every update handled, Google Business Profile managed, for ${price} a month. No setup fee, no contract.`,
 	url: 'https://root.site',
 	email: 'platte@root.site',
 	emailDisplay: 'platte@root.site',
@@ -53,8 +53,8 @@ export const site = {
 		location: 'Nebraska',
 		/** Two-letter region code for the same place, for structured data. */
 		region: 'NE',
-		/** Public profile URLs for the same person. Empty until added. */
-		sameAs: [] as readonly string[]
+		/** Public profile URLs for the same person. Only profiles Platte controls and that are live. */
+		sameAs: ['https://github.com/plattegruber'] as readonly string[]
 	},
 	/**
 	 * The company behind root. root. is a service, not an entity: Ook Studio
@@ -66,7 +66,15 @@ export const site = {
 		entity: 'Ook Studio LLC',
 		url: 'https://ook.studio',
 		/** Governing law for the plugin terms. */
-		state: 'Nebraska'
+		state: 'Nebraska',
+		/**
+		 * Organization-level profiles root. controls (a LinkedIn company page,
+		 * directory profiles). Add a URL only once it is live; never a personal
+		 * profile (those go on `person.sameAs`), never proofql.dev or ook.studio
+		 * (separate entities, already linked as parentOrganization and the
+		 * SoftwareApplication url).
+		 */
+		sameAs: [] as readonly string[]
 	},
 	twitter: undefined,
 	locale: 'en_US',

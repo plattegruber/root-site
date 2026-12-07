@@ -1,0 +1,168 @@
+# root.
+
+> root. (root.site) is a one-person dental web agency for independent, dentist-owned practices in the United States. It builds a custom website, then keeps looking after it: hosting, updates on request, Google Business Profile management, local search fundamentals, and optional articles read by a practicing dentist. One service, one price: $249 a month, no setup fee, no contract (price checked on 2026-12-05). The site is run by Platte Gruber from Nebraska and operated by Ook Studio LLC.
+
+This file carries the text of the main pages so an assistant can answer from one request. Each block names its source page and the date it was checked. Where this file and a page disagree, the page is right.
+
+## What root. is
+
+Source: https://root.site/about (checked on 2026-12-05)
+
+I'm Platte Gruber. I run root from Nebraska, and I'm the person who builds, writes, and looks after every site here. There is no one else to be handed off to.
+
+root exists for one kind of customer: the dentist who owns and runs an independent practice. Most of the ways that dentist can get a website ask for a tradeoff. You can go with a big dental marketing company: a process, a platform, and often a template, a long contract, slow support, and a website that feels like every other practice in town. You can go with a freelance designer: you pay once, get a nice-looking site, and then hope you know what to do the next time a provider leaves, your hours change, a form needs updating, or your Google listing quietly goes stale. root is built for the space in between.
+
+I build the site by hand, with your actual practice in mind. Then I keep taking care of it, and of your Google Business Profile alongside it. Email me when something changes, and I'll handle it. Small on purpose: one practice, one website, one relationship, one monthly price.
+
+How I work, in four steps:
+
+1. You reach out. Email, or the form on the homepage. Tell me about your practice. You don't need a brief or a list of requirements.
+2. I do the homework. I go through your current site the way a patient would, with the same framework behind Dental Website Review, plus your Google Business Profile, your reviews, and your area. I come back with what I'd fix or build.
+3. I build it. Custom design, built from scratch. Not a template. You see drafts along the way and tell me what you think. I set up your Google presence to match before launch.
+4. Then I take care of it. Hosting, security, updates, and your Google Business Profile. You email me when something changes, and I change it.
+
+## Pricing
+
+Source: https://root.site/ and https://root.site/whats-included (checked on 2026-12-05)
+
+- $249 a month. No setup fee. No contract.
+- Included: custom website, designed and built for your practice; copywriting; hosting, backups and maintenance; updates whenever you need them; Google Business Profile management; local SEO fundamentals; articles reviewed by a dentist (optional); a person who answers.
+- Founding practices: the first 10 practices get the complete service for $100 a month, for as long as they stay. Same service, no reduced tier. The price does not go up later. This offer is open as of 2026-12-05 and will be removed from the site when it closes.
+
+## What's included
+
+Source: https://root.site/whats-included (checked on 2026-12-05)
+
+There is one service and one price: $249 a month, no setup fee, no contract. Every item on the page comes with it.
+
+Your website
+- Designed around your practice (not "a dental template"): the site is designed from the actual practice: the doctors, the team, the tone of the office, the services, and the town. Not a theme with a logo swapped in.
+- Real photos, not stock ("brand photography"): built around the practice's real photos. If there are none yet, root says which eight to get and helps plan the shoot.
+- Pages that answer patient questions ("information architecture"): Can I book? Do you take my insurance? Where do I park? Do you see kids? What happens at my first visit? Can you help if I'm nervous? Every page is structured around those questions, in that order of urgency.
+- Copy, written for you ("content"): root interviews you, then writes the pages in plain English. You review it; nothing goes live without your okay.
+- Articles, if you want them ("content marketing"): plain-language articles in the practice's voice, a few a month. Every one is drafted with AI assistance and then read by a practicing dentist for accuracy before it reaches you. Optional, included.
+
+Updates
+- Changes, whenever ("maintenance plan"): new hours, a new associate, a new service, a new insurance note: email root and the change is made. Most are done the same day. No ticket system, no support portal, no CMS to learn.
+- One person who knows your practice ("dedicated account manager"): the person who built the site is the person who answers. A reply within a day, usually sooner.
+
+Your Google presence
+- Google Business Profile, managed ("GBP management"): kept accurate and complete: business information, hours, services, categories, photos, and the fixes when Google gets something wrong. Routine upkeep and updates where they make sense. Reviews stay yours to answer.
+- Local search fundamentals ("local SEO"): the website and the Google Business Profile agree on name, address, phone, hours, and services. Page titles, descriptions, and structured markup are built in. Search Console and analytics are set up and watched. This is not an aggressive SEO campaign, and root does not promise a ranking.
+
+The fundamentals
+- Phones ("mobile responsive"): the phone version is designed first; calling the office is one tap from any page.
+- Speed ("Core Web Vitals"): the site loads in about a second; hand-written code, no page builders or plugin stacks.
+- Hosting and backups ("managed hosting"): monitored around the clock; a complete copy saved daily and stored separately.
+- Security ("SSL / HTTPS"): encryption renewed automatically; updates and patches applied as released. The contact form collects a name and a phone number, nothing clinical.
+- Accessibility ("ADA / WCAG"): works for patients who use screen readers, larger text, or a keyboard.
+- Your domain, your site ("domain ownership"): the domain is registered in the practice's name. The practice owns the domain, the design, the words, all of it. If you part ways, everything goes with you.
+
+## Questions people ask before deciding
+
+Source: https://root.site/whats-included#questions (checked on 2026-12-05)
+
+### What does root cost?
+$249 a month, flat. No setup fee, no contract, no per-page or per-edit charges. While the founding offer is open, the first 10 independent practices get the complete service for $100 a month, locked in for as long as they remain customers. Same service, not a reduced tier.
+
+### What does Google Business Profile management include?
+We keep your Google Business Profile accurate and complete: business information, hours, holiday hours, services, categories, photos, and the fixes when Google changes or "suggests" something wrong. We check it routinely, post updates where they make sense, and make changes the same way as on the site: you email, we do it. Replying to reviews stays with you, because replies land better in your own voice; we'll show you how if you want.
+
+### Do you write blog posts?
+If you want them. Articles that answer the questions patients search for, written in plain language in your practice's voice. Each one is drafted with AI assistance, read by a practicing dentist for accuracy, and then sent to you for approval before it goes up. It is optional and included in the monthly price; there is no content add-on.
+
+### Can I get a free review of my current website?
+Yes, two ways. Dental Website Review is root's diagnostic framework as a free ChatGPT plugin: give it your website address and it walks through the site as eight kinds of patient and says what to fix first, with no sign-up and no follow-up from us. Or tell us about your practice through the contact form, include the website, and we go through it by hand the same way and reply with what we'd fix or build. Neither obliges you to anything.
+
+### What happens when I cancel?
+You email us and stop paying. There is no notice period, no termination fee, and no remaining term to pay out. The domain is already registered in your name, so nothing has to be transferred. We hand over the site files and help move everything wherever you are going, and the site stays live while you do.
+
+### How long does launch take?
+About two to three weeks from kickoff. We interview you about the practice, write the pages, and design the site around your real photos. You review drafts along the way, and nothing goes live without your okay. The things we need from you: a short conversation, your photos (or a plan to get them), and a review of the copy.
+
+### Can I move my existing website to root?
+Yes. We carry over whatever is worth keeping (pages, copy, photos, reviews) and rebuild the rest. If your domain is held by your current vendor, we help get it into your own account first. Old addresses redirect to the new pages so links and search rankings carry over, and the switch happens in one step once the new site is approved.
+
+### What counts as a solo practice?
+A practice that is owned and run by the dentist. Associates, hygienists, and a second location under the same owner all qualify. Multi-location groups and DSOs are not who root is built for; they need more than a few hours a month and a different kind of vendor.
+
+## Free resources
+
+Source: https://root.site/free-resources (checked on 2026-12-05)
+
+### How to tell if your dental website is doing its job (free PDF guide, 21 pages)
+Five checks you can run on your phone tonight, and the deeper guide for when you want to go further. The test root runs on every site it builds or reviews, written down so a practice can run it itself. It opens with a patient whose tooth hurts at 9 p.m., follows them through root's own demo practice before and after a fix, and ends with a worksheet for the one finding you choose to act on. Sent by email from the free resources page or from the post https://root.site/writing/how-to-tell-if-your-dental-website-is-doing-its-job. There is no mailing list and no follow-up sequence.
+
+### ProofQL (https://proofql.dev)
+Reviews, searched by meaning. Bring your existing customer reviews and ProofQL finds the one that answers the question a visitor has right now. It searches by meaning, not keywords; each page asks for the review it needs through a small widget or the API; it never rewrites a review. Started on dental sites; works for any site with reviews.
+
+### Dental Website Review for ChatGPT (free ChatGPT plugin)
+Ask ChatGPT to read your website the way patients do, then tell you what to fix first. It reads the pages a patient would (contact, new patients, emergency, insurance), opens the site in a real phone-sized browser to check whether Call or Book is on the first screen and whether the taps work, flags advertising trackers on pages where patients type health or insurance details, and names the page and quotes what it saw for every finding. Listing: https://chatgpt.com/plugins/plugin_asdk_app_6ae17d8d2e0c819192fcaad617d0d394
+
+The eight patients the review walks a site as: someone in pain; a family choosing a dentist; a nervous patient; someone considering cosmetic work; someone who wants to book now; an older patient; someone checking insurance and cost; someone who wants answers online.
+
+## Dental Website Review
+
+Source: https://root.site/dental-website-review (checked on 2026-12-05)
+
+Dental Website Review is a free ChatGPT plugin from root. It reviews a dental practice's website the way patients actually use it, and tells the dentist and their web developer what to fix first. It is the same framework root uses when building and reviewing sites, and it costs nothing to run.
+
+How to use it: open Dental Website Review in ChatGPT, then ask something like "Review my dental practice website: yourpractice.com". You can also ask for one thing, such as "Is my site easy to use on a phone?"
+
+What it looks at: whether a patient can call and book from their phone without hunting; whether insurance, payment, new-patient and emergency information is easy to find; how the site looks and works in a real phone browser; page titles, structured data and other basics search engines rely on; accessibility basics; privacy risks such as advertising trackers on pages where patients enter health information.
+
+What it doesn't do: it only reads public pages and doesn't log in or ask for passwords; it never submits forms, books appointments or contacts the practice; it doesn't need, and shouldn't be given, any patient information; it doesn't give legal advice or promise search rankings.
+
+Who makes it: Dental Website Review is made by root., a web studio that builds websites for independent dental practices. root. is operated by Ook Studio LLC. Questions go to platte@root.site. Website owners who don't want their site reviewed can block the user agent DentalWebsiteReview in robots.txt (see https://root.site/dental-website-review/support). Privacy: https://root.site/dental-website-review/privacy. Terms: https://root.site/dental-website-review/terms.
+
+## Demos
+
+Source: https://root.site/demos (checked on 2026-12-05)
+
+Example practices, built end to end. They are real sites; you just can't book a real appointment.
+- Stillwater Dental (family and general dentistry): https://stillwater.demo.root.site
+- Treehouse Pediatric Dentistry (pediatric dentistry): https://treehouse.demo.root.site
+
+## Writing
+
+Source: https://root.site/writing (checked on 2026-12-05). Long guides on dental websites and getting found on Google, kept current, and shorter notes. Every post is by Platte Gruber. Dates are publication and, where present, last substantive update.
+
+### Pillar guides
+- [Dental Website Design: A Practice Owner's Guide](https://root.site/writing/dental-website-design-complete-guide): a practical guide to planning a dental website, comparing proposals, reviewing the design, protecting your accounts, and knowing what is ready to launch. 2026-06-08, updated 2026-10-31.
+- [Google Business Profile for Dentists: The Complete Guide](https://root.site/writing/google-business-profile-for-dentists): claim and verify a Google profile, choose categories, handle reviews, fix booking links, and keep the right information live. 2026-08-10, updated 2026-10-30.
+- [Dental SEO: How Patients Find Your Practice Online](https://root.site/writing/how-dental-practices-get-found-online): dental SEO, Google Maps, reviews, and AI search; what to fix and how to measure inquiries and appointments. 2026-06-15, updated 2026-10-30.
+- [How to Tell If Your Dental Website Is Doing Its Job](https://root.site/writing/how-to-tell-if-your-dental-website-is-doing-its-job): the test root runs on every site, five checks to run on a phone, and the free 21-page guide. 2026-10-29.
+
+### Costs and value
+- [How Much Does a Dental Website Cost in 2026? An Honest, Itemized Breakdown](https://root.site/writing/how-much-does-a-dental-website-cost): published vendor prices, what each line item costs wholesale, and which large vendors do not publish a price. 2026-06-29, updated 2026-10-27.
+- [What root Costs, and What's Included](https://root.site/writing/what-root-costs): what the $249 a month covers, what it costs root to provide, why there is no setup fee or contract, the founding offer, and who root is the wrong choice for. 2026-08-17, updated 2026-10-27.
+- [What Dental Marketing Really Costs, and What It's Worth](https://root.site/writing/what-dental-marketing-really-costs): budget ranges, cost per new patient, agency fees, and how to tell whether the spend is working. 2026-06-22, updated 2026-10-27.
+- [What Is a New Dental Patient Actually Worth?](https://root.site/writing/what-is-a-new-dental-patient-worth): where the widely quoted $4,220 figure comes from, why it is gross production rather than profit, and a defensible number. 2026-07-27, updated 2026-10-27.
+- [CPA vs LTV: The Only Dental Marketing Math That Matters](https://root.site/writing/cpa-vs-ltv-dental-marketing-math): cost per lead versus cost per booked patient, and the gap between them. 2026-08-31.
+- [Do You Actually Own Your Dental Website?](https://root.site/writing/do-you-actually-own-your-dental-website): the five things ownership means, how to check each, and what US copyright law says. 2026-08-03.
+
+### Choosing and changing providers
+- [Custom vs Template Dental Websites: What's the Real Difference?](https://root.site/writing/custom-vs-template-dental-websites): what differs between custom and template dental sites, and what the data does and does not support about speed and conversion. 2026-07-13.
+- [Webflow vs WordPress for Dental Practices](https://root.site/writing/webflow-vs-wordpress-for-dental-practices): 2026 pricing, security and speed data, and the HIPAA question. 2026-08-24.
+- [Changing Dental Website Companies? Don't Cancel the Old One Yet.](https://root.site/writing/changing-dental-website-companies): a handoff checklist: protect email, keep links working, test before cancelling. 2026-10-28.
+- [Why I Only Build Websites for Dental Practices](https://root.site/writing/why-i-only-build-websites-for-dental-practices): why root works with one industry and what that focus changes in the work. 2026-07-06, updated 2026-10-27.
+
+### Getting found
+- [Why Isn't My Dental Practice Showing Up on Google?](https://root.site/writing/why-isnt-my-dental-practice-showing-up-on-google): what decides the map pack (usually distance), what a practice can fix, and which industry statistics have no source. 2026-07-20.
+- [Will ChatGPT and Gemini Send You Patients? AI Search for Dentists](https://root.site/writing/will-chatgpt-and-gemini-send-you-patients): whether patients find dentists through AI assistants, where the assistants get their answers, and what to fix first. 2026-09-07.
+- [Why Your Dental Website Is Slow](https://root.site/writing/why-your-dental-website-is-slow): what is in the wait on a phone, why it is usually not the practice's fault, and how to check a site in two minutes. 2026-09-14.
+
+### Practice checklists
+- [What to Put on a Dental Practice's New Patient Page](https://root.site/writing/dental-practice-new-patient-page): appointments, insurance, first visits, forms, directions, and the details patients need. 2026-10-27.
+- [A Holiday Hours Checklist for Your Dental Practice Website](https://root.site/writing/dental-practice-holiday-hours-checklist): make the website, Google hours, voicemail, and appointment requests agree before the office closes. 2026-11-05.
+- [A New Dentist Is Joining Your Practice. Is Your Website Ready?](https://root.site/writing/when-a-new-dentist-joins-your-practice): introducing a new dentist online: biographies, scheduling, insurance, Google profiles. 2026-11-09.
+- [Moving Your Dental Practice? Don't Send Patients to the Old Address](https://root.site/writing/moving-your-dental-practice-online-checklist): updating the website, Google listing, directions, and appointment reminders when an office moves. 2026-11-23.
+- [Changing Dental Insurance Networks? Don't Forget Your Website.](https://root.site/writing/dental-insurance-network-change-website-checklist): updating the website, booking tools, and patient instructions when joining or leaving an insurance network. 2026-11-30.
+- [You don't need a chatbot](https://root.site/writing/you-dont-need-a-chatbot): a short note on why a patient with a question at 2 a.m. would rather email than talk to a chat widget. 2026-02-18.
+- [Your Customers Already Said It Better. Introducing ProofQL.](https://root.site/writing/introducing-proofql): why root built ProofQL for its dental clients and then opened it to any site with reviews. 2026-10-27.
+
+## Contact
+
+Source: https://root.site/#contact (checked on 2026-12-05)
+
+The contact form on the homepage is the one way to start. Describe the practice and include the current website; Platte reviews it by hand and replies with what they would fix or build. Email: platte@root.site. Operated by Ook Studio LLC, Nebraska, United States.

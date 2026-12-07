@@ -1,12 +1,15 @@
 import { demos } from '$lib/config/demos';
-import { breadcrumbSchema } from '$lib/seo';
+import { breadcrumbSchema, webPageSchema } from '$lib/seo';
 
 export const prerender = true;
 
 export const load = () => ({
-	title: 'Demos — root.',
+	title: 'Example dental practice websites — root.',
 	description:
-		'Example solo-practice dental sites, built end to end. Click around and see what a root. site feels like.',
-	jsonld: [breadcrumbSchema([{ name: 'Demos', path: '/demos' }])],
+		'Two complete example sites for independent dental practices, built by root. end to end: Stillwater Dental (family dentistry) and Treehouse Pediatric Dentistry. Click around and see what yours would feel like.',
+	jsonld: [
+		webPageSchema({ type: 'CollectionPage', path: '/demos', name: 'Demos', hasBreadcrumb: true }),
+		breadcrumbSchema([{ name: 'Demos', path: '/demos' }])
+	],
 	demos
 });

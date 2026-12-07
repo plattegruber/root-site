@@ -1,13 +1,19 @@
+import { guide } from '$lib/config/guide';
 import { resources } from '$lib/config/resources';
-import { breadcrumbSchema, documentSchema, softwareSchema } from '$lib/seo';
+import { breadcrumbSchema, documentSchema, softwareSchema, webPageSchema } from '$lib/seo';
 
 export const prerender = true;
 
 export const load = () => ({
-	title: 'Free resources — root.',
-	description:
-		'A free 21-page guide to telling whether your dental website is doing its job, plus the tools root built for its own dental clients and released for anyone to use: ProofQL, which finds the right customer review for each page, and Dental Website Review, a free ChatGPT plugin that reads a practice website the way patients do.',
+	title: 'Free resources for dental practice websites — root.',
+	description: `A free ${guide.pages}-page guide to whether your dental website is doing its job, plus two free tools root built for its dental clients: ProofQL and Dental Website Review for ChatGPT.`,
 	jsonld: [
+		webPageSchema({
+			type: 'CollectionPage',
+			path: '/free-resources',
+			name: 'Free resources',
+			hasBreadcrumb: true
+		}),
 		breadcrumbSchema([{ name: 'Free resources', path: '/free-resources' }]),
 		...resources.map((r) => (r.form === 'guide' ? documentSchema(r) : softwareSchema(r)))
 	],

@@ -1,21 +1,20 @@
-import { breadcrumbSchema, PERSON_ID } from '$lib/seo';
+import { breadcrumbSchema, webPageSchema, PERSON_ID } from '$lib/seo';
 import { site } from '$lib/config/site';
 
 export const prerender = true;
 
 export const load = () => ({
 	title: `About ${site.person.name} — root.`,
-	description: `${site.person.name} builds and looks after every root site from ${site.person.location}. root is the dental web agency for solo practices: custom websites and Google presence, taken care of, with no agency middlemen.`,
+	description: `${site.person.name} builds and looks after every root site from ${site.person.location}. One person, independent dental practices only, no agency middlemen.`,
 	jsonld: [
-		breadcrumbSchema([{ name: 'About', path: '/about' }]),
 		// Marks this page as being about the founder node the layout emits.
-		{
-			'@context': 'https://schema.org',
-			'@type': 'AboutPage',
-			'@id': `${site.url}/about#page`,
-			url: `${site.url}/about`,
+		webPageSchema({
+			type: 'AboutPage',
+			path: '/about',
 			name: `About ${site.person.name}`,
-			mainEntity: { '@id': PERSON_ID }
-		}
+			mainEntity: { '@id': PERSON_ID },
+			hasBreadcrumb: true
+		}),
+		breadcrumbSchema([{ name: 'About', path: '/about' }])
 	]
 });

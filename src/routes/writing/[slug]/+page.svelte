@@ -10,8 +10,10 @@ section having to know about heading levels in advance.
 Above the title: the date, the reading time and, on pillar guides, a
 badge. Pillar guides also get an "In this guide" contents box between
 the header image and the body (the h2 list comes from the server load,
-the ids from the rehype plugin in svelte.config.js). Every post ends on
-"Keep reading": the author's picks, else the other pillar guides.
+the ids from the rehype plugin in svelte.config.js). A post with `faq:`
+frontmatter ends on a "Questions" section rendered from it (the same
+pairs the FAQPage markup carries), then "Keep reading": the author's
+picks, else the other pillar guides.
 -->
 <script lang="ts">
 	import { Header, Footer } from '$lib/components/layout';
@@ -21,7 +23,7 @@ the ids from the rehype plugin in svelte.config.js). Every post ends on
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
-	const { post, Body, minutes, headings, related } = $derived(data);
+	const { post, Body, minutes, headings, related, faq } = $derived(data);
 </script>
 
 <Header currentPage="writing" />
@@ -103,6 +105,26 @@ the ids from the rehype plugin in svelte.config.js). Every post ends on
 			<Prose>
 				<Body />
 			</Prose>
+
+			<!--
+				The post's `faq:` frontmatter, rendered verbatim (plain text, so
+				each answer is exactly the string in the FAQPage markup).
+			-->
+			{#if faq.length}
+				<section aria-labelledby="questions" class="mt-14 max-w-[640px]">
+					<h2 id="questions" class="m-0 font-serif text-[26px] leading-[1.25] font-normal text-ink">
+						Questions
+					</h2>
+					<dl class="m-0 mt-4">
+						{#each faq as item (item.q)}
+							<div class="border-t border-stone py-5">
+								<dt class="m-0 font-sans text-[17px] font-medium text-charcoal">{item.q}</dt>
+								<dd class="m-0 mt-2 font-sans text-[15px] leading-[1.65] text-clay">{item.a}</dd>
+							</div>
+						{/each}
+					</dl>
+				</section>
+			{/if}
 
 			<footer class="mt-16 border-t border-stone pt-8">
 				{#if related.length}

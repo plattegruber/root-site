@@ -43,6 +43,12 @@ export type Resource = {
 	statusLabel?: string;
 	/** Optional second link under the buttons (an announcement, a guide). */
 	more?: { label: string; href: string };
+	/**
+	 * The tool's own page on this site, when it has one. Gives the
+	 * SoftwareApplication node a stable @id there and makes it the node's
+	 * `url`; an external `href` then becomes `installUrl`.
+	 */
+	page?: string;
 	/** Schema.org applicationCategory for the SoftwareApplication node. Absent for the guide. */
 	category?: string;
 	/**
@@ -91,7 +97,7 @@ export const resources: Resource[] = [
 			'Searches by meaning, not keywords. “Gentle with kids” finds the review that never used those words.',
 			'Each page asks for the review it needs. A small widget or the API puts it there.',
 			'Never rewrites a review. The words stay exactly as the customer wrote them.',
-			'Started on dental sites. Works for anyone with a pile of reviews and pages that could use them.'
+			'Free tier meant to be enough for a small business for good; a paid plan is announced but billing is not open yet.'
 		],
 		image: {
 			src: '/resources/proofql.webp',
@@ -130,6 +136,7 @@ export const resources: Resource[] = [
 		cta: 'Open in ChatGPT',
 		status: 'live',
 		more: { label: 'How the review works', href: '/dental-website-review' },
+		page: '/dental-website-review',
 		category: 'UtilitiesApplication'
 	}
 ];

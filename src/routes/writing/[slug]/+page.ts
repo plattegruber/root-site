@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { posts } from '$lib/config/blog';
 import { site } from '$lib/config/site';
-import { articleSchema, breadcrumbSchema, faqSchema } from '$lib/seo';
+import { articleSchema, breadcrumbSchema, faqSchema, serviceOffersSchema } from '$lib/seo';
 import type { PostMetadata } from '$lib/config/blog';
 import type { PageLoad } from './$types';
 
@@ -36,9 +36,15 @@ export const load: PageLoad = async ({ params, data }) => {
 				{ name: 'Writing', path: '/writing' },
 				{ name: post.title, path: `/writing/${post.slug}` }
 			]),
-			// Posts with a Q&A section carry FAQPage schema for rich results.
-			...(faq?.length ? [faqSchema(faq)] : [])
+			// FAQPage is a machine-readable copy of the Questions section
+			// rendered under the body; Google shows no FAQ rich result
+			// (deprecated 2026-05-07).
+			...(faq?.length ? [faqSchema(faq)] : []),
+			// The one post that shows the price on screen.
+			...(post.slug === 'what-root-costs' ? serviceOffersSchema() : [])
 		],
+		// The same Q&A the FAQPage block describes, so markup and page agree.
+		faq: faq ?? [],
 		post,
 		Body: mod.default as typeof mod.default
 	};

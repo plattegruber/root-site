@@ -53,7 +53,7 @@ What holds the slot instead? Yelp. It appeared in ChatGPT's structured business-
 
 So for a US dental practice in late 2026, ChatGPT's picture of you is assembled mostly from Yelp, Google, and your own website. Not Foursquare. And that will change again the next time someone signs a licensing deal, which is the actual lesson here: don't rebuild your marketing around a partnership. Partnerships have a shelf life. Your Google Business Profile doesn't.
 
-> If you'd rather not audit all of this yourself, that's what my [free visibility audit](https://root.site/#contact) is for. I look at your Google Business Profile, your reviews, your Yelp listing, and your site, then send you a plain-English list of what's wrong and what it's costing you. No pitch attached — take the list and fix it yourself if you want.
+> If you'd rather not audit all of this yourself, that's what my [free visibility audit](/#contact) is for. I look at your Google Business Profile, your reviews, your Yelp listing, and your site, then send you a plain-English list of what's wrong and what it's costing you. No pitch attached — take the list and fix it yourself if you want.
 
 ## What about Google's AI Overviews and AI Mode?
 
@@ -63,7 +63,7 @@ AI Overviews — the paragraph Google writes at the top of some results — now 
 
 That sounds alarming until you look at which searches it eats. Overviews mostly answer informational questions: "is a root canal painful," "how much does a crown cost." The patient who was going to read that and not book anyway. The "dentist near me, I need an appointment" searcher still ends up in the map pack, because an AI paragraph can't get them an appointment.
 
-Google's AI Mode grounds its local answers directly in Maps data — over 250 million businesses and places — which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how dental practices get found online](https://root.site/writing/how-dental-practices-get-found-online).
+Google's AI Mode grounds its local answers directly in Maps data — over 250 million businesses and places — which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
 
 One development worth knowing: Zocdoc and Google struck a deal letting patients book appointments inside Gemini. Booking is moving into the chat window. That's a longer-term shift, and it's another argument for making sure whatever directory data represents you is accurate.
 
@@ -103,9 +103,9 @@ In order of return:
 
 Notice that none of these five are AI-specific. That's not me dodging the question — it's the actual finding. Every serious source I read, including Google's own guidance, lands in the same place: showing up in AI provider search takes the same fundamentals as ranking in ordinary search.
 
-So when someone quotes you $800 a month for an "AI visibility program," ask what they'll do that isn't on this list. Sometimes there's a real answer. Usually it's the fundamentals with a 2026 sticker on the box, and a dashboard. ([You don't need a chatbot](https://root.site/writing/you-dont-need-a-chatbot) either, while we're on the subject.)
+So when someone quotes you $800 a month for an "AI visibility program," ask what they'll do that isn't on this list. Sometimes there's a real answer. Usually it's the fundamentals with a 2026 sticker on the box, and a dashboard. ([You don't need a chatbot](/writing/you-dont-need-a-chatbot) either, while we're on the subject.)
 
-If you want a second pair of eyes on where your practice actually stands, the [free visibility audit](https://root.site/#contact) is open. I'll tell you what I find either way. No pressure.
+If you want a second pair of eyes on where your practice actually stands, the [free visibility audit](/#contact) is open. I'll tell you what I find either way. No pressure.
 
 ## Sources
 

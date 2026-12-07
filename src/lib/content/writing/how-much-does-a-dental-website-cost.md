@@ -97,7 +97,7 @@ That's not a criticism. Time is the expensive part and it should be. But it does
 
 For reference, US web design firms most commonly bill $100–$149 an hour. At that rate, a $249 monthly fee buys about two hours of professional time. I'd rather you think of my price that way than as "cheap," because the honest argument for it isn't that it's cheap — it's that a small practice needs about that much attention a month, spread across the site and the Google listing, and shouldn't have to buy it in four-figure blocks. ([The full breakdown of what that hour goes to is here.](/writing/what-root-costs))
 
-> If you want to know what your current setup is actually costing you, there are two free ways to find out. [Dental Website Review](https://root.site/dental-website-review) is my diagnostic framework as a ChatGPT plugin: give it your address and it tells you what to fix first, no sign-up. Or [tell me about your practice](https://root.site/#contact) and I'll go through your site, your hosting, your Google Business Profile, and your reviews by hand and send you a plain list of what's working and what isn't. No pitch attached. Take the list to your current vendor if you like.
+> If you want to know what your current setup is actually costing you, there are two free ways to find out. [Dental Website Review](/dental-website-review) is my diagnostic framework as a ChatGPT plugin: give it your address and it tells you what to fix first, no sign-up. Or [tell me about your practice](/#contact) and I'll go through your site, your hosting, your Google Business Profile, and your reviews by hand and send you a plain list of what's working and what isn't. No pitch attached. Take the list to your current vendor if you like.
 
 ## What about the monthly fee?
 
@@ -111,7 +111,7 @@ Three things to check on any monthly agreement:
 
 **Whether you can take the site with you.** DocSites' FAQ answers this plainly: because their templates are proprietary, you may not take the website elsewhere after cancelling — though any content you provided is yours to keep. I want to give them credit for saying so in writing, because most vendors don't. But read that sentence twice. On that model you are not buying a website. You are renting one, and the setup fee is a deposit on a rental.
 
-That distinction matters more than any price on this page, and I gave it its own post: [do you actually own your dental website?](https://root.site/writing/do-you-actually-own-your-dental-website)
+That distinction matters more than any price on this page, and I gave it its own post: [do you actually own your dental website?](/writing/do-you-actually-own-your-dental-website)
 
 ## Is there a "dental tax"?
 
@@ -142,7 +142,7 @@ Mine is: you email me, I do it, usually same day. That's the whole arrangement.
 
 One last free resource that almost nobody links to: the ADA publishes a **sample website development agreement** covering domain ownership, copyright, and trademarks. It's free, it's written for dentists, and it's a better starting point than anything a vendor will hand you. Link's in the sources below.
 
-If you'd rather just talk it through, [get in touch](https://root.site/#contact). Happy to tell you what I'd do even if it isn't hire me.
+If you'd rather just talk it through, [get in touch](/#contact). Happy to tell you what I'd do even if it isn't hire me.
 
 ## Sources
 

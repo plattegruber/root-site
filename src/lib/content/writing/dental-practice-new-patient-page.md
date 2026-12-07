@@ -122,7 +122,7 @@ I build and maintain websites for independent, dentist-owned practices. That mea
 
 It's $249 a month, with no setup fee and no contract. The first ten founding practices get the same service for $100 a month for as long as they remain customers. ([The full breakdown of the number is here.](/writing/what-root-costs))
 
-If you want another set of eyes on your new patient page, [send me your website](https://root.site/#contact). I'll tell you what I'd change and why. You can use the suggestions whether we work together or not. If you'd rather check it yourself first, [Dental Website Review](https://root.site/dental-website-review) is the same walk-through as a free ChatGPT plugin.
+If you want another set of eyes on your new patient page, [send me your website](/#contact). I'll tell you what I'd change and why. You can use the suggestions whether we work together or not. If you'd rather check it yourself first, [Dental Website Review](/dental-website-review) is the same walk-through as a free ChatGPT plugin.
 
 ## Questions
 

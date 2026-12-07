@@ -32,7 +32,7 @@ I build hand-coded sites and use neither, which means I have no affiliate relati
 
 One census of roughly 170,000 dentist websites found WordPress powering about 30% of them — notably _below_ the ~41% web-wide average. The gap is made up by closed dental vendor platforms.
 
-So for most practice owners reading this, the live question isn't which of these two to pick. It's whether you should be on a vendor platform you cannot leave. I covered that in [do you actually own your dental website?](https://root.site/writing/do-you-actually-own-your-dental-website) — and if you're currently on ProSites or similar, read that one first. Both Webflow and WordPress are improvements on that situation.
+So for most practice owners reading this, the live question isn't which of these two to pick. It's whether you should be on a vendor platform you cannot leave. I covered that in [do you actually own your dental website?](/writing/do-you-actually-own-your-dental-website) — and if you're currently on ProSites or similar, read that one first. Both Webflow and WordPress are improvements on that situation.
 
 ## What each actually costs
 
@@ -115,7 +115,7 @@ The structural point is simple. WordPress.org lists over **72,000 free plugins**
 
 To be fair to WordPress: core itself is well-defended, automatic background updates have measurably cut core exploitation, and a WordPress site with a real maintenance relationship is perfectly safe. The problem isn't WordPress. It's unmaintained WordPress, which is most of it.
 
-> If you're not sure what your current site is running or when it was last updated, the [free visibility audit](https://root.site/#contact) covers that — platform, plugin count, load speed, and whether anything's obviously out of date. Plain list, no pitch.
+> If you're not sure what your current site is running or when it was last updated, the [free visibility audit](/#contact) covers that — platform, plugin count, load speed, and whether anything's obviously out of date. Plain list, no pitch.
 
 ## HIPAA: the dental-specific part nobody covers
 
@@ -153,9 +153,9 @@ For a small dental site that's mostly static pages plus one contact form, that e
 
 **Consider a hand-built static site if** what you want is the smallest possible attack surface — no database, no PHP, no admin login, no plugin layer, so the entire 91%-of-vulnerabilities category structurally doesn't apply. That's what I build, and the honest framing is "there's nothing there to patch," not "it can't be hacked." And per that Next.js number: hand-built earns you speed, it doesn't inherit it.
 
-Whichever you pick, the things that actually get you patients are the same, and they're covered in [how dental practices get found online](https://root.site/writing/how-dental-practices-get-found-online). The platform is a smaller decision than it feels like while you're making it.
+Whichever you pick, the things that actually get you patients are the same, and they're covered in [how dental practices get found online](/writing/how-dental-practices-get-found-online). The platform is a smaller decision than it feels like while you're making it.
 
-If you want an outside opinion on what you're currently running, [get in touch](https://root.site/#contact). No pressure either way.
+If you want an outside opinion on what you're currently running, [get in touch](/#contact). No pressure either way.
 
 ## Sources
 

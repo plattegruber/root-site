@@ -78,7 +78,7 @@ So: **roughly $500–$800 a year of production per active general-practice patie
 
 One more number from the ADA data that ought to be famous and isn't: the **median** annual dental expenditure is **$254**, against a mean of $685. The distribution is wildly skewed — the 90th percentile and up is 4.2% of the population, and they pull the average up for everyone else. A lifetime value built on the mean describes a patient who mostly doesn't exist.
 
-> If you're trying to work out whether your marketing is actually paying for itself, the [free visibility audit](https://root.site/#contact) is a decent starting point — I'll tell you where your patients are actually coming from and what's leaking. No charge, no pitch.
+> If you're trying to work out whether your marketing is actually paying for itself, the [free visibility audit](/#contact) is a decent starting point — I'll tell you where your patients are actually coming from and what's leaking. No charge, no pitch.
 
 ## How long do patients actually stay?
 
@@ -110,13 +110,13 @@ Three things follow, and none of them are "so don't market."
 
 **Discard the unsourced numbers.** If you see $10,000, $12,000, or $15,000 per patient, check whether anything is cited. In my reading, nothing ever is. Those figures require tenure and annual spend well above what the ADA's own research finds, and they're usually published by someone selling the thing whose return they're calculating.
 
-**Use contribution, not production, when you evaluate spend.** A campaign that costs $400 per acquired patient looks fine against $4,220 and looks very different against $1,600 of contribution spread over six years. That's the arithmetic that actually decides whether something's working, and it's the subject of [CPA vs LTV: the only dental marketing math that matters](https://root.site/writing/cpa-vs-ltv-dental-marketing-math).
+**Use contribution, not production, when you evaluate spend.** A campaign that costs $400 per acquired patient looks fine against $4,220 and looks very different against $1,600 of contribution spread over six years. That's the arithmetic that actually decides whether something's working, and it's the subject of [CPA vs LTV: the only dental marketing math that matters](/writing/cpa-vs-ltv-dental-marketing-math).
 
 **Notice that retention is cheaper than acquisition.** The average practice has 46% of its active patients with nothing on the books. Fixing that is free relative to buying new patients, and it moves the same number.
 
 And the honest self-interested note: at roughly $1,200–$2,000 of contribution per patient, a website costing $249 a month — $2,988 a year — pays for itself if it brings in two or three patients a year. I'd rather you do that math with the real figure than a flattering one. If it doesn't work out, don't buy the website.
 
-If you want help figuring out where your patients are actually coming from, [get in touch](https://root.site/#contact). No pressure either way.
+If you want help figuring out where your patients are actually coming from, [get in touch](/#contact). No pressure either way.
 
 ## Sources
 

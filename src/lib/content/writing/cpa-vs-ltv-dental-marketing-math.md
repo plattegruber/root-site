@@ -100,7 +100,7 @@ Why don't they book? The report categorizes 1.16 million lost opportunities:
 
 That insurance ratio is the one I'd stare at. A third of your lost bookings are financial, and they're overwhelmingly not "you're too expensive." They're "I couldn't work out whether you take my plan." That is a content problem, and it's fixable for free.
 
-> If you want to know what your own version of this funnel looks like, the [free visibility audit](https://root.site/#contact) covers the parts I can see from outside — whether your insurance list is findable, whether your phone number works on mobile, where your calls are likely coming from. Plain list, no pitch.
+> If you want to know what your own version of this funnel looks like, the [free visibility audit](/#contact) covers the parts I can see from outside — whether your insurance list is findable, whether your phone number works on mobile, where your calls are likely coming from. Plain list, no pitch.
 
 ## Where the 3:1 rule comes from
 
@@ -122,7 +122,7 @@ More than half of a practice's inbound demand arrives through a free Google list
 
 That's not an argument against having a good site. It's an argument about what the site is _for_. Roughly 45% of lost bookings in that dataset were financial-barrier or service-fit — insurance confusion and "do you even do this, are you even near me." Both of those are answered by pages on your website. A site that states your insurance list plainly and says where you are and what you do is attacking the largest addressable category of lost bookings in the data. A site that looks lovely and says "we accept most major insurance plans" is not.
 
-The fuller version of that argument is in [how dental practices get found online](https://root.site/writing/how-dental-practices-get-found-online).
+The fuller version of that argument is in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
 
 <!-- PLACEHOLDER: simple funnel graphic of the 100 calls → 21 booked → 0.7 recovered figures -->
 
@@ -130,7 +130,7 @@ The fuller version of that argument is in [how dental practices get found online
 
 Four steps, in this order:
 
-**1. Work out contribution, not production.** A patient producing $500–$800 a year for five or six years, at ~60% overhead, contributes roughly $1,200–$2,000. That's the real ceiling on what you can pay to acquire one. The workings are in [what is a new dental patient actually worth?](https://root.site/writing/what-is-a-new-dental-patient-worth)
+**1. Work out contribution, not production.** A patient producing $500–$800 a year for five or six years, at ~60% overhead, contributes roughly $1,200–$2,000. That's the real ceiling on what you can pay to acquire one. The workings are in [what is a new dental patient actually worth?](/writing/what-is-a-new-dental-patient-worth)
 
 **2. Measure cost per booked patient, not per lead.** Take your channel spend, divide by patients who actually showed up. If you don't have that number, that's the first thing to fix.
 
@@ -138,11 +138,11 @@ Four steps, in this order:
 
 **4. Then look at the free stuff.** Call answering, follow-up on the ones who didn't book, and an insurance page that answers the actual question. In that dataset the average practice followed up on 38% of walk-aways and the best operators exceeded 80%. Closing that gap costs nothing and works on patients you've already paid for.
 
-For budget context: the ADA puts average gross billings for a general practice at $965,660. The 3–8% of revenue that consultants typically suggest is $29,000–$77,000 a year, or $2,400–$6,400 a month. I broke down where that goes in [what dental marketing really costs](https://root.site/writing/what-dental-marketing-really-costs).
+For budget context: the ADA puts average gross billings for a general practice at $965,660. The 3–8% of revenue that consultants typically suggest is $29,000–$77,000 a year, or $2,400–$6,400 a month. I broke down where that goes in [what dental marketing really costs](/writing/what-dental-marketing-really-costs).
 
 And the backdrop matters. As of mid-2026, dental practice costs are up 23% since January 2021 while reimbursement is up 19%, and 24% of dentists report not being busy enough. In that environment the cheapest patient is the one you already have on the books and haven't called back.
 
-If you want a second opinion on where your money's going, [get in touch](https://root.site/#contact). No pressure either way.
+If you want a second opinion on where your money's going, [get in touch](/#contact). No pressure either way.
 
 ## Sources
 

@@ -47,7 +47,7 @@ Practices tend to think of the website as one object. It isn't. Here's what actu
 </table>
 </div>
 
-You can own the domain and the words and still have nothing you can take anywhere. That's the situation most template-platform practices are in, and I wrote about how that plays out in [custom vs template dental websites](https://root.site/writing/custom-vs-template-dental-websites).
+You can own the domain and the words and still have nothing you can take anywhere. That's the situation most template-platform practices are in, and I wrote about how that plays out in [custom vs template dental websites](/writing/custom-vs-template-dental-websites).
 
 The ADA is blunt about it, and worth quoting because it's the ADA saying it rather than a vendor: make sure you own your website, including everything from the domain name to the content and the code. Some practices that moved to a new vendor have had to start from scratch.
 
@@ -75,7 +75,7 @@ The Supreme Court dealt with this in _Community for Creative Non-Violence v. Rei
 
 Websites, logos, and photographs don't appear on that list of nine. Whether a particular website could be squeezed into one of those categories is a legal question I'm not qualified to answer, and the Copyright Office doesn't address websites by name. But it's the reason careful contracts don't rely on work-for-hire language alone — they add a present assignment ("Vendor hereby irrevocably assigns to Client all right, title and interest…"). **If your contract says only "work made for hire," have a lawyer tell you what it actually accomplished.**
 
-> If you're not sure what shape your current setup is in, the [free visibility audit](https://root.site/#contact) includes a look at who's on your domain and what platform you're locked into. I'll tell you what I find whether or not you ever hire me.
+> If you're not sure what shape your current setup is in, the [free visibility audit](/#contact) includes a look at who's on your domain and what platform you're locked into. I'll tell you what I find whether or not you ever hire me.
 
 ## What real dental contracts say
 
@@ -127,7 +127,7 @@ The ADA's own closing advice on this is the right note to end on: have your atto
 
 My answers, since it would be strange not to give them: the domain goes in your account under your email, you own everything I make for you, there's no contract, and if you leave I hand over the files and help you move. That's not generosity — it's just what the arrangement should be.
 
-If you want a hand working out what you currently own, [get in touch](https://root.site/#contact). No pressure either way.
+If you want a hand working out what you currently own, [get in touch](/#contact). No pressure either way.
 
 ## Sources
 

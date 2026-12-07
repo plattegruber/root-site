@@ -66,7 +66,7 @@ Duda and Wix are template platforms. They're at the top. WordPress is at the bot
 
 The reason isn't that templates are magic. It's that hosted template platforms control the whole stack: they decide the hosting, the image handling, the script loading, and there's no plugin layer for anyone to bolt eleven things onto. A hand-built site can beat all of them, and mine do. But "custom" by itself buys you the ceiling, not the result.
 
-The speed question still matters — Google's own research found that as a page goes from one second to three, the probability of a visitor bouncing rises 32%, and at ten seconds it's up 123%. It matters a great deal. It just isn't decided by whether your site started as a template. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](https://root.site/writing/why-your-dental-website-loads-too-slowly).
+The speed question still matters — Google's own research found that as a page goes from one second to three, the probability of a visitor bouncing rises 32%, and at ten seconds it's up 123%. It matters a great deal. It just isn't decided by whether your site started as a template. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](/writing/why-your-dental-website-loads-too-slowly).
 
 ## What about duplicate content?
 
@@ -80,7 +80,7 @@ What I'd rather point at is ProSites' own blog, which sells templates and still 
 
 The fix, incidentally, isn't necessarily a custom build. It's writing your own service pages about your own town, your own insurance list, your own hours. You can do that on a template.
 
-> Not sure which category your current site falls into? The [free visibility audit](https://root.site/#contact) covers it — I'll tell you what platform you're actually on, how fast it really loads, and how much of your copy is shared with other practices. Plain list, no pitch.
+> Not sure which category your current site falls into? The [free visibility audit](/#contact) covers it — I'll tell you what platform you're actually on, how fast it really loads, and how much of your copy is shared with other practices. Plain list, no pitch.
 
 ## Does custom actually convert better?
 
@@ -96,7 +96,7 @@ I'm not saying design doesn't matter. I'm saying the industry has been propping 
 
 Two things, and neither is aesthetic.
 
-**Can you leave with it?** This is the one that actually costs practices money. DocSites' FAQ says it directly: because their templates are proprietary, you may not take the website elsewhere after cancelling, though content you provided is yours. I'd rather a vendor say that plainly than bury it, and they did. But it means the site is rented. Five years in, if you want to move, you start over — new build, new URLs, and whatever ranking you'd accumulated goes with it. That's the expensive version of "cheap." The full version of that argument is in [do you actually own your dental website?](https://root.site/writing/do-you-actually-own-your-dental-website)
+**Can you leave with it?** This is the one that actually costs practices money. DocSites' FAQ says it directly: because their templates are proprietary, you may not take the website elsewhere after cancelling, though content you provided is yours. I'd rather a vendor say that plainly than bury it, and they did. But it means the site is rented. Five years in, if you want to move, you start over — new build, new URLs, and whatever ranking you'd accumulated goes with it. That's the expensive version of "cheap." The full version of that argument is in [do you actually own your dental website?](/writing/do-you-actually-own-your-dental-website)
 
 **How fast does it change?** A practice's website is wrong the moment a hygienist leaves, your hours shift, or you drop an insurance plan. On a template platform with a ticket queue, that's a form and a wait. What I've never found is a dental vendor willing to publish a turnaround time — I checked the major ones and not one commits to a number, though several promise "unlimited support."
 
@@ -110,13 +110,13 @@ Those two things are what I actually sell. Not that the design is bespoke, thoug
 
 Genuinely depends, and here's my honest read:
 
-**A template is the right answer if** you need something live in a hurry, your budget is tight, you're a new practice still working out your positioning, or your current site is so bad that anything decent is an upgrade. A good template site that loads fast and lists your insurance will beat a slow custom site every time. Get the fundamentals right first — that's [how dental practices get found online](https://root.site/writing/how-dental-practices-get-found-online), and none of it requires a bespoke design.
+**A template is the right answer if** you need something live in a hurry, your budget is tight, you're a new practice still working out your positioning, or your current site is so bad that anything decent is an upgrade. A good template site that loads fast and lists your insurance will beat a slow custom site every time. Get the fundamentals right first — that's [how dental practices get found online](/writing/how-dental-practices-get-found-online), and none of it requires a bespoke design.
 
 **Custom is worth it if** you're in a competitive market where every practice is running the same three templates, you have something specific about your practice that a shared skeleton can't express, or — most often, in my experience — you're tired of waiting a week for someone to change your hours.
 
 **What I'd avoid either way:** a long contract, a proprietary platform you can't export from, and any vendor who won't tell you what happens when you leave.
 
-If you want a straight answer about which one your practice needs, [ask me](https://root.site/#contact). I'll tell you if a template would serve you fine. It sometimes would.
+If you want a straight answer about which one your practice needs, [ask me](/#contact). I'll tell you if a template would serve you fine. It sometimes would.
 
 ## Sources
 

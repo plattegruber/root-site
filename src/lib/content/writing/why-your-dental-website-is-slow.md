@@ -93,7 +93,7 @@ If you're working with a vendor, you can hand them this list. Ask them what your
 
 I build dental sites by hand, without a page builder, and host them on infrastructure that serves pages from close to your patients. Speed isn't a feature I add; it's what falls out of not adding the other stuff. Every site I build loads its main content in about a second on a phone, and I check, because it's the one thing on this list that a patient with a toothache actually feels.
 
-> Want to know what yours is doing? Send me your website address and I'll run it, tell you exactly what's in the wait, and what I'd fix first. [Get in touch](https://root.site/#contact). No pitch attached, and you can take the list to your current vendor.
+> Want to know what yours is doing? Send me your website address and I'll run it, tell you exactly what's in the wait, and what I'd fix first. [Get in touch](/#contact). No pitch attached, and you can take the list to your current vendor.
 
 ## Questions
 

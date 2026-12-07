@@ -77,9 +77,9 @@ So roughly half of local ranking is your Business Profile and your reviews. Both
 
 **Your map pin.** Factor #10. Drag it to the actual door. On a multi-tenant medical building, Google's guess is frequently the parking lot or the wrong wing.
 
-**Whether you have duplicate or suspended listings.** More on suspensions in [the Google Business Profile setup guide](https://root.site/writing/google-business-profile-for-dentists).
+**Whether you have duplicate or suspended listings.** More on suspensions in [the Google Business Profile setup guide](/writing/google-business-profile-for-dentists).
 
-> If you'd rather have someone else run through this, that's my [free visibility audit](https://root.site/#contact) — I check your profile, your categories, your reviews, and whether your site is actually indexed, then send you a plain-English list. No pitch attached.
+> If you'd rather have someone else run through this, that's my [free visibility audit](/#contact) — I check your profile, your categories, your reviews, and whether your site is actually indexed, then send you a plain-English list. No pitch attached.
 
 ## Is your website even in the index?
 
@@ -91,7 +91,7 @@ There's a nastier variant. If the page is _also_ blocked in robots.txt, Google n
 
 How to check: open Google Search Console, run the URL Inspection tool on your homepage, and look at the Page Indexing report. If you don't have Search Console set up, that's the first thing to fix — it's free and it's the only place Google tells you what it actually thinks of your site.
 
-While you're there: a slow site won't get you removed, but it does hurt. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](https://root.site/writing/why-your-dental-website-loads-too-slowly).
+While you're there: a slow site won't get you removed, but it does hurt. I wrote about what actually makes dental sites slow in [why your dental website probably loads too slowly](/writing/why-your-dental-website-loads-too-slowly).
 
 ## Reviews: the bar moved in 2026
 
@@ -140,7 +140,7 @@ The map pack is getting smaller and more winner-take-all. That makes the free fu
 
 One practical note on timing: Google says profile edits usually take up to 10 minutes to review but can take up to 30 days, and name and category changes are the most likely to get held. Practitioners also report that making many edits at once can trigger manual review, because that's the pattern listing hijackers show. So spread your changes across several days rather than fixing everything in one sitting.
 
-If you want a second opinion on which of these is actually your problem, [get in touch](https://root.site/#contact). I'll tell you what I find either way — including if the answer is "you're three miles from downtown and that's the whole story."
+If you want a second opinion on which of these is actually your problem, [get in touch](/#contact). I'll tell you what I find either way — including if the answer is "you're three miles from downtown and that's the whole story."
 
 ## Sources
 

@@ -68,7 +68,7 @@ It’s a relatively simple idea. I was surprised how much work it took to make i
 
 ## This was supposed to be a root thing.
 
-I run [root](https://root.site), a small web agency that builds and maintains websites for independent dental practices.
+I run [root](/), a small web agency that builds and maintains websites for independent dental practices.
 
 My job is to make those websites genuinely useful, not just attractive.
 

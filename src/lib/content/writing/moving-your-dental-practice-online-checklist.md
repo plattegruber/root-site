@@ -193,7 +193,7 @@ It needs to get one simple thing right: **when a patient is ready to come see yo
 
 Start with the dates. Update your website and Google listing. Check the appointment messages. Then follow the directions yourself.
 
-At [Root](https://root.site), I build and maintain websites for independent dental practices, including the small changes that matter when a practice changes. If you're planning a move and want another set of eyes on the patient-facing details, [send me your website](/#contact). I'll tell you what I'd check first.
+At [Root](/), I build and maintain websites for independent dental practices, including the small changes that matter when a practice changes. If you're planning a move and want another set of eyes on the patient-facing details, [send me your website](/#contact). I'll tell you what I'd check first.
 
 ## Questions practices ask
 

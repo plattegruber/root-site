@@ -122,4 +122,4 @@ You don’t need to learn DNS to get a careful handoff. You can ask this:
 
 A developer should be able to answer that plainly.
 
-I build and maintain websites for independent, dentist-owned practices. If you’re considering a move, [send me your current website](https://root.site/#contact) and tell me what you’d like to improve. We can start by figuring out what the handoff would involve.
+I build and maintain websites for independent, dentist-owned practices. If you’re considering a move, [send me your current website](/#contact) and tell me what you’d like to improve. We can start by figuring out what the handoff would involve.

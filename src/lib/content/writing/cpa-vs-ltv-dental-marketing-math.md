@@ -5,7 +5,7 @@ updated: 2026-12-06
 excerpt: Cost per lead is knowable. Cost per booked patient is the number that decides everything — and the gap between them is where most dental marketing budgets quietly die.
 faq:
   - q: 'What does it cost to acquire a new dental patient?'
-    a: 'Cost per lead is measurable: dental search ads averaged $72.97 per lead in LocaliQ's 2026 benchmarks, ranging from about $8 on branded searches to over $200 for Invisalign. Cost per booked patient is higher and rarely measured, because only about one in three inquiries becomes an appointment. The widely-quoted $150–$400 per new patient range has no traceable source.'
+    a: "Cost per lead is measurable: dental search ads averaged $72.97 per lead in LocaliQ's 2026 benchmarks, ranging from about $8 on branded searches to over $200 for Invisalign. Cost per booked patient is higher and rarely measured, because only about one in three inquiries becomes an appointment. The widely-quoted $150–$400 per new patient range has no traceable source."
   - q: 'What is a good LTV to CAC ratio for a dental practice?'
     a: "The 3:1 rule everyone cites comes from a 2010 blog post about software companies, not dentistry. The ADA offers its own version — a return of 3:1 to 5:1 indicates a successful campaign — which is at least written for dentists. Either way, run the ratio on contribution after overhead rather than gross production, or you'll approve spending that loses money."
   - q: 'Why do marketing leads not turn into patients?'

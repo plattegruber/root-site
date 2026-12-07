@@ -78,7 +78,7 @@ So: **roughly $500–$800 a year of production per active general-practice patie
 
 One more number from the ADA data that ought to be famous and isn't: the **median** annual dental expenditure is **$254**, against a mean of $685. The distribution is wildly skewed — the 90th percentile and up is 4.2% of the population, and they pull the average up for everyone else. A lifetime value built on the mean describes a patient who mostly doesn't exist.
 
-> If you're trying to work out whether your marketing is actually paying for itself, the [free visibility audit](/#contact) is a decent starting point — I'll tell you where your patients are actually coming from and what's leaking. No charge, no pitch.
+> If you're trying to work out whether your marketing is actually paying for itself, the [free website review](/#contact) is a decent starting point — I'll tell you where your patients are actually coming from and what's leaking. No charge, no pitch.
 
 ## How long do patients actually stay?
 

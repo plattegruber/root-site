@@ -350,9 +350,9 @@ Get a written handoff agreement covering the domain account, content, usable sit
 
 The schedule depends on the agreed pages, writing, photography, integrations, migration, and approvals. Ask for a proposed launch date with clear dependencies and named responsibilities. Review content and working pages along the way, and allow for testing and a live recheck. A quick preview is only one part of a finished website.
 
-## Where Root fits
+## Where root. fits
 
-Root is a monthly website service for independent, dentist-owned practices. I personally handle the design, writing, build, hosting, and ongoing changes, alongside Google Business Profile management and local-search fundamentals.
+root. is a monthly website service for independent, dentist-owned practices. I personally handle the design, writing, build, hosting, and ongoing changes, alongside Google Business Profile management and local-search fundamentals.
 
 Your team supplies the practice knowledge and approves the facts and clinical content. I turn that into clear, useful pages and keep the site current as the office changes.
 

@@ -297,7 +297,7 @@ Check any response against your practice's privacy policy. A general reply might
 
 > We take concerns seriously. Please contact our office so we can discuss them privately.
 
-The practice should decide who can respond and what requires escalation. At Root, patient review responses stay with the practice; I can help with guidance, but I don't answer on your behalf.
+The practice should decide who can respond and what requires escalation. At root., patient review responses stay with the practice; I can help with guidance, but I don't answer on your behalf.
 
 ## Measure interactions and appointments separately
 
@@ -410,7 +410,7 @@ For anything that fails, record what happened, who will fix it, and what would d
 
 That's the standard I use for this work. The profile should agree with the website, and both should agree with the experience at the office.
 
-Root includes Google Business Profile upkeep alongside the website: the hours, categories, services, photos, and routine corrections. I handle the website and listing together, with the practice retaining ownership and handling its patient review responses.
+root. includes Google Business Profile upkeep alongside the website: the hours, categories, services, photos, and routine corrections. I handle the website and listing together, with the practice retaining ownership and handling its patient review responses.
 
 [See what's included](/whats-included), or [send me your practice's website](/#contact) if you'd like help looking after it.
 

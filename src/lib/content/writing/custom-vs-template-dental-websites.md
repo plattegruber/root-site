@@ -1,6 +1,7 @@
 ---
 title: "Custom vs Template Dental Websites: What's the Real Difference?"
 date: 2026-07-13
+updated: 2026-12-06
 excerpt: The custom-vs-template argument is mostly sold on claims that don't survive the data. Here's what actually differs — and it isn't speed or conversion rates.
 faq:
   - q: 'Are template dental websites slower than custom ones?'
@@ -74,13 +75,13 @@ You'll hear that template sites get penalized by Google for sharing text with hu
 
 Google does not issue a duplicate-content penalty for this. What it does is pick one version as canonical and split the ranking signals across the copies. The practical damage is subtler than a penalty and, in a way, worse: if your "Dental Implants" page is the same 600 words that four hundred other practices are running, there is nothing on it for Google to rank _you_ for. You're not being punished. You're just interchangeable.
 
-How much duplication is typical? Honestly, nobody has measured it properly. One agency reports seeing 30–40% duplicate content on template sites arriving from competitors, and another asserts 99% — but those are agency observations with no published methodology, from firms selling the alternative. I'd treat both as impressions rather than data.
+How much duplication is typical? Honestly, nobody has measured it properly. Agencies that sell custom sites publish impressions, not measurements, and I could not find a study with a method. Treat any percentage you see as an impression.
 
-What I'd rather point at is ProSites' own blog, which sells templates and still says: template pages can be copied an unlimited number of times, and that can be an issue when you're competing with other businesses. When the template vendor concedes the point, you can stop arguing about it.
+What I'd rather point at is ProSites' own blog, which sells templates and still says: "Template pages can be copied an unlimited amount of times and that can be an issue when competing with other businesses." When the template vendor concedes the point, you can stop arguing about it.
 
 The fix, incidentally, isn't necessarily a custom build. It's writing your own service pages about your own town, your own insurance list, your own hours. You can do that on a template.
 
-> Not sure which category your current site falls into? The [free visibility audit](/#contact) covers it — I'll tell you what platform you're actually on, how fast it really loads, and how much of your copy is shared with other practices. Plain list, no pitch.
+> Not sure which category your current site falls into? The [free website review](/#contact) covers it — I'll tell you what platform you're actually on, how fast it really loads, and how much of your copy is shared with other practices. Plain list, no pitch.
 
 ## Does custom actually convert better?
 
@@ -122,7 +123,7 @@ If you want a straight answer about which one your practice needs, [ask me](/#co
 
 - [Core Web Vitals: WordPress And Astro Versus Everyone Else — Search Engine Journal](https://www.searchenginejournal.com/core-web-vitals-wordpress-and-astro/575818/)
 - [Core Web Vitals Technology Report — HTTP Archive](https://httparchive.org/reports/techreport/tech)
-- [Mobile Page Speed Industry Benchmarks — Think with Google](https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/)
+- [Mobile Page Speed Industry Benchmarks — Think with Google (2017, archived copy)](https://web.archive.org/web/20240524052706/https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/)
 - [What Do Dental Websites Cost — Elevate DDS](https://www.elevatedds.com/what-do-dental-websites-cost/)
 - [Template vs. Custom Dental Websites — ProSites](https://blog.prosites.com/template-vs-custom-dental-websites-find-the-right-one-for-you/)
 - [Website Options & Pricing — DocSites](https://www.docsites.com/web-designs/)

@@ -105,7 +105,7 @@ Remove the expired website notice, restore the routine voicemail greeting, check
 
 Then repeat the patient's journey: find the hours, tap the number, and follow the appointment link. That's a smaller version of the [dental website check](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), and it's what tells you the job is finished.
 
-If you would like a second look at the patient-facing parts of your site, [send Root your website address](/#contact). No obligation.
+If you would like a second look at the patient-facing parts of your site, [send root. your website address](/#contact). No obligation.
 
 ## Questions
 

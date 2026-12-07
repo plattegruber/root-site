@@ -1,21 +1,22 @@
 ---
 title: 'Will ChatGPT and Gemini Send You Patients? AI Search for Dentists'
 date: 2026-09-07
+updated: 2026-12-06
 excerpt: Are patients really finding dentists through ChatGPT and Gemini? What the 2026 data shows, where the AI actually gets its answers, and what to fix first.
 faq:
   - q: 'Do I need to do anything special to show up in ChatGPT or Gemini?'
     a: 'No separate technical work, and no product to buy. Both assemble local answers from third-party sources — Google Business Profile and Maps for Gemini, Yelp and Google for ChatGPT — plus clearly written pages on your own site. A complete profile, recent reviews, consistent contact details, and specific pages about your services and insurance cover all of it at once.'
   - q: 'Is Foursquare important for ChatGPT visibility?'
-    a: "Not in the US as of August 2026. A study of 4,607 ChatGPT runs found Foursquare's citation share was effectively zero, even in the business categories where Foursquare's data is strongest. The widely-quoted claim that 60–70% of ChatGPT local results come from Foursquare traces back to 50 prompts in five Spanish cities in May 2025, and the scope got stripped as it was repeated. Yelp holds that slot now."
+    a: "Not in the US as of August 2026. A study of 4,607 ChatGPT runs found Foursquare's citation share was effectively zero, even in the business categories where Foursquare's data is strongest. The widely-quoted claim that 60–70% of ChatGPT local results come from Foursquare traces back to 50 prompts in five Spanish cities in May 2025, and the scope got stripped as it was repeated. Yelp held that slot as of August 2026."
   - q: 'How much patient traffic actually comes from AI search?'
-    a: 'Around 1% of website traffic on average across industries, though it converts at a notably higher rate than regular organic search. For most dental practices it is a small but high-intent stream. The map pack and your reviews still do the heavy lifting.'
+    a: 'A small share — a low single-digit percentage of website traffic in the industry studies I read — though it converts at a notably higher rate than regular organic search. For most dental practices it is a small but high-intent stream. The map pack and your reviews still do the heavy lifting.'
   - q: 'Should I worry that AI Overviews are taking my traffic?'
     a: "Some, but the loss is concentrated in informational searches — “is a root canal painful,” “how much is a crown” — where the reader wasn't booking today anyway. Appointment-intent searches still route through the map pack. The bigger risk isn't lost clicks; it's the AI confidently repeating outdated information about your practice."
   - q: "What's the most common AI-related mistake you see in dental practices?"
     a: "Stale directory data. Two-thirds of patients who used AI to research a provider hit wrong information, and most didn't verify it. Old hours on Yelp, a phone number from before you moved, an insurance list you updated on the website but nowhere else. Fixing that costs an afternoon and no money."
 ---
 
-Yes, some — and more than last year. As of mid-2026, 47% of patients say they've used an AI chatbot like ChatGPT or Gemini to help find a provider, up from 31% at the end of 2025. But the volume of actual clicks arriving at your website from these tools is still small, and the way to show up in them is almost entirely stuff you'd be fixing anyway: your Google Business Profile, your reviews, and a website that plainly states where you are, what you do, and which insurance you take.
+Yes, some — and more than a year earlier. As of mid-2026, 47% of patients say they've used an AI chatbot like ChatGPT or Gemini to help find a provider, up from 31% at the end of 2025. But the volume of actual clicks arriving at your website from these tools is still small, and the way to show up in them is almost entirely stuff you'd be fixing anyway: your Google Business Profile, your reviews, and a website that plainly states where you are, what you do, and which insurance you take.
 
 I build websites for dental practices, so people ask me about this roughly weekly, usually right after someone tried to sell them an "AI optimization" package. Here's what I can actually verify.
 
@@ -23,9 +24,11 @@ I build websites for dental practices, so people ask me about this roughly weekl
 
 - **Patients are using AI to find providers, and it's growing fast.** 47% by mid-2026, up 16 points in nine months. It now outranks plain Google results as an influence on which provider they choose.
 - **The AI is often wrong about you.** Two-thirds of patients who used AI to research a provider hit incorrect information — wrong address, hours, phone, insurance. And 60% didn't verify it.
-- **The traffic is small; the intent is high.** AI referrals average around 1% of site traffic across industries, but convert at a much higher rate than ordinary search.
+- **The traffic is small; the intent is high.** AI referrals are still a low-single-digit share of site traffic in the industry studies I read, but convert at a much higher rate than ordinary search.
 - **ChatGPT leans on Yelp and Google now, not Foursquare.** OpenAI licensed 330 million Yelp reviews in July 2026. A large August 2026 study found Foursquare's citation share is statistically indistinguishable from zero — despite an industry stat that says otherwise.
 - **There is no separate AI checklist.** Complete profile, recent reviews, consistent contact details, clear pages that answer real questions. Same list as always.
+
+_Figures in this post are as of September 2026 (rater8 mid-2026 report, Steady Demand August 2026 study, OpenAI–Yelp deal of 23 July 2026). Next scheduled review: March 2027, or sooner if OpenAI or Google announce a new local-data partner._
 
 ## Are patients actually using ChatGPT and Gemini to find a dentist?
 
@@ -53,17 +56,17 @@ What holds the slot instead? Yelp. It appeared in ChatGPT's structured business-
 
 So for a US dental practice in late 2026, ChatGPT's picture of you is assembled mostly from Yelp, Google, and your own website. Not Foursquare. And that will change again the next time someone signs a licensing deal, which is the actual lesson here: don't rebuild your marketing around a partnership. Partnerships have a shelf life. Your Google Business Profile doesn't.
 
-> If you'd rather not audit all of this yourself, that's what my [free visibility audit](/#contact) is for. I look at your Google Business Profile, your reviews, your Yelp listing, and your site, then send you a plain-English list of what's wrong and what it's costing you. No pitch attached — take the list and fix it yourself if you want.
+> If you'd rather not audit all of this yourself, that's what my [free website review](/#contact) is for. I look at your Google Business Profile, your reviews, your Yelp listing, and your site, then send you a plain-English list of what's wrong and what it's costing you. No pitch attached — take the list and fix it yourself if you want.
 
 ## What about Google's AI Overviews and AI Mode?
 
 Google's version is a different animal, and for a local business it's the more important one.
 
-AI Overviews — the paragraph Google writes at the top of some results — now appear on more than 20% of searches. When one shows up, people click a lot less. Pew Research found users clicked through on 8% of searches with an Overview present versus 15% without, and only about 1% clicked a link _inside_ the Overview itself.
+AI Overviews — the paragraph Google writes at the top of some results — appeared on about one in five searches (18%) in Pew Research Center's March 2025 sample. When one shows up, people click a lot less. Pew Research found users clicked through on 8% of searches with an Overview present versus 15% without, and only about 1% clicked a link _inside_ the Overview itself.
 
 That sounds alarming until you look at which searches it eats. Overviews mostly answer informational questions: "is a root canal painful," "how much does a crown cost." The patient who was going to read that and not book anyway. The "dentist near me, I need an appointment" searcher still ends up in the map pack, because an AI paragraph can't get them an appointment.
 
-Google's AI Mode grounds its local answers directly in Maps data — over 250 million businesses and places — which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
+Google's AI Mode grounds its local answers directly in Maps data, which means your Google Business Profile is feeding it whether you think about it or not. Same profile, same reviews, same address consistency. You are already optimizing for Gemini's local answers if you've done the basic Business Profile work. If you haven't, that's the gap, and it isn't an AI gap. I wrote the longer version of that argument in [how dental practices get found online](/writing/how-dental-practices-get-found-online).
 
 One development worth knowing: Zocdoc and Google struck a deal letting patients book appointments inside Gemini. Booking is moving into the chat window. That's a longer-term shift, and it's another argument for making sure whatever directory data represents you is accurate.
 
@@ -71,7 +74,7 @@ One development worth knowing: Zocdoc and Google struck a deal letting patients 
 
 Small, but good.
 
-Across the industries Conductor tracked, AI referrals average about **1% of total website traffic**. That's it. Anyone telling you AI search is currently a primary patient channel for a general dental practice is ahead of the data.
+Across the industry studies I read, AI referrals are still a **low-single-digit share of total website traffic**. That's it. Anyone telling you AI search is currently a primary patient channel for a general dental practice is ahead of the data.
 
 The interesting part is what those visitors do when they arrive. AI referral traffic converts several times better than ordinary organic search — reported multiples vary a lot by source and I'd treat any single number skeptically, but the direction is consistent across studies. It makes sense: the AI has already answered the browsing questions, so the person who clicks through is further along. ChatGPT accounts for the large majority of that referral traffic; Gemini is climbing.
 
@@ -105,7 +108,7 @@ Notice that none of these five are AI-specific. That's not me dodging the questi
 
 So when someone quotes you $800 a month for an "AI visibility program," ask what they'll do that isn't on this list. Sometimes there's a real answer. Usually it's the fundamentals with a 2026 sticker on the box, and a dashboard. ([You don't need a chatbot](/writing/you-dont-need-a-chatbot) either, while we're on the subject.)
 
-If you want a second pair of eyes on where your practice actually stands, the [free visibility audit](/#contact) is open. I'll tell you what I find either way. No pressure.
+If you want a second pair of eyes on where your practice actually stands, the [free website review](/#contact) is open. I'll tell you what I find either way. No pressure.
 
 ## Sources
 
@@ -116,6 +119,5 @@ If you want a second pair of eyes on where your practice actually stands, the [f
 - [SEO local para ChatGPT — Natzir Turrado (the original May 2025 Foursquare study)](https://natzir.com/posicionamiento-buscadores/seo-local-para-chatgpt/)
 - [Google users are less likely to click on links when an AI summary appears — Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
 - [Whitespark's Guide to Google AI Mode for Local Businesses](https://whitespark.ca/guides/whitesparks-guide-to-googles-ai-mode-for-local-businesses/)
-- [AI Referral Traffic vs Organic Search: Conversion Rates Compared — AirOps](https://www.airops.com/blog/ai-referral-traffic-conversion-rates)
 - [Google Gemini passes 1 billion monthly users as ChatGPT reaches 1 billion weekly users — The National Desk](https://thenationaldesk.com/news/americas-news-now/google-gemini-passes-1-billion-monthly-users-as-chatgpt-reaches-1-billion-weekly-users)
 - [Zocdoc, Gemini deal lets users book appointments in the chatbot — TechTarget](https://www.techtarget.com/patientengagement/news/366649293/Zocdoc-Gemini-deal-lets-users-book-appointments-in-the-chatbot)

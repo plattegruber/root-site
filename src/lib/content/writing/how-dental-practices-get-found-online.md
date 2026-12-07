@@ -306,9 +306,9 @@ There is no reliable timetable for a particular ranking or number of new patient
 
 Treat those guarantees cautiously. Technical eligibility does not guarantee that Google will index or display a page, and meeting its AI-search requirements does not guarantee inclusion in an answer. A provider can commit to specific work and reporting. They cannot responsibly promise that a search engine or assistant will choose your practice for every relevant search.
 
-## Where Root fits
+## Where root. fits
 
-Root is for independent dental practices that want a clear, well-built website and someone responsible for keeping it useful. I personally build and maintain the site, including the copy, hosting, and ongoing changes, and take care of Google Business Profile and local-search fundamentals. Your team supplies the practice knowledge, verifies clinical and operational details, and handles patient relationships and reviews.
+root. is for independent dental practices that want a clear, well-built website and someone responsible for keeping it useful. I personally build and maintain the site, including the copy, hosting, and ongoing changes, and take care of Google Business Profile and local-search fundamentals. Your team supplies the practice knowledge, verifies clinical and operational details, and handles patient relationships and reviews.
 
 You can see [what is included](/whats-included) or [tell me about your practice](/#contact). We can start with what is happening now and what needs attention.
 

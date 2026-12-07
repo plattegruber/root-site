@@ -157,7 +157,7 @@ But it doesn't need a campaign, a fresh website, or a month of meetings.
 
 Get the facts from the people who know them. Put those facts where patients look. Make the appointment path tell the truth. Then test it.
 
-At [Root](/), ongoing website updates are part of the job, not a separate project whenever your practice changes. If your team is growing and your website has fallen behind, [send me the address](/#contact). I'll tell you what I'd fix first.
+At [root.](/), ongoing website updates are part of the job, not a separate project whenever your practice changes. If your team is growing and your website has fallen behind, [send me the address](/#contact). I'll tell you what I'd fix first.
 
 ## Questions practices ask
 

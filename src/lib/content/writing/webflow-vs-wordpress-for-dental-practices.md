@@ -1,12 +1,13 @@
 ---
 title: 'Webflow vs WordPress for Dental Practices'
 date: 2026-08-24
+updated: 2026-12-06
 excerpt: An even-handed comparison for practice owners — real 2026 pricing, current security and speed data, and the HIPAA question neither platform's marketing will answer.
 faq:
   - q: 'Is Webflow or WordPress better for a dental practice?'
     a: 'Neither is better in the abstract. Webflow suits a practice that wants a good-looking site with no maintenance burden and no in-house technical help. WordPress suits a practice that values outright ownership and portability, or needs a specific integration. In 2026 field data Webflow sites pass Core Web Vitals more often (71% vs 48%), but WordPress gives you software you own outright and can move anywhere.'
   - q: 'Is WordPress secure enough for a dental website?'
-    a: 'WordPress core is solid — only six vulnerabilities were disclosed in core during all of 2025, all low priority. The risk lives in plugins, which accounted for 91% of the 11,334 vulnerabilities disclosed across the WordPress ecosystem that year. A maintained WordPress site is fine. An unmaintained one is a liability, and the median time from public disclosure to mass exploitation is about five hours.'
+    a: 'WordPress core is solid — only six vulnerabilities were disclosed in core during all of 2025, all low priority. The risk lives in plugins, which accounted for 91% of the 11,334 vulnerabilities disclosed across the WordPress ecosystem that year. A maintained WordPress site is fine. An unmaintained one is a liability: for the most heavily exploited vulnerabilities, Patchstack puts the weighted median time from disclosure to mass exploitation at about five hours.'
   - q: 'Will Webflow or WordPress sign a HIPAA business associate agreement?'
     a: "Webflow will not — its acceptable use policy explicitly prohibits using the service to collect, store, or process protected health information. WP Engine, the largest managed WordPress host, prohibits PHI just as explicitly. Kinsta's terms are silent, which amounts to the same answer. The practical conclusion is the same on any platform: don't collect clinical information through your website form."
   - q: 'How much does a Webflow site cost in 2026?'
@@ -30,13 +31,13 @@ I build hand-coded sites and use neither, which means I have no affiliate relati
 
 ## The question most practices should be asking
 
-One census of roughly 170,000 dentist websites found WordPress powering about 30% of them — notably _below_ the ~41% web-wide average. The gap is made up by closed dental vendor platforms.
+One census of roughly 170,000 dentist websites found WordPress powering about 30% of them — notably _below_ the ~38% web-wide average (W3Techs, December 2026). The gap is made up by closed dental vendor platforms.
 
 So for most practice owners reading this, the live question isn't which of these two to pick. It's whether you should be on a vendor platform you cannot leave. I covered that in [do you actually own your dental website?](/writing/do-you-actually-own-your-dental-website) — and if you're currently on ProSites or similar, read that one first. Both Webflow and WordPress are improvements on that situation.
 
 ## What each actually costs
 
-**Webflow** restructured its pricing on 13 May 2026, merging the CMS and Business plans into "Premium." Anything you read from before then is stale.
+**Webflow** restructured its pricing in May 2026, merging the CMS and Business plans into "Premium." Anything you read from before then is stale.
 
 <div class="table-wrap">
 <table>
@@ -51,9 +52,11 @@ So for most practice owners reading this, the live question isn't which of these
 </table>
 </div>
 
+<p class="text-sm">Webflow prices checked on 5 December 2026 at webflow.com/pricing.</p>
+
 So a single-location dental site is **$180–$300 a year** in Webflow fees, plus a domain, plus whoever designs and maintains it. Ignore the "$113–128 a month realistic cost" figures floating around — those are for B2B marketing teams with multiple seats and add-ons.
 
-**WordPress** is where "free" gets complicated. The software is genuinely free and genuinely yours. The site is not:
+**WordPress** is where "free" gets complicated. The software is genuinely free and genuinely yours. The site is not. The ranges below are my estimates from vendor list prices, not a survey:
 
 - Hosting: $3–$15/mo shared, $20–$80/mo managed
 - Premium theme: $0–$200 up front, often $59–$99/yr for updates
@@ -63,7 +66,7 @@ So a single-location dental site is **$180–$300 a year** in Webflow fees, plus
 
 A dental practice on self-hosted WordPress that is _actually being maintained_ runs somewhere around **$800–$3,000 a year**, and the large majority of that is labor. The software being free doesn't make the site free; it moves the cost to whoever patches it.
 
-(WordPress.com is a different product from self-hosted WordPress. Its Business tier — the cheapest that allows plugins — is $25/mo billed yearly but renews at $45/mo. Watch the renewal gap.)
+(WordPress.com is a different product from self-hosted WordPress. Its Business tier — the cheapest that allows plugins — is $25/mo billed yearly, or $40/mo billed monthly (pricing page, checked December 2026). Watch the billing-term gap.)
 
 ## Speed
 
@@ -107,21 +110,21 @@ Patchstack's _State of WordPress Security in 2026_ found **11,334 new vulnerabil
 
 Wordfence's independent reporting corroborates the scale, having tracked a 68% rise in 2024 and projected well over 10,000 disclosures for 2025.
 
-Two figures from that report that should shape how you think about maintenance: **46% of vulnerabilities were not patched by the vendor in time for public disclosure**, and the **median time from disclosure to mass exploitation is about five hours**. Monthly patching is not fast enough for a plugin that's actively being exploited the same afternoon.
+Two figures from that report that should shape how you think about maintenance: **46% of vulnerabilities were not patched by the vendor in time for public disclosure**, and for the most heavily exploited vulnerabilities, **Patchstack's weighted median time to mass exploitation was about five hours**. Monthly patching is not fast enough for a plugin that's actively being exploited the same afternoon.
 
-You'll also see the statistic that 95.5% of hacked sites are WordPress. That number is real but nearly meaningless — WordPress is 40.7% of the web and a far larger share of the sites that get scanned by cleanup services. It tracks market share, not fragility. The more useful figure from the same source: only **39.1% of infected sites had an outdated core** at the time of infection. Six in ten were running current WordPress and got in through something else.
+You'll also see the statistic that 95.5% of hacked sites are WordPress. That number is real but nearly meaningless — WordPress is about 38% of the web (W3Techs, December 2026) and a far larger share of the sites that get scanned by cleanup services. It tracks market share, not fragility. The more useful figure from the same source: only **39.1% of infected sites had an outdated core** at the time of infection. Six in ten were running current WordPress and got in through something else.
 
 The structural point is simple. WordPress.org lists over **72,000 free plugins**, and a typical dental site runs 15–30 of them. Each is third-party code with its own update cadence and its own maintainer who may or may not still be around. Webflow's equivalent number is zero — there's no plugin layer to patch. That's the honest difference, and it's more persuasive than any hacked-site percentage.
 
 To be fair to WordPress: core itself is well-defended, automatic background updates have measurably cut core exploitation, and a WordPress site with a real maintenance relationship is perfectly safe. The problem isn't WordPress. It's unmaintained WordPress, which is most of it.
 
-> If you're not sure what your current site is running or when it was last updated, the [free visibility audit](/#contact) covers that — platform, plugin count, load speed, and whether anything's obviously out of date. Plain list, no pitch.
+> If you're not sure what your current site is running or when it was last updated, the [free website review](/#contact) covers that — platform, plugin count, load speed, and whether anything's obviously out of date. Plain list, no pitch.
 
 ## HIPAA: the dental-specific part nobody covers
 
 I read the entire first page of results for this comparison. Not one of them mentions HIPAA. For a dental practice that's the most consequential thing on the page, so here it is.
 
-**Webflow's Acceptable Use Policy explicitly prohibits it.** Section 8 states users must not use the service to collect, store, or process any protected health information subject to HIPAA. Webflow does not sign business associate agreements, and HIPAA is conspicuously absent from its otherwise long compliance list (ISO 27001, SOC 2, PCI-DSS, and others).
+**Webflow's Acceptable Use Policy explicitly prohibits it.** Section 6(b), "Protected Health Information", says: "Do not use the Platform to collect, store, or process protected health information subject to HIPAA" (checked December 2026). Webflow does not sign business associate agreements, and HIPAA is conspicuously absent from its otherwise long compliance list (ISO 27001, SOC 2, PCI-DSS, and others).
 
 **WP Engine — the largest managed WordPress host — prohibits it just as explicitly.** Its AUP states you are not permitted to use the services to store or process protected health information as defined under HIPAA, and that WP Engine is not responsible for liabilities arising from violating that restriction. I checked its full terms of service: HIPAA appears nowhere. Kinsta's terms are silent on the subject, which functionally amounts to the same answer — without a signed BAA you're not compliant either way.
 
@@ -143,7 +146,7 @@ The caveat: WXR doesn't export theme design, plugin configuration, or page-build
 
 For a small dental site that's mostly static pages plus one contact form, that export is reasonably usable — you'd have to rewire the form. If you're using the CMS for a blog or team pages, you get empty shells.
 
-<!-- PLACEHOLDER: screenshot of the Webflow AUP section 8 PHI prohibition and the WP Engine AUP equivalent, side by side -->
+<!-- PLACEHOLDER: screenshot of the Webflow AUP section 6(b) PHI prohibition and the WP Engine AUP equivalent, side by side -->
 
 ## Who each actually suits
 

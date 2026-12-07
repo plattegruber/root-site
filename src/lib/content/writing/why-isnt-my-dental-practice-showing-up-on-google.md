@@ -1,6 +1,7 @@
 ---
 title: "Why Isn't My Dental Practice Showing Up on Google?"
 date: 2026-07-20
+updated: 2026-12-06
 excerpt: Usually it's distance, and nobody selling you SEO wants to say so. Here's what actually decides the map pack, what you can fix, and which industry statistics are made up.
 faq:
   - q: 'Why does my practice show up when I search but not when my patients do?'
@@ -8,9 +9,9 @@ faq:
   - q: 'What is the single most important local ranking factor for dentists?'
     a: "Your primary Google Business Profile category, narrowly. In Whitespark's 2026 survey of 47 local search experts, primary category scored 227 and proximity to the searcher scored 225 — essentially tied. Category is the one you control completely, which makes it the highest-leverage thing on the list. For most general practices the right answer is simply 'Dentist.'"
   - q: 'Is being in the top 3 of the map pack enough?'
-    a: "Less than you'd hope. In the only primary click study of usable size, position one took about 16% of clicks, position two about 10%, and position three about 2.3%. Third place gets roughly one-seventh the traffic of first. And in 2026 the AI-generated local packs often show only two businesses rather than three."
+    a: "Less than you'd hope. In the only primary click study of usable size, position one took about 16% of clicks, position two about 10%, and position three about 2.3%. Third place gets roughly one-seventh the traffic of first."
   - q: 'How long do Google Business Profile changes take to show up?'
-    a: "Google says edits usually take up to 10 minutes to review but can take up to 30 days. Changes to your business name or category are most likely to get held for manual review. Practitioners also report that making many edits at once triggers review, because that's what listing hijackers do — so spread changes over several days."
+    a: "Google says edits usually take up to 10 minutes to review but can take up to 30 days. Practitioners report that changes to your business name or category are the most likely to be held for review. Practitioners also report that making many edits at once triggers review, because that's what listing hijackers do — so spread changes over several days."
   - q: 'Could my website be invisible to Google entirely?'
     a: "Yes, and it's more common than it should be. A noindex tag left on after launch removes the page from Google completely. The nasty version is when the page is also blocked in robots.txt, because then Google never crawls the page, never sees the noindex, and the page can linger in results in a broken state. Check Search Console's Page Indexing report."
 ---
@@ -79,7 +80,7 @@ So roughly half of local ranking is your Business Profile and your reviews. Both
 
 **Whether you have duplicate or suspended listings.** More on suspensions in [the Google Business Profile setup guide](/writing/google-business-profile-for-dentists).
 
-> If you'd rather have someone else run through this, that's my [free visibility audit](/#contact) — I check your profile, your categories, your reviews, and whether your site is actually indexed, then send you a plain-English list. No pitch attached.
+> If you'd rather have someone else run through this, that's my [free website review](/#contact) — I check your profile, your categories, your reviews, and whether your site is actually indexed, then send you a plain-English list. No pitch attached.
 
 ## Is your website even in the index?
 
@@ -112,7 +113,7 @@ The fix is unglamorous: ask consistently. Five a month forever beats forty in a 
 
 Here's something that should make you skeptical of every article competing with this one.
 
-You will read that the map pack gets 44% of clicks on a local results page. That number is fabricated. It traces back to a study where the raw click _counts_ out of 200 were misread as percentages and the labels got swapped — in the actual study, organic results won and the pack got about 21%.
+You will read that the map pack gets 44% of clicks on a local results page. I could not find a study that produces it. The only sizeable primary click study (BrightLocal, 2018) puts the local pack at roughly 29–32% of clicks, with organic results ahead.
 
 You'll also see "the top 3 map pack results get 75% of clicks" (no study exists), "46% of all Google searches are local" (traces to a 2018 tweet about an unrecorded verbal remark by a Google employee), and "88% of local mobile searches result in a call or visit within 24 hours" (untraceable; the original citation link now resolves to a casino affiliate site).
 
@@ -122,7 +123,7 @@ Sit with that last figure. Third place in the map pack gets roughly one-seventh 
 
 That study is from 2018, on simulated desktop results, in one city, before AI Overviews existed. I'm citing it because it's the best thing available, not because it's current — and the fact that it's the best thing available after eight years tells you something about how much of this industry runs on vibes.
 
-What _is_ current: about 68% of US Google searches now end without a click to any website. Reported Google Business Profile data for 2026 shows website clicks and calls down 12–16% year over year while direction requests are up 21–31%. And testing across 179 profiles found the new AI-powered local packs frequently showing **two** businesses instead of three, surfacing about a third as many distinct businesses as the traditional pack.
+What _is_ current: about 68% of US Google searches now end without a click to any website. Search Engine Land reported in 2026 that Business Profile website clicks and calls were down year over year while direction requests rose.
 
 The map pack is getting smaller and more winner-take-all. That makes the free fundamentals more important, not less.
 
@@ -138,7 +139,7 @@ The map pack is getting smaller and more winner-take-all. That makes the free fu
 6. **Start asking for reviews weekly.** Recency now beats volume for both Google and patients.
 7. **Then, and only then, consider paying someone.** Most of the above is free.
 
-One practical note on timing: Google says profile edits usually take up to 10 minutes to review but can take up to 30 days, and name and category changes are the most likely to get held. Practitioners also report that making many edits at once can trigger manual review, because that's the pattern listing hijackers show. So spread your changes across several days rather than fixing everything in one sitting.
+One practical note on timing: Google says profile edits usually take up to 10 minutes to review but can take up to 30 days, and practitioners report that name and category changes are the most likely to be held. Practitioners also report that making many edits at once can trigger manual review, because that's the pattern listing hijackers show. So spread your changes across several days rather than fixing everything in one sitting.
 
 If you want a second opinion on which of these is actually your problem, [get in touch](/#contact). I'll tell you what I find either way — including if the answer is "you're three miles from downtown and that's the whole story."
 

@@ -75,7 +75,7 @@ The Supreme Court dealt with this in _Community for Creative Non-Violence v. Rei
 
 Websites, logos, and photographs don't appear on that list of nine. Whether a particular website could be squeezed into one of those categories is a legal question I'm not qualified to answer, and the Copyright Office doesn't address websites by name. But it's the reason careful contracts don't rely on work-for-hire language alone — they add a present assignment ("Vendor hereby irrevocably assigns to Client all right, title and interest…"). **If your contract says only "work made for hire," have a lawyer tell you what it actually accomplished.**
 
-> If you're not sure what shape your current setup is in, the [free visibility audit](/#contact) includes a look at who's on your domain and what platform you're locked into. I'll tell you what I find whether or not you ever hire me.
+> If you're not sure what shape your current setup is in, the [free website review](/#contact) includes a look at who's on your domain and what platform you're locked into. I'll tell you what I find whether or not you ever hire me.
 
 ## What real dental contracts say
 

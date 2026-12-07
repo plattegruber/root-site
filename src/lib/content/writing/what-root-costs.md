@@ -1,7 +1,7 @@
 ---
 title: "What root Costs, and What's Included"
 date: 2026-08-17
-updated: 2026-10-27
+updated: 2026-12-06
 excerpt: A straight breakdown of the number — what it covers, what it costs me, why there's no setup fee or contract, the founding offer, and who it's the wrong choice for.
 faq:
   - q: 'What does root cost?'
@@ -75,7 +75,7 @@ The flat part matters for a smaller reason: I don't want you hesitating before y
 
 Because I couldn't come up with an argument for one that was about you.
 
-The standard dental agreement runs twelve months and auto-renews for twelve more. One vendor's published terms require notice no earlier than 90 days and no later than 30 days before the renewal date — miss that window in either direction and you're in for another year. Another states plainly that if you cancel mid-term you still owe the remaining contracted payments, none of it refundable.
+The standard dental agreement runs twelve months and auto-renews for twelve more. One vendor's published terms auto-renew for successive 12-month periods unless you give at least 30 days' notice before the renewal date, and state plainly that if you cancel mid-term you still owe the remaining contracted payments, none of it refundable (Dental Intelligence, terms dated January 15, 2025).
 
 Those terms exist to make revenue predictable for the vendor. That's a real business problem and I understand it. It's just not my client's problem to solve.
 

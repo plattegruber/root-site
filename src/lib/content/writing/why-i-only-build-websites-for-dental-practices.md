@@ -1,7 +1,7 @@
 ---
 title: 'Why I Only Build Websites for Dental Practices'
 date: 2026-07-06
-updated: 2026-10-27
+updated: 2026-12-06
 excerpt: "I'm Platte, and I build websites for one kind of business: dental practices. Here's why I turned down every other industry — and what focus buys you."
 faq:
   - q: 'Do you really only build websites for dentists?'
@@ -13,7 +13,7 @@ faq:
   - q: 'What if I already have a website?'
     a: 'Then reply and tell me the URL. I''ll look at it and tell you honestly whether it needs a rebuild or just a few fixes. Sometimes the answer is "keep what you have," and I''ll say so.'
   - q: 'How long does a build take?'
-    a: "About two weeks. Custom, from scratch, with drafts along the way so nothing's a surprise at the end."
+    a: "About two to three weeks from kickoff. Custom, from scratch, with drafts along the way so nothing's a surprise at the end."
 ---
 
 I only build dental websites because doing one thing well beats doing ten things adequately. I've seen enough practice sites to know where they break, what patients actually look for, and which "features" a vendor sold you that you never needed. A generalist starts every project from zero. I don't. That's the whole reason root. exists.
@@ -64,7 +64,7 @@ Fair. So here's the counter. With a big dental-marketing company you get a proce
 
 root. is built for the space in between. I build the site by hand, with your actual practice in mind, and then I keep taking care of it. Not through a portal. You email a person — me — and I help.
 
-There's a reason more dentists should recognize this shape: about a third of U.S. dentists still run solo practices, even as the field drifts toward big groups and DSOs ([ADA Health Policy Institute](https://www.ada.org/resources/research/health-policy-institute/dental-practice-research)). One skilled person who knows their patients, working without a corporate layer on top, is a model plenty of you already live. root. is that, for your website.
+There's a reason more dentists should recognize this shape: about a third of U.S. dentists (32.6% in 2025) still run solo practices, even as the field drifts toward big groups and DSOs ([ADA Health Policy Institute, practice ownership trends](https://www.ada.org/resources/research/health-policy-institute/dental-practice-research/practice-ownership-trends-new-data)). One skilled person who knows their patients, working without a corporate layer on top, is a model plenty of you already live. root. is that, for your website.
 
 ## What I don't do
 
@@ -77,7 +77,7 @@ Part of focus is saying no. So, plainly:
 
 ## How focus shows up in the actual work
 
-When you're not reinventing the process each time, you can spend the saved effort on craft. My builds take about two weeks, custom, from scratch — no template. You see drafts along the way and tell me what you think. Because I already know the dental-specific pieces cold, more of those two weeks goes into making _your_ practice look like itself, and less goes into figuring out what a dental site even needs.
+When you're not reinventing the process each time, you can spend the saved effort on craft. My builds take about two to three weeks, custom, from scratch — no template. You see drafts along the way and tell me what you think. Because I already know the dental-specific pieces cold, more of those weeks goes into making _your_ practice look like itself, and less goes into figuring out what a dental site even needs.
 
 <!-- PLACEHOLDER: side-by-side screenshot — a slow, template dental site vs. the Stillwater demo — showing load time and the insurance/new-patient sections done right. -->
 
@@ -103,7 +103,7 @@ Then reply and tell me the URL. I'll look at it and tell you honestly whether it
 
 ### How long does a build take?
 
-About two weeks. Custom, from scratch, with drafts along the way so nothing's a surprise at the end.
+About two to three weeks from kickoff. Custom, from scratch, with drafts along the way so nothing's a surprise at the end.
 
 ---
 

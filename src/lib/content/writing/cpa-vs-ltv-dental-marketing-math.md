@@ -1,10 +1,11 @@
 ---
 title: 'CPA vs LTV: The Only Dental Marketing Math That Matters'
 date: 2026-08-31
+updated: 2026-12-06
 excerpt: Cost per lead is knowable. Cost per booked patient is the number that decides everything — and the gap between them is where most dental marketing budgets quietly die.
 faq:
   - q: 'What does it cost to acquire a new dental patient?'
-    a: 'Cost per lead is measurable: dental search ads averaged $72.97 per lead across 13,474 campaigns in 2026, ranging from about $8 on branded searches to over $200 for Invisalign. Cost per booked patient is higher and rarely measured, because only about one in three inquiries becomes an appointment. The widely-quoted $150–$400 per new patient range has no traceable source.'
+    a: 'Cost per lead is measurable: dental search ads averaged $72.97 per lead in LocaliQ's 2026 benchmarks, ranging from about $8 on branded searches to over $200 for Invisalign. Cost per booked patient is higher and rarely measured, because only about one in three inquiries becomes an appointment. The widely-quoted $150–$400 per new patient range has no traceable source.'
   - q: 'What is a good LTV to CAC ratio for a dental practice?'
     a: "The 3:1 rule everyone cites comes from a 2010 blog post about software companies, not dentistry. The ADA offers its own version — a return of 3:1 to 5:1 indicates a successful campaign — which is at least written for dentists. Either way, run the ratio on contribution after overhead rather than gross production, or you'll approve spending that loses money."
   - q: 'Why do marketing leads not turn into patients?'
@@ -21,7 +22,7 @@ I sell websites, so the honest version of this post includes a fact that isn't f
 
 ## TL;DR
 
-- **Dental search ads averaged $72.97 per lead** in 2026 across 13,474 campaigns. Branded searches cost about $8; Invisalign campaigns over $200.
+- **Dental search ads averaged $72.97 per lead** in LocaliQ's 2026 benchmarks. Branded searches cost about $8; Invisalign campaigns over $200.
 - **Only ~21 of 100 callers book.** 31 hang up before reaching anyone at all.
 - **Just 0.7 of every 100 callers who walked away ever came back and booked.** Follow-up is where the money is.
 - **The 3:1 LTV:CAC rule is from a 2010 blog post about software companies.** There's no dental derivation of it.
@@ -32,7 +33,7 @@ I sell websites, so the honest version of this post includes a fact that isn't f
 
 This part is well measured, which makes it the easy half.
 
-WordStream's 2026 search advertising benchmarks cover 13,474 US campaigns between April 2025 and March 2026. For dentists and dental services:
+WordStream's 2026 search advertising benchmarks, published by LocaliQ, cover US search campaigns from the preceding year. For dentists and dental services:
 
 <div class="table-wrap">
 <table>
@@ -100,7 +101,7 @@ Why don't they book? The report categorizes 1.16 million lost opportunities:
 
 That insurance ratio is the one I'd stare at. A third of your lost bookings are financial, and they're overwhelmingly not "you're too expensive." They're "I couldn't work out whether you take my plan." That is a content problem, and it's fixable for free.
 
-> If you want to know what your own version of this funnel looks like, the [free visibility audit](/#contact) covers the parts I can see from outside — whether your insurance list is findable, whether your phone number works on mobile, where your calls are likely coming from. Plain list, no pitch.
+> If you want to know what your own version of this funnel looks like, the [free website review](/#contact) covers the parts I can see from outside — whether your insurance list is findable, whether your phone number works on mobile, where your calls are likely coming from. Plain list, no pitch.
 
 ## Where the 3:1 rule comes from
 
@@ -147,7 +148,7 @@ If you want a second opinion on where your money's going, [get in touch](/#conta
 ## Sources
 
 - [The Dental Patient Access Report — Patient Prism (8,280 locations, 11.5M calls, 2025)](https://www.patientprism.com/report/dental-patient-access-report/)
-- [2026 Search Advertising Benchmarks — WordStream by LocaliQ (13,474 campaigns)](https://localiq.com/blog/search-advertising-benchmarks/)
+- [2026 Search Advertising Benchmarks — WordStream by LocaliQ](https://localiq.com/blog/search-advertising-benchmarks/)
 - [Dental Patient Acquisition Costs: Real Google Ads Data by Treatment Type — :Delmain](https://delmain.co/blog/dental-patient-acquisition/)
 - [Calculating Return on Investment (ROI) — American Dental Association](https://www.ada.org/resources/practice/practice-management/21_createmarketingplan_calculateroi)
 - [SaaS Metrics 2.0 — David Skok, For Entrepreneurs (origin of the 3:1 guideline)](https://www.forentrepreneurs.com/saas-metrics-2/)

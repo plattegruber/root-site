@@ -1,6 +1,7 @@
 ---
 title: Why Your Dental Website Is Slow
 date: 2026-09-14
+updated: 2026-12-06
 excerpt: Most dental practice sites take too long to load on a phone, and it's almost never the practice's fault. Here's what's actually in the wait — and how to check yours in two minutes.
 faq:
   - q: 'How fast should a dental website load?'
@@ -8,7 +9,7 @@ faq:
   - q: 'How do I check how fast my dental website is?'
     a: "Go to pagespeed.web.dev, paste in your homepage address, and look at the Mobile results. The top section tells you whether real visitors are passing Google's Core Web Vitals, and the number labelled LCP is how long the main content takes to show up. Under 2.5 seconds is a pass. You can also just open your site on your phone with wifi off and count."
   - q: 'Does website speed affect Google rankings for dentists?'
-    a: "Yes, modestly. Google has used page speed and the Core Web Vitals as ranking signals since 2021. It won't lift a slow site over a strong competitor on its own, but between two otherwise similar practices, the faster site has the edge. The bigger cost isn't rankings — it's the patients who found you and left before the page loaded."
+    a: "Yes, modestly. Google has used page speed as a ranking signal since 2010 on desktop and 2018 on mobile, and folded the Core Web Vitals into its page experience signals in 2021. It won't lift a slow site over a strong competitor on its own, but between two otherwise similar practices, the faster site has the edge. The bigger cost isn't rankings — it's the patients who found you and left before the page loaded."
   - q: 'Why is my dental website slow when the design looks simple?'
     a: "Because the weight is in what you can't see. A template with dozens of plugins, full-resolution photos that were never resized, a chat widget, a review widget, a tracking script for every vendor you've ever worked with, and a shared server a thousand miles from your patients. None of that shows on the page. All of it loads before the page becomes usable."
   - q: 'Can I make my dental website faster without rebuilding it?'
@@ -107,7 +108,7 @@ Go to pagespeed.web.dev, paste in your homepage address, and look at the Mobile 
 
 **Does website speed affect Google rankings for dentists?**
 
-Yes, modestly. Google has used page speed and the Core Web Vitals as ranking signals since 2021. It won't lift a slow site over a strong competitor on its own, but between two otherwise similar practices, the faster site has the edge. The bigger cost isn't rankings. It's the patients who found you and left before the page loaded.
+Yes, modestly. Google has used page speed as a ranking signal since 2010 on desktop and 2018 on mobile, and folded the Core Web Vitals into its page experience signals in 2021. It won't lift a slow site over a strong competitor on its own, but between two otherwise similar practices, the faster site has the edge. The bigger cost isn't rankings. It's the patients who found you and left before the page loaded.
 
 **Why is my dental website slow when the design looks simple?**
 
@@ -119,7 +120,7 @@ Often, partly. Compressing images and removing widgets and scripts you don't use
 
 ## Sources
 
-- [Find out how you stack up to new industry benchmarks for mobile page speed — Think with Google](https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/)
+- [Find out how you stack up to new industry benchmarks for mobile page speed — Think with Google (2017, archived copy)](https://web.archive.org/web/20240524052706/https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/)
 - [Web Vitals — web.dev](https://web.dev/articles/vitals)
 - [Understanding page experience in Google Search results — Google Search Central](https://developers.google.com/search/docs/appearance/page-experience)
 - [Page Weight — HTTP Archive Web Almanac 2022](https://almanac.httparchive.org/en/2022/page-weight)

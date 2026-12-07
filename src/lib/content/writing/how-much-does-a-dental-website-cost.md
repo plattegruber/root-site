@@ -1,29 +1,29 @@
 ---
 title: 'How Much Does a Dental Website Cost in 2026? An Honest, Itemized Breakdown'
 date: 2026-06-29
-updated: 2026-10-27
+updated: 2026-12-06
 excerpt: What a dental website really costs in 2026 — real published prices, what each line item costs wholesale, and why the three biggest vendors won't tell you their number.
 faq:
   - q: 'How much should a dental website cost?'
-    a: 'The ADA puts a basic but customized dental site at around $6,000, and up to $25,000 for a high-end build. Real published vendor prices run much lower — DocSites sells a dental site at $1,999 setup plus $89 a month, and Smile Sites charges $97 a month with no setup fee. The honest answer is that the range is enormous and the price mostly reflects how much custom work and ongoing service is included, not the quality of the result.'
+    a: 'The ADA puts a basic but customized dental site at around $6,000, and up to $25,000 for a high-end build. Real published vendor prices run much lower — DocSites sells a dental site at $1,999 setup plus $89 a month (its pricing page, checked December 2026). The honest answer is that the range is enormous and the price mostly reflects how much custom work and ongoing service is included, not the quality of the result.'
   - q: 'Why do dental website companies hide their pricing?'
-    a: "I can't tell you their reasons, only what I observed: as of 2026, ProSites, Officite, and TNT Dental — three of the largest dental website companies in the country — publish no prices at all. Each routes you to a consultation or a form instead. That is a choice, not a technical limitation. Vendors who do publish prices, like DocSites and Smile Sites, seem to manage fine."
+    a: "I can't tell you their reasons, only what I observed: as of 2026, ProSites, Officite, and TNT Dental — three of the largest dental website companies in the country — publish no prices at all. Each routes you to a consultation or a form instead. That is a choice, not a technical limitation. Vendors who do publish prices, like DocSites, seem to manage fine."
   - q: 'Is there a "dental tax" on websites?'
     a: "I looked for a study measuring an industry-specific markup on dental websites versus generic small-business sites, and I couldn't find one, so I won't claim it exists. What is measurable is the markup on the recurring side. Hosting, SSL, and a domain for a small dental site cost somewhere between $1 and $20 a month wholesale. Everything charged above that line is labor and margin, which is fine — it just isn't hosting."
   - q: 'What should I watch for in a dental website contract?'
-    a: "Auto-renewal terms, what you owe if you cancel mid-term, and whether you can take the site with you. Some vendors state plainly that you can't — DocSites' own FAQ says that because their templates are proprietary, you may not take the website elsewhere after cancelling. Dental Intelligence's terms auto-renew annually and require you to pay out the remaining term if you leave early. Read those two sections before you read anything about design."
+    a: "Auto-renewal terms, what you owe if you cancel mid-term, and whether you can take the site with you. Some vendors state plainly that you can't — DocSites' own FAQ says that because their templates are proprietary, you may not take the website elsewhere after cancelling. Dental Intelligence, a dental software vendor, has terms that auto-renew annually and require you to pay out the remaining term if you leave early. Read those two sections before you read anything about design."
   - q: 'Does a more expensive dental website get more patients?'
     a: 'Not reliably, no. What gets patients is your Google Business Profile, recent reviews, and a site that loads fast and answers the insurance question. A $14,000 site that is slow and vague will lose to a $2,000 site that is quick and specific. Spend on the fundamentals first and treat design budget as a separate question.'
 ---
 
-There is no single number, and anyone who gives you one without asking about your practice is selling something. But here are the real ranges: the ADA puts a basic customized dental site at about $6,000, and up to $25,000 for a high-end build. Meanwhile, actual published vendor prices start far lower — $1,999 plus $89 a month at one dental vendor, $97 a month flat at another. The spread is roughly sevenfold for something everyone calls "a professional dental website."
+There is no single number, and anyone who gives you one without asking about your practice is selling something. But here are the real ranges: the ADA puts a basic customized dental site at about $6,000, and up to $25,000 for a high-end build. Meanwhile, actual published vendor prices start far lower — $1,999 plus $89 a month at one dental vendor. The spread is roughly fourfold for something everyone calls "a professional dental website."
 
 I build dental websites for a living and charge $249 a month with no setup fee, so I have an obvious stake in this question. I'll show you my sources so you can check my arithmetic.
 
 ## TL;DR
 
 - **The ADA's own figure:** ~$6,000 for a basic customized site, up to $25,000 high-end, $10,000–$12,000 if a marketing firm builds it.
-- **Real published vendor prices run much lower.** DocSites: $1,999 setup + $89/mo. Smile Sites: $97/mo, no setup. Both are dental-specific.
+- **Real published vendor prices run much lower.** DocSites: $1,999 setup + $89/mo, dental-specific (pricing page, checked December 2026).
 - **The three biggest names won't tell you.** ProSites, Officite, and TNT Dental publish no pricing at all as of 2026. I checked each directly.
 - **The most-cited "independent" cost figure in dentistry was written by an agency owner** whose firm sells at the top of the range he quotes.
 - **Hosting, SSL, and a domain cost $1–$20 a month wholesale.** Anything above that in a monthly fee is labor and margin — which is legitimate, but it isn't infrastructure.
@@ -44,8 +44,8 @@ Now the market. Here is what dental vendors who publish prices actually charge:
 </thead>
 <tbody>
 <tr><td>DocSites (Standard)</td><td>$1,999</td><td>$89</td><td>Hosting, SSL, updates up to 1 hour</td></tr>
+<tr><td>DocSites (Plus)</td><td>$2,999</td><td>$89</td><td>Same</td></tr>
 <tr><td>DocSites (Premier)</td><td>$3,999</td><td>$89</td><td>Same</td></tr>
-<tr><td>Smile Sites</td><td>none</td><td>$97</td><td>"Unlimited changes"</td></tr>
 <tr><td>Local designer (typical)</td><td>$2,000–$15,000</td><td>$10–$20</td><td>Hosting only</td></tr>
 <tr><td>Discount dental-only providers</td><td>$300–$600</td><td>$100–$300</td><td>Varies</td></tr>
 <tr><td>Dental service providers</td><td>$400–$2,000</td><td>$150–$800</td><td>Varies</td></tr>
@@ -53,6 +53,8 @@ Now the market. Here is what dental vendors who publish prices actually charge:
 </tbody>
 </table>
 </div>
+
+<p class="text-sm">Vendor prices checked on 5 December 2026 against each vendor's published pricing page; the ADA figures against its practice-management guidance.</p>
 
 The bottom three rows come from Smile Marketing's own breakdown of the market — a dental vendor describing its competitors, which is worth reading with that in mind, but the tiers match what I see.
 
@@ -62,9 +64,9 @@ So the honest range for a real, professionally built dental website in 2026 is r
 
 Because most of the industry won't publish one.
 
-In researching this, I went directly to the pricing pages of the three largest dental website companies in the country. ProSites' pricing page contains a quiz and a "book a consultation" button, and no prices. Officite, now under Henry Schein One, publishes nothing. TNT Dental gates its pricing guide behind an email form.
+In researching this, I went directly to the pricing pages of the three largest dental website companies in the country. ProSites' pricing page contains a "Plan Match Quiz" and a "Book a Meeting" button, and no prices (checked December 2026). Officite, now under Henry Schein One, publishes nothing. TNT Dental gates its pricing guide behind an email form.
 
-That's not a technical limitation. DocSites publishes a full price list including per-page add-on fees. Smile Sites puts a number on the homepage. It's a choice, and the effect of that choice is that you cannot compare options without sitting through three sales calls.
+That's not a technical limitation. DocSites publishes a full price list including per-page add-on fees. It's a choice, and the effect of that choice is that you cannot compare options without sitting through three sales calls.
 
 There's a second thing worth knowing. The single most-cited cost figure in dentistry — the "$3,500 to $30,000, budget around $14,000" range you'll find quoted everywhere — comes from a 2023 article in _Dental Economics_. That article was written by the founder of Rosemont Media, a dental web agency. The same numbers appear on Rosemont's own sales page, which is currently the top organic result for "how much does a dental website cost."
 
@@ -107,7 +109,7 @@ Three things to check on any monthly agreement:
 
 **How many edits are included, and what happens after.** DocSites' $89 covers "up to 1 hour" of updates a month; extra content pages are $99 each and page migrations $50 each. Changing your template or color scheme after launch triggers a separate one-time fee. That's clearly disclosed, which I respect — but "hosting and updates included" and "one hour of updates included" are different products.
 
-**Whether it auto-renews, and what leaving costs.** Dental Intelligence's published terms auto-renew for successive 12-month periods, require 30 days' notice before renewal to opt out, and specify that cancelling mid-term still leaves you owing the remaining contracted payments, none of it refundable. Progressive Dental requires a 12-month minimum on SEO with no refunds for committed spend. These are normal industry terms. They are also the reason practices stay with vendors they've stopped liking.
+**Whether it auto-renews, and what leaving costs.** Dental Intelligence (a dental practice-analytics vendor) publishes terms that auto-renew for successive 12-month periods, require 30 days' notice before renewal to opt out, and specify that cancelling mid-term still leaves you owing the remaining contracted payments, none of it refundable. These are normal industry terms. They are also the reason practices stay with vendors they've stopped liking.
 
 **Whether you can take the site with you.** DocSites' FAQ answers this plainly: because their templates are proprietary, you may not take the website elsewhere after cancelling — though any content you provided is yours to keep. I want to give them credit for saying so in writing, because most vendors don't. But read that sentence twice. On that model you are not buying a website. You are renting one, and the setup fee is a deposit on a rental.
 

@@ -9,6 +9,12 @@ faq:
     a: "Coordinate the update with the confirmed effective date and the practice's notice obligations. If you announce a future change, distinguish current participation from the future arrangement and check the page again when the change takes effect."
   - q: 'Is accepting dental insurance the same as being in network?'
     a: "No. An office may work with a patient's insurance or help submit claims without participating in that plan's network. Explain your actual arrangement and how patients can verify their specific benefits."
+  - q: "Should we remove the insurance company's logo when we leave a network?"
+    a: 'Review how the logo is presented. If it implies current network participation that no longer exists, correct or remove it. If the office still handles claims for that insurer, explain the actual arrangement in words rather than relying on the logo.'
+  - q: 'Can we just say patients should call to verify insurance?'
+    a: 'Yes, but give them whatever accurate information you can first. If the practice knows it participates in certain networks, a maintained list and a way to verify a particular plan are more useful than a vague statement.'
+  - q: 'Do we need a new website for an insurance change?'
+    a: 'No. In most cases you need accurate copy, updated forms or instructions where appropriate, and a check of the live pages. The important thing is having someone responsible for making the change and verifying it.'
 related:
   - dental-practice-new-patient-page
   - when-a-new-dentist-joins-your-practice
@@ -167,17 +173,3 @@ You can have an attractive site, excellent photographs, and a lovely page about 
 A good dental website is never quite finished. It has to keep up with the real practice.
 
 If you're not sure where an outdated insurance answer might be hiding on your website, [send me your website address](/#contact). I'm happy to talk through what I'd check first.
-
-## Common questions
-
-### Should we remove the insurance company's logo when we leave a network?
-
-Review how the logo is presented. If it implies current network participation that no longer exists, correct or remove it. If the office still handles claims for that insurer, explain the actual arrangement in words rather than relying on the logo.
-
-### Can we just say patients should call to verify insurance?
-
-Yes, but give them whatever accurate information you can first. If the practice knows it participates in certain networks, a maintained list and a way to verify a particular plan are more useful than a vague statement.
-
-### Do we need a new website for an insurance change?
-
-No. In most cases you need accurate copy, updated forms or instructions where appropriate, and a check of the live pages. The important thing is having someone responsible for making the change and verifying it.

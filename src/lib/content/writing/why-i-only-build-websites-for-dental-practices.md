@@ -83,28 +83,6 @@ When you're not reinventing the process each time, you can spend the saved effor
 
 If you want the longer, nuts-and-bolts version of what a good dental site includes and what it should cost, I wrote a [complete guide to dental website design](/writing/dental-website-design-complete-guide). And if your real question is how patients even find you, start with [how dental practices get found online](/writing/how-dental-practices-get-found-online).
 
-## Frequently asked questions
-
-### Do you really only build websites for dentists?
-
-Yes. Independent dental practices only — general and specialty, owned and run by the dentist. No other industries, and no multi-location groups or DSOs. Turning down everything else is what lets me be good at this one thing.
-
-### Are you a big agency or a marketing company?
-
-Neither. root. is one person: me, Platte. You'll always talk to the person who builds and maintains your site. No account managers, no ticket queue.
-
-### Why is it a flat $249/month instead of a big one-time fee?
-
-Because a website isn't "done" the day it launches. Providers change, hours change, Google changes its mind about speed. The monthly covers hosting, security, updates, edits, and keeping your Google Business Profile current, so nothing goes stale and there are no surprise invoices. No setup fee, no contract, cancel anytime.
-
-### What if I already have a website?
-
-Then reply and tell me the URL. I'll look at it and tell you honestly whether it needs a rebuild or just a few fixes. Sometimes the answer is "keep what you have," and I'll say so.
-
-### How long does a build take?
-
-About two to three weeks from kickoff. Custom, from scratch, with drafts along the way so nothing's a surprise at the end.
-
 ---
 
 _Written by Platte Gruber, who builds and maintains dental websites at root. One person, by hand, for one industry. If you run a practice and your site isn't pulling its weight, [say hello](/#contact) — I'll tell you what I'd change._

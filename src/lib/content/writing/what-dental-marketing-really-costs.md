@@ -118,28 +118,6 @@ But spend the first month measuring before you spend more. Find your current CPA
 
 If you'd like a second set of eyes on your current setup — your site, your numbers, where the spend is going — I do a free review. No pitch, no obligation. Just [reach out through the homepage](/#contact) and tell me about your practice.
 
-## FAQ
-
-### How much should a dental practice spend on marketing?
-
-Most established practices spend **3–7% of gross revenue**, while newer or fast-growing practices spend **8–12%**. For a typical single-location office, that's roughly **$2,000–$8,000 a month**. The right number depends on your market and how aggressively you want to grow — measure your current return before increasing it.
-
-### What is a good cost per new dental patient?
-
-Cost per lead is measurable: LocaliQ's 2026 benchmarks put dental search ads at **$72.97 per lead**, and agency data runs from about $8 for branded searches to over $200 for Invisalign. Cost per booked patient is higher, because roughly 21 of every 100 callers book (Patient Prism, 2026). The $150–$400 per new patient range you will see elsewhere has no traceable source; use your own spend divided by patients who showed up.
-
-### What is the average lifetime value of a dental patient?
-
-Less than the pitch decks say. Two independent datasets put a general-practice patient at roughly **$500–$800 a year** in gross production (Sikka via DentistryIQ; ADA Health Policy Institute). Over five to six years that is about $3,000–$5,000 in production, and after overhead of around 60% closer to **$1,200–$2,000** you keep. Discard the $10,000-plus figures that circulate without a source.
-
-### What's a good marketing ROI for a dental practice?
-
-The ADA's own marketing guidance says a return of **3:1 to 5:1** — three to five dollars in revenue for every dollar spent — indicates a successful campaign. Strong practices reach 5:1 or higher. Run the ratio on contribution after overhead, not gross production. If you're below 3:1, it's usually a sign the website, targeting, or follow-up needs work rather than a sign to quit marketing.
-
-### Do I need to hire a marketing agency?
-
-Not necessarily. Plenty of practices do well with a solid website, local SEO, consistent reviews, and a modest, well-tracked ad budget — no $4,000-a-month retainer required. An agency can help if you want hands-off paid advertising, but be cautious of long contracts and spend you can't measure. Start by tracking your own numbers; that tells you what, if anything, you actually need to buy.
-
 ## Sources
 
 - [2026 Search Advertising Benchmarks — WordStream by LocaliQ](https://localiq.com/blog/search-advertising-benchmarks/)

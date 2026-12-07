@@ -149,20 +149,3 @@ That's the method. The guide has all of it in one printable file: the five check
 <GuideForm placement="post" card />
 
 If you'd rather have a second pair of eyes, reply to the email that arrives with your website address. I'll go through the public patient journey myself and send you three findings with screenshots within two business days: what's working, what's getting in the way, and what I'd change first. No charge, no obligation. Use it with your current provider, or [talk to me](/#contact) about taking care of the website.
-
-## Questions
-
-**How do I know if my dental website is working?**
-Pick one patient with one question, open your site on your phone, and try to do what they would do. Tap the number. Find what happens after hours. Follow the booking button and stop before submitting. Find the first-visit and insurance information. If each one ends in a specific answer and a working next step, the site is doing its job. If any one stalls, that's your first fix.
-
-**What should be on the first screen of a dental website on a phone?**
-A working call link and a working way to book, both visible before any scrolling, plus enough words to confirm the patient is at the right practice. Everything else, including the photography, can come after.
-
-**Should the booking button say "Book" or "Request"?**
-Whichever is true. If the system reserves a time the moment the patient submits, "Book" is right. If a person has to confirm it, say "Request" on the button, repeat it on the confirmation, and give a response window the office can actually meet.
-
-**How do I pick which website problem to fix first?**
-Whatever most affects the patient's next decision. First, anything that blocks the step entirely. Second, anything that creates the wrong expectation. Third, a useful answer that exists but is hard to find. Fix one, then repeat the same patient task to confirm it.
-
-**Is the guide really free?**
-Yes. There's no list and no follow-up sequence; the PDF arrives with a short note and that's it. The one thing I'll offer in that note is the free three-finding review above, and only if you reply.

@@ -106,19 +106,3 @@ Remove the expired website notice, restore the routine voicemail greeting, check
 Then repeat the patient's journey: find the hours, tap the number, and follow the appointment link. That's a smaller version of the [dental website check](/writing/how-to-tell-if-your-dental-website-is-doing-its-job), and it's what tells you the job is finished.
 
 If you would like a second look at the patient-facing parts of your site, [send root. your website address](/#contact). No obligation.
-
-## Questions
-
-**Should we change our regular Google hours for a holiday?**
-
-Use Special hours for a short holiday change so your regular schedule stays intact. Google recommends Temporarily closed for closures of seven or more consecutive days or an unknown duration.
-
-**Can patients still request appointments while the office is closed?**
-
-Yes, if the form explains when requests will be reviewed and that a request is not a confirmed appointment. Remove any automatic response promise your team cannot meet during the closure.
-
-**What should our website say about after-hours care?**
-
-Publish the contact instructions your practice has approved and can actually support. Explain whether messages are monitored, who the instructions apply to, and what patients should do next. Do not imply continuous coverage unless it exists.
-
-_Google's holiday-hours guidance checked November 5, 2026. Office workflow suggestions should be adapted to your practice's actual arrangements._

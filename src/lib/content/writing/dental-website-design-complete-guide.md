@@ -328,28 +328,6 @@ Ask for reporting that helps the practice make decisions. Website visits, contac
 
 The important ongoing arrangement is simple to state: someone at the practice knows when the facts change, someone can update the website, and someone verifies that the change worked.
 
-## Common questions about dental website design
-
-### Do I need a new dental website or a smaller update?
-
-Start with the problem you can observe. Incorrect information, a broken link, or an unclear appointment process may need a focused repair. A rebuild becomes more useful when the structure, technology, or maintenance arrangement prevents the site from meeting the practice’s needs. Ask a provider to explain what can be kept and why the proposed work is necessary.
-
-### How should I compare dental website quotes?
-
-Compare proposals that include the same work: design, writing, photography, integrations, launch, hosting, updates, and support. Add setup charges and recurring fees over the same period, then check third-party costs and cancellation terms. A price alone does not tell you what the practice receives or how much work remains with your team.
-
-### Is a custom dental website better than a template?
-
-The label does not establish quality. A template can be adapted carefully, and a custom build can still be difficult to use or maintain. Evaluate the actual pages, patient tasks, performance, accessibility, editing process, and handoff. Ask what will be designed specifically for the practice and what comes from an existing system.
-
-### What should I receive if I leave my website company?
-
-Get a written handoff agreement covering the domain account, content, usable site files or exports, image and software licenses, relevant business accounts, and any data the provider holds for the practice. Clarify fees, timing, hosting continuity, and what requires rebuilding elsewhere. Ownership, account access, and the ability to move a working site are separate questions.
-
-### How long does a dental website take to build?
-
-The schedule depends on the agreed pages, writing, photography, integrations, migration, and approvals. Ask for a proposed launch date with clear dependencies and named responsibilities. Review content and working pages along the way, and allow for testing and a live recheck. A quick preview is only one part of a finished website.
-
 ## Where root. fits
 
 root. is a monthly website service for independent, dentist-owned practices. I personally handle the design, writing, build, hosting, and ongoing changes, alongside Google Business Profile management and local-search fundamentals.

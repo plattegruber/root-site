@@ -124,20 +124,6 @@ It's $249 a month, with no setup fee and no contract. The first ten founding pra
 
 If you want another set of eyes on your new patient page, [send me your website](/#contact). I'll tell you what I'd change and why. You can use the suggestions whether we work together or not. If you'd rather check it yourself first, [Dental Website Review](/dental-website-review) is the same walk-through as a free ChatGPT plugin.
 
-## Questions
-
-**Does every dental practice need a separate new patient page?**
-
-Not necessarily. A small site can put the same answers on its homepage and contact page. What matters is that a new patient can find them easily. A dedicated page becomes useful when those details would otherwise clutter the homepage.
-
-**Should I list the dental insurance companies we work with?**
-
-Yes, if the list is accurate and someone keeps it updated. Name actual network participation rather than making a broad promise about “all plans.” Patients should still confirm their specific benefits with the office and insurer.
-
-**Should new-patient forms live on the website?**
-
-The website can explain how to complete them and link to your practice's approved secure intake tool. The clinical history itself shouldn't be collected through an ordinary marketing contact form.
-
 ## Sources
 
 - [American Dental Association — Patient Registration and Forms](https://www.ada.org/resources/practice/practice-management/patient-registration-and-forms)

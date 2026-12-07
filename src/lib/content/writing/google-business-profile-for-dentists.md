@@ -378,28 +378,6 @@ Don't create another profile to bypass the suspension. Google explicitly warns a
 
 Do not assume that changing only one field a day protects a profile from suspension. Make accurate, necessary corrections and retain evidence for important identity changes. If you need help, ask the person helping you to explain the policy issue and proposed correction.
 
-## Frequently asked questions
-
-### Is Google Business Profile free for dentists?
-
-Yes. Google does not charge for the profile. You can manage it yourself or pay someone for the work of maintaining it. That management fee is separate from Google Ads and does not buy a better position in the map results. See Google's [third-party policies](https://support.google.com/business/answer/7353941?hl=en).
-
-### Does a Google Business Profile replace a dental website?
-
-They do different jobs. The profile gives patients a quick way to find the practice, check basic details, and take action. Your website gives you room to explain insurance, the first visit, your team, and how appointments work.
-
-### How many Google reviews does a dental practice need?
-
-There is no review count that guarantees a position in local results. Build a consistent, neutral way to invite genuine feedback and address the problems patients describe. Treat a competitor's review total as context, not a target that unlocks rankings. Google's [ranking guidance](https://support.google.com/business/answer/7091?hl=en) describes several factors.
-
-### Will we lose our Google reviews if the practice moves?
-
-A move is not a reason to start a new profile. Update the existing practice profile. Google says reviews transfer when a business relocates under the same name, with exceptions for certain categories. A major rebrand or different business requires separate consideration. See Google's [review-transfer guidance](https://support.google.com/business/answer/3098204?hl=en).
-
-### How often should we update our Google Business Profile?
-
-Update information when the practice changes, and give someone responsibility for checking the public profile regularly. A monthly review is a reasonable office routine, with extra checks before holidays and after changes to staff, hours, phones, or booking software. This is an upkeep suggestion, not a Google ranking requirement.
-
 ## What I would check before calling it finished
 
 Open the public profile on a phone, outside the editing view.

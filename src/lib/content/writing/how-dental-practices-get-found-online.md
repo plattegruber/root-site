@@ -284,28 +284,6 @@ There is no universal order that fits a new office, an established practice chan
 
 Give routine maintenance an owner, too. When hours, clinicians, services, insurance arrangements, or scheduling tools change, someone needs to pass that information to whoever manages the public pages. A well-written page cannot stay accurate without that connection.
 
-## Common questions about dental SEO
-
-### Is my website or Google Business Profile more important?
-
-Both can introduce someone to your practice and help them decide whether to contact you. Your profile supports local discovery in Google Search and Maps; individual website pages can appear in ordinary search results and provide more detail. Fix the part that is causing a demonstrated problem. A missing profile and a broken appointment form need different work.
-
-### Why do I show up for my practice name but not dentist near me?
-
-A name search identifies a particular practice; a nearby-dentist search compares options. Check the exact query, search location, and result type before judging visibility.
-
-### Does a dental practice need a blog for SEO?
-
-A blog is optional. Start with accurate, useful pages about your practice, actual services, locations, and becoming a patient. Add an article when it answers a worthwhile question that those pages do not cover. Clinical information needs qualified review, and published advice needs someone responsible for keeping it current.
-
-### How long does dental SEO take to work?
-
-There is no reliable timetable for a particular ranking or number of new patients. A corrected phone number can help once it is displayed, while search engines still need to discover and evaluate changed pages. Ask what will change, when implementation will be complete, what evidence will be checked, and how progress toward qualified inquiries will be assessed.
-
-### Can someone guarantee a top Google ranking or an AI recommendation?
-
-Treat those guarantees cautiously. Technical eligibility does not guarantee that Google will index or display a page, and meeting its AI-search requirements does not guarantee inclusion in an answer. A provider can commit to specific work and reporting. They cannot responsibly promise that a search engine or assistant will choose your practice for every relevant search.
-
 ## Where root. fits
 
 root. is for independent dental practices that want a clear, well-built website and someone responsible for keeping it useful. I personally build and maintain the site, including the copy, hosting, and ongoing changes, and take care of Google Business Profile and local-search fundamentals. Your team supplies the practice knowledge, verifies clinical and operational details, and handles patient relationships and reviews.

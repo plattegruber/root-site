@@ -2,6 +2,7 @@
 title: 'How Much Does a Dental Website Cost in 2026? An Honest, Itemized Breakdown'
 date: 2026-06-29
 updated: 2026-12-06
+pillar: true
 excerpt: What a dental website really costs in 2026 — real published prices, what each line item costs wholesale, and why the three biggest vendors won't tell you their number.
 faq:
   - q: 'How much should a dental website cost?'

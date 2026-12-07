@@ -4,11 +4,11 @@ date: 2026-11-23
 excerpt: 'Moving a dental office? A patient-first checklist for updating your website, Google listing, directions, appointment reminders, and the details that get missed.'
 faq:
   - q: 'Should I create a new Google Business Profile when my dental practice moves?'
-    a: "No, not for a relocation of the same practice. Google's guidance is to update the address on the existing Business Profile, which may require verification again."
-  - q: 'When should we change the address on our dental website?'
-    a: "Tell patients the move date in advance, with the old and new addresses clearly labeled. Switch the site's primary address when the office actually begins seeing patients at the new location."
+    a: "Not when the same practice is relocating. Google's guidance is to update the address on the existing Business Profile, and an address change may require another verification. A second office that remains open is a different situation."
+  - q: 'When should the new address appear on our dental website?'
+    a: "Announce the upcoming move clearly before it happens, naming which dates belong to which office. Switch the site's primary address when patients actually begin visiting the new location. Check reminders for patients already booked on either side of the change."
   - q: 'Do we need a new website or domain name when our dental practice moves?'
-    a: 'Usually not. A physical move does not require a new domain or website. Keep useful existing page addresses and update the location details, map links, and directions.'
+    a: "No. Moving offices doesn't normally require a new domain or website. Keep working pages and links in place, and update the address, contact information, map links, and directions."
 related:
   - google-business-profile-for-dentists
   - dental-practice-new-patient-page
@@ -194,17 +194,3 @@ It needs to get one simple thing right: **when a patient is ready to come see yo
 Start with the dates. Update your website and Google listing. Check the appointment messages. Then follow the directions yourself.
 
 At [root.](/), I build and maintain websites for independent dental practices, including the small changes that matter when a practice changes. If you're planning a move and want another set of eyes on the patient-facing details, [send me your website](/#contact). I'll tell you what I'd check first.
-
-## Questions practices ask
-
-### Should we make a new Google Business Profile at the new address?
-
-Not when the same practice is relocating. [Google says to update the existing Business Profile](https://support.google.com/business/answer/12756178?hl=en), and an address change may require another verification. A second office that remains open is a different situation.
-
-### When should the new address appear on our website?
-
-Announce the upcoming move clearly before it happens, naming which dates belong to which office. Switch the site's primary address when patients actually begin visiting the new location. Check reminders for patients already booked on either side of the change.
-
-### Do we need a new website because we're moving?
-
-No. Moving offices doesn't normally require a new domain or website. Keep working pages and links in place, and update the address, contact information, map links, and directions.

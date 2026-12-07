@@ -4,9 +4,11 @@ date: 2026-11-09
 excerpt: 'A practical checklist for introducing a new dentist online: biographies, scheduling, insurance, Google profiles, and the details patients actually need.'
 faq:
   - q: 'When should we add a new dentist to our website?'
-    a: "Once the start date and details are confirmed and approved. If appointments aren't open yet, say when patients can request them."
+    a: 'When the dentist and practice have approved the details and the start date is reliable. You can introduce them before their first day, but clearly separate the start date from the date appointments become available. If appointments are not open yet, say when patients can request them.'
   - q: 'Does an associate dentist need a Google Business Profile?'
-    a: "Not automatically. Check Google's individual practitioner eligibility and naming guidance, and look for existing listings before creating one."
+    a: "Not automatically. Check Google's individual-practitioner eligibility and naming guidance, look for any profile the dentist already has, and work out who controls it before creating a new listing."
+  - q: 'Is a team page enough, or does every dentist need a separate page?'
+    a: "A small team page can work if patients can find each clinician and a clear next step. A dedicated page becomes useful when a dentist's background, schedule, or appointment information would otherwise be hard to explain. Don't create pages just to fill out the sitemap."
 related:
   - dental-practice-new-patient-page
   - google-business-profile-for-dentists
@@ -158,17 +160,3 @@ But it doesn't need a campaign, a fresh website, or a month of meetings.
 Get the facts from the people who know them. Put those facts where patients look. Make the appointment path tell the truth. Then test it.
 
 At [root.](/), ongoing website updates are part of the job, not a separate project whenever your practice changes. If your team is growing and your website has fallen behind, [send me the address](/#contact). I'll tell you what I'd fix first.
-
-## Questions practices ask
-
-### When should we add the new dentist to the website?
-
-When the dentist and practice have approved the details and the start date is reliable. You can introduce them before their first day, but clearly separate the start date from the date appointments become available.
-
-### Does the dentist need their own Google Business Profile?
-
-Not automatically. Check Google's [individual-practitioner guidance](https://support.google.com/business/answer/3038177?hl=en), whether the dentist already has a profile, and who controls it.
-
-### Is a team page enough, or does every dentist need a separate page?
-
-A small team page can work if patients can find each clinician and a clear next step. A dedicated page becomes useful when a dentist's background, schedule, or appointment information would otherwise be hard to explain. Don't create pages just to fill out the sitemap.

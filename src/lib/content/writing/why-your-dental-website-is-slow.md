@@ -96,28 +96,6 @@ I build dental sites by hand, without a page builder, and host them on infrastru
 
 > Want to know what yours is doing? Send me your website address and I'll run it, tell you exactly what's in the wait, and what I'd fix first. [Get in touch](/#contact). No pitch attached, and you can take the list to your current vendor.
 
-## Questions
-
-**How fast should a dental website load?**
-
-Google's own threshold is that the main content should appear within 2.5 seconds on a phone. A hand-built site on modern hosting will do it in about one. Most template dental sites land somewhere between four and eight seconds on a cellular connection, which is long enough that a meaningful share of visitors leave before the page is usable.
-
-**How do I check how fast my dental website is?**
-
-Go to pagespeed.web.dev, paste in your homepage address, and look at the Mobile results. The top section tells you whether real visitors are passing Google's Core Web Vitals, and the number labelled LCP is how long the main content takes to show up. Under 2.5 seconds is a pass. You can also just open your site on your phone with wifi off and count.
-
-**Does website speed affect Google rankings for dentists?**
-
-Yes, modestly. Google has used page speed as a ranking signal since 2010 on desktop and 2018 on mobile, and folded the Core Web Vitals into its page experience signals in 2021. It won't lift a slow site over a strong competitor on its own, but between two otherwise similar practices, the faster site has the edge. The bigger cost isn't rankings. It's the patients who found you and left before the page loaded.
-
-**Why is my dental website slow when the design looks simple?**
-
-Because the weight is in what you can't see. A template with dozens of plugins, full-resolution photos that were never resized, a chat widget, a review widget, a tracking script for every vendor you've ever worked with, and a shared server a thousand miles from your patients. None of that shows on the page. All of it loads before the page becomes usable.
-
-**Can I make my dental website faster without rebuilding it?**
-
-Often, partly. Compressing images and removing widgets and scripts you don't use can cut load time noticeably, and any vendor should be willing to do both. Moving off cheap shared hosting helps more. But if the site runs on a heavy template with a page builder, there's a floor you can't get under without rebuilding, because the slowness is the platform.
-
 ## Sources
 
 - [Find out how you stack up to new industry benchmarks for mobile page speed — Think with Google (2017, archived copy)](https://web.archive.org/web/20240524052706/https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/)

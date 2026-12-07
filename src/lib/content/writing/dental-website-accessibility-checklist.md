@@ -1,14 +1,14 @@
 ---
-title: "Can Every Patient Use Your Dental Website? Five Accessibility Checks to Try."
+title: 'Can Every Patient Use Your Dental Website? Five Accessibility Checks to Try.'
 date: 2026-12-07
-excerpt: "Test your dental website with a keyboard, larger text, and its actual booking forms. Five practical accessibility checks, plus what to ask your website provider to fix."
+excerpt: 'Test your dental website with a keyboard, larger text, and its actual booking forms. Five practical accessibility checks, plus what to ask your website provider to fix.'
 faq:
-  - q: "How can I check my dental website for accessibility?"
-    a: "Start with five tasks: navigate using only a keyboard, enlarge the page, check text contrast, inspect appointment forms, and follow links to external booking and intake tools. Record any barriers and have a qualified accessibility reviewer evaluate the site more thoroughly."
-  - q: "Does an accessibility widget make a dental website accessible?"
-    a: "Its presence does not establish accessibility. The underlying pages, controls, forms, and complete patient journeys still need evaluation and any necessary repairs."
-  - q: "Does passing an automated accessibility scan mean my website is compliant?"
-    a: "No. Automated tests identify some issues, but knowledgeable human evaluation is needed to assess conformance with accessibility standards. Legal obligations are a separate question for qualified counsel."
+  - q: 'How can I check my dental website for accessibility?'
+    a: 'Start with five tasks: navigate using only a keyboard, enlarge the page, check text contrast, inspect appointment forms, and follow links to external booking and intake tools. Record any barriers and have a qualified accessibility reviewer evaluate the site more thoroughly.'
+  - q: 'Does an accessibility widget make a dental website accessible?'
+    a: 'Its presence does not establish accessibility. The underlying pages, controls, forms, and complete patient journeys still need evaluation and any necessary repairs.'
+  - q: 'Does passing an automated accessibility scan mean my website is compliant?'
+    a: 'No. Automated tests identify some issues, but knowledgeable human evaluation is needed to assess conformance with accessibility standards. Legal obligations are a separate question for qualified counsel.'
 related:
   - dental-website-design-complete-guide
   - how-to-tell-if-your-dental-website-is-doing-its-job

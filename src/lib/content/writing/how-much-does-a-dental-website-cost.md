@@ -8,7 +8,7 @@ faq:
   - q: 'How much should a dental website cost?'
     a: 'The ADA puts a basic but customized dental site at around $6,000, and up to $25,000 for a high-end build. Real published vendor prices run much lower — DocSites sells a dental site at $1,999 setup plus $89 a month (its pricing page, checked December 2026). The honest answer is that the range is enormous and the price mostly reflects how much custom work and ongoing service is included, not the quality of the result.'
   - q: 'Why do dental website companies hide their pricing?'
-    a: "I can't tell you their reasons, only what I observed: as of 2026, ProSites, Officite, and TNT Dental — three of the largest dental website companies in the country — publish no prices at all. Each routes you to a consultation or a form instead. That is a choice, not a technical limitation. Vendors who do publish prices, like DocSites, seem to manage fine."
+    a: "I can't tell you their reasons, only what I observed: as of December 2026, ProSites and Officite, two of the largest dental website companies in the country, publish no prices at all; each routes you to a consultation or a form instead. TNT Dental is the exception among the big names: its website page quotes $3,200 for a custom site and $5,200 with video and photos. That is a choice, not a technical limitation. Vendors who do publish prices, like DocSites, seem to manage fine."
   - q: 'Is there a "dental tax" on websites?'
     a: "I looked for a study measuring an industry-specific markup on dental websites versus generic small-business sites, and I couldn't find one, so I won't claim it exists. What is measurable is the markup on the recurring side. Hosting, SSL, and a domain for a small dental site cost somewhere between $1 and $20 a month wholesale. Everything charged above that line is labor and margin, which is fine — it just isn't hosting."
   - q: 'What should I watch for in a dental website contract?'
@@ -29,7 +29,7 @@ I build dental websites for a living and charge [$249 a month with no setup fee]
 
 - **The ADA's own figure:** ~$6,000 for a basic customized site, up to $25,000 high-end, $10,000–$12,000 if a marketing firm builds it.
 - **Real published vendor prices run much lower.** DocSites: $1,999 setup + $89/mo, dental-specific (pricing page, checked December 2026).
-- **The three biggest names won't tell you.** ProSites, Officite, and TNT Dental publish no pricing at all as of 2026. I checked each directly.
+- **Two of the three biggest names won't tell you.** ProSites and Officite publish no pricing at all as of December 2026. TNT Dental quotes $3,200 for a custom site on its website page. I checked each directly.
 - **The most-cited "independent" cost figure in dentistry was written by an agency owner** whose firm sells at the top of the range he quotes.
 - **Hosting, SSL, and a domain cost $1–$20 a month wholesale.** Anything above that in a monthly fee is labor and margin — which is legitimate, but it isn't infrastructure.
 - **Read the cancellation clause before the design portfolio.** That's where the real cost lives.
@@ -69,7 +69,7 @@ So the honest range for a real, professionally built dental website in 2026 is r
 
 Because most of the industry won't publish one.
 
-In researching this, I went directly to the pricing pages of the three largest dental website companies in the country. ProSites' pricing page contains a "Plan Match Quiz" and a "Book a Meeting" button, and no prices (checked December 2026). Officite, now under Henry Schein One, publishes nothing. TNT Dental gates its pricing guide behind an email form.
+In researching this, I went directly to the pricing pages of the three largest dental website companies in the country. ProSites' pricing page contains a "Plan Match Quiz" and a "Book a Meeting" button, and no prices (checked December 2026). Officite, now under Henry Schein One, publishes nothing. TNT Dental's dental websites page quotes "$3,200 gets you a great, custom website" and $5,200 with video and photos (read 7 December 2026); its longer pricing guide sits behind an email form.
 
 That's not a technical limitation. DocSites publishes a full price list including per-page add-on fees. It's a choice, and the effect of that choice is that you cannot compare options without sitting through three sales calls.
 

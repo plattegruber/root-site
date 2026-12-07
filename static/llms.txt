@@ -40,6 +40,7 @@ root. is built for solo and independent practices (a second location under the s
 - [Changing Dental Website Companies? Don't Cancel the Old One Yet.](https://root.site/writing/changing-dental-website-companies): a handoff checklist for changing website companies: protect email, keep links working, test before cancelling (published 2026-10-28)
 - [Why I Only Build Websites for Dental Practices](https://root.site/writing/why-i-only-build-websites-for-dental-practices): why root works with one industry and what that focus changes in the work (published 2026-07-06, updated 2026-10-27)
 - [Questions to ask a dental website company before you sign](https://root.site/writing/questions-to-ask-a-dental-website-company): fourteen questions for a dental website sales call, grouped by ownership, money, the work, search and privacy, each with the answer that should satisfy you (published 2026-12-06)
+- [Dental website companies compared: price, contract, ownership](https://root.site/writing/dental-website-companies-compared): a dated, disclosed comparison of dental website companies (price, contract, setup, who owns the domain and site on exit, custom vs template, GBP), organised by the reason a dentist is looking, with every cell read at the vendor's own page (published 2026-12-07)
 
 ## Getting found
 

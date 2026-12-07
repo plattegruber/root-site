@@ -42,7 +42,7 @@ The monthly figure only makes sense inside its payment model. A $19 builder plan
 </table>
 </div>
 
-<p class="text-sm">Prices read on each vendor's own page on 6 December 2026. Great Dental Websites, ProSites and TNT Dental publish no price on the pages we read (an email form, a quiz and a download form instead); "not published" is the honest entry for them. Smile Marketing's market description (updated February 2024) puts dental-only "discount product providers" at $100–$300 a month after a $300–$600 setup, and full "dental service providers" at $150–$800 a month after $400–$2,000, which matches the published examples above.</p>
+<p class="text-sm">Prices read on each vendor's own page on 6 December 2026. Great Dental Websites and ProSites publish no price on the pages we read (an email form and a quiz instead); TNT Dental quotes $3,200 for a custom site on its dental websites page; "not published" is the honest entry for them. Smile Marketing's market description (updated February 2024) puts dental-only "discount product providers" at $100–$300 a month after a $300–$600 setup, and full "dental service providers" at $150–$800 a month after $400–$2,000, which matches the published examples above.</p>
 
 So the usable answer is: hosting and one hour of help is about $89 a month, a full managed service that includes real edits sits around $249, and anything above $400 a month is buying marketing work, not a website. For the up-front side of the market, the pillar on [how much a dental website costs](/writing/how-much-does-a-dental-website-cost) itemizes what each line costs wholesale.
 

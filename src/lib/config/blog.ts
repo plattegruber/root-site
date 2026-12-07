@@ -42,16 +42,17 @@ export type PostMetadata = {
 	image?: string;
 	imageAlt?: string;
 	/**
-	 * Optional Q&A pairs. When present, the [slug] page emits FAQPage
-	 * JSON-LD alongside the Article schema. Read from the lazily-imported
-	 * post module on the detail route, so it isn't bundled into the index.
+	 * Optional Q&A pairs. When present, the [slug] page renders them as a
+	 * "Questions" section under the body and emits the same pairs as
+	 * FAQPage JSON-LD alongside the Article schema. Read from the
+	 * lazily-imported post module on the detail route.
 	 */
 	faq?: FaqItem[];
 	/**
 	 * True for the long, kept-current guides. Pillar posts lead the
 	 * /writing index as cards, carry a "Pillar guide" badge, get a table
 	 * of contents, and are what other posts fall back to as related
-	 * reading. Three or four at a time is the right number.
+	 * reading. Four or five at a time is the right number.
 	 */
 	pillar?: boolean;
 	/**
@@ -76,11 +77,16 @@ export type PostSummary = Omit<PostMetadata, 'date' | 'updated'> & {
 };
 
 /**
- * Eager glob — bundles the metadata directly into the dependent module
- * (the writing index page). The post body is lazy-loaded per-route by
- * the [slug] page so the index doesn't ship every post's full HTML.
+ * Eager glob of the `metadata` export only — bundles the frontmatter
+ * directly into the dependent modules (the writing index, the sitemap,
+ * the [slug] route's universal load) without the compiled post bodies.
+ * The body is lazy-loaded per-route by the [slug] page
+ * (`import(\`$lib/content/writing/${slug}.md\`)`), one chunk per post.
  */
-const modules = import.meta.glob<PostModule>('$lib/content/writing/*.md', { eager: true });
+const modules = import.meta.glob<PostMetadata>('$lib/content/writing/*.md', {
+	eager: true,
+	import: 'metadata'
+});
 
 function slugFromPath(path: string): string {
 	const match = path.match(/\/([^/]+)\.md$/);
@@ -107,11 +113,11 @@ function formatDate(isoDay: string): string {
 }
 
 export const posts: PostSummary[] = Object.entries(modules)
-	.map(([path, mod]) => {
-		const date = toIsoDate(mod.metadata.date);
-		const updated = mod.metadata.updated ? toIsoDate(mod.metadata.updated) : date;
+	.map(([path, meta]) => {
+		const date = toIsoDate(meta.date);
+		const updated = meta.updated ? toIsoDate(meta.updated) : date;
 		return {
-			...mod.metadata,
+			...meta,
 			slug: slugFromPath(path),
 			date,
 			dateDisplay: formatDate(date),

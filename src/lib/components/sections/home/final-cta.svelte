@@ -5,8 +5,9 @@ Final CTA — the ask, once, just above the form.
 A low-pressure invitation: send the current website, we go through it by
 hand and say what we'd fix or build. The human look is not sold as a
 product; it is what reaching out gets you, and it makes the form worth
-filling in even for someone not ready to buy. Nothing here promises an
-automated review, because the plugin isn't public yet.
+filling in even for someone not ready to buy. The automated review
+(Dental Website Review, live in ChatGPT) is offered on /free-resources;
+this section sells the human look only.
 
 Cream band between the linen pricing section and the ink Contact section,
 so the eye lands on the button rather than on a color change.

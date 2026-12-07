@@ -16,6 +16,9 @@ section without a visual seam.
 
 	const title = $derived(page.data?.title ?? site.title);
 	const description = $derived(page.data?.description ?? site.description);
+	// Error pages (404, 5xx) render at whatever URL was requested, so the
+	// canonical and og:url are skipped there: a canonical pointing at a
+	// missing URL is a signal to index it.
 	const canonical = $derived(`${site.url}${page.url.pathname}`);
 
 	// SEO fields a route can override via its load(); sensible site
@@ -38,14 +41,18 @@ section without a visual seam.
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<meta name="author" content={site.author} />
-	<link rel="canonical" href={canonical} />
+	{#if !page.error}
+		<link rel="canonical" href={canonical} />
+	{/if}
 	{#if noindex}
 		<meta name="robots" content="noindex, follow" />
 	{/if}
 
 	<!-- Open Graph -->
 	<meta property="og:type" content={ogType} />
-	<meta property="og:url" content={canonical} />
+	{#if !page.error}
+		<meta property="og:url" content={canonical} />
+	{/if}
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
 	<meta property="og:site_name" content={site.name} />

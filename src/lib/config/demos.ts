@@ -8,8 +8,10 @@
  *   - the homepage teaser (src/lib/components/sections/home/demos.svelte)
  *   - the /demos index page (src/lib/components/sections/demos/*)
  *
- * Adding a demo is one entry here — no manual index. To bring a
- * placeholder live, fill in its `url` and drop the `comingSoon` flag.
+ * Adding a demo is one entry here — no manual index. Only list a demo
+ * once it is live: a "coming soon" placeholder is thin, quotable text on
+ * an indexable page (the `comingSoon` flag still renders a muted row if
+ * one is ever needed for a short window).
  */
 export type Demo = {
 	/** Practice name as it appears on the demo site. */
@@ -45,11 +47,5 @@ export const demos: Demo[] = [
 			'A bright, playful pediatric site — services, a friendly intro to Dr. Priya, and easy booking, built to put nervous first-timers (and the parents booking for them) at ease.',
 		url: 'https://treehouse.demo.root.site'
 		// image: '/screens/treehouse.webp' — add once a 1440-wide screengrab lands.
-	},
-	{
-		name: 'Demo three',
-		category: 'Coming soon',
-		blurb: 'A third example practice, in the works.',
-		comingSoon: true
 	}
 ];

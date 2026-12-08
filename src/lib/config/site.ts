@@ -18,6 +18,22 @@ export const price = `$${pricing.monthly}`;
 export const foundingPrice = `$${pricing.founding.monthly}`;
 
 /**
+ * The eight things the monthly price covers, as the price card lists them
+ * (home pricing section and /pricing). The long form of each lives on
+ * /whats-included; keep the two in step when the offer changes.
+ */
+export const included = [
+	'Custom website, designed and built for your practice',
+	'Copywriting',
+	'Hosting, backups and maintenance',
+	'Updates whenever you need them',
+	'Google Business Profile management',
+	'Local SEO fundamentals',
+	'Articles reviewed by a dentist (optional)',
+	'A person who answers'
+] as const;
+
+/**
  * Site-wide metadata. Single source of truth for title, description,
  * canonical URL, social cards, pricing, and the author identity used
  * across the homepage, About page, contact form receipts, and SEO tags.
@@ -99,6 +115,7 @@ export const nav = [
 	{ label: 'Demos', href: '/demos', id: 'demos' },
 	{ label: 'About', href: '/about', id: 'about' },
 	{ label: 'What’s included', href: '/whats-included', id: 'included' },
+	{ label: 'Pricing', href: '/pricing', id: 'pricing' },
 	{ label: 'Free resources', href: '/free-resources', id: 'resources' },
 	{ label: 'Writing', href: '/writing', id: 'writing' }
 ] as const;

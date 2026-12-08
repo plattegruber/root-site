@@ -178,10 +178,12 @@ export function siteGraph(): JsonLdNode {
 /**
  * The visible price(s), as Offer nodes pointing at the sitewide Service.
  * Emit ONLY on pages that show the price on screen (home, /whats-included,
- * /writing/what-root-costs); marking up a price a page does not show is a
- * Google structured-data policy violation.
+ * /pricing, /writing/what-root-costs); marking up a price a page does not
+ * show is a Google structured-data policy violation. `path` is where the
+ * Offer's `url` points: the home pricing section by default, or the page
+ * itself when it is the pricing page.
  */
-export function serviceOffersSchema(): JsonLdNode[] {
+export function serviceOffersSchema(path = '/#pricing'): JsonLdNode[] {
 	const monthly = (price: number, name: string, description: string): JsonLdNode => ({
 		'@context': 'https://schema.org',
 		'@type': 'Offer',
@@ -201,7 +203,7 @@ export function serviceOffersSchema(): JsonLdNode[] {
 		},
 		eligibleRegion: { '@type': 'Country', name: 'United States' },
 		availability: 'https://schema.org/InStock',
-		url: `${site.url}/#pricing`
+		url: `${site.url}${path}`
 	});
 	const offers = [
 		monthly(

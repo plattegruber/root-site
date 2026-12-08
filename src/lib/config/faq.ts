@@ -10,6 +10,9 @@ import type { FaqItem } from '$lib/seo';
  * propagates here without a rewrite.
  *
  * Keep each answer self-contained: an AI assistant may quote one on its own.
+ *
+ * `pricingFaq` is the money subset (cost, cancelling, launch time, moving a
+ * site) that /pricing renders and emits as its own FAQPage.
  */
 const founding = pricing.founding;
 
@@ -51,3 +54,17 @@ export const buyingFaq: FaqItem[] = [
 		a: 'A practice that is owned and run by the dentist. Associates, hygienists, and a second location under the same owner all qualify. Multi-location groups and DSOs are not who root is built for; they need more than a few hours a month and a different kind of vendor.'
 	}
 ];
+
+/** The questions /pricing answers; a subset of `buyingFaq` picked by question. */
+const pricingQuestions = [
+	'What does root cost?',
+	'What happens when I cancel?',
+	'How long does launch take?',
+	'Can I move my existing website to root?'
+];
+
+export const pricingFaq: FaqItem[] = pricingQuestions.map((q) => {
+	const item = buyingFaq.find((f) => f.q === q);
+	if (!item) throw new Error(`pricingFaq: no buyingFaq entry for "${q}"`);
+	return item;
+});

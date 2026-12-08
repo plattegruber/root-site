@@ -11,21 +11,10 @@ deal, not a discount brand.
 <script lang="ts">
 	import { EdWrap, MarginRow, Reveal } from '$lib/components/editorial';
 	import { Button, Divider } from '$lib/components/ui';
-	import { pricing } from '$lib/config/site';
+	import { pricing, included } from '$lib/config/site';
 	import { cn } from '$lib/utils';
 
 	const { monthly, founding } = pricing;
-
-	const included = [
-		'Custom website, designed and built for your practice',
-		'Copywriting',
-		'Hosting, backups and maintenance',
-		'Updates whenever you need them',
-		'Google Business Profile management',
-		'Local SEO fundamentals',
-		'Articles reviewed by a dentist (optional)',
-		'A person who answers'
-	];
 
 	const heading =
 		'mb-8 font-serif text-[28px] leading-[1.25] font-normal tracking-[-0.01em] text-ink';
@@ -71,6 +60,15 @@ deal, not a discount brand.
 						{/each}
 					</ul>
 				</div>
+
+				<p class="mt-7 mb-0 font-sans text-[14px] leading-[1.6] text-clay">
+					<a
+						href="/pricing"
+						class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
+					>
+						Full pricing and vendor comparison</a
+					>
+				</p>
 			</MarginRow>
 		</Reveal>
 

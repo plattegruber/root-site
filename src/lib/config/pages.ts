@@ -23,6 +23,7 @@ export const staticPages = [
 	{ path: '/demos', modified: '2026-12-06' },
 	{ path: '/about', modified: '2026-12-06' },
 	{ path: '/whats-included', modified: '2026-12-06' },
+	{ path: '/pricing', modified: '2026-12-07' },
 	{ path: '/free-resources', modified: '2026-12-06' },
 	{ path: '/dental-website-review', modified: '2026-12-06' },
 	{ path: '/dental-website-review/support', modified: '2026-10-27' },

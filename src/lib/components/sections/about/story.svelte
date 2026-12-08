@@ -27,7 +27,7 @@ linen-colored placeholder so the page composition is intact.
 					alt={photo.alt}
 					width="200"
 					height="240"
-					loading="lazy"
+					loading="eager"
 					decoding="async"
 					class="h-[240px] w-[200px] shrink-0 rounded-md border border-stone object-cover"
 				/>

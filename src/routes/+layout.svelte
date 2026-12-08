@@ -41,6 +41,12 @@ section without a visual seam.
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<meta name="author" content={site.author} />
+	<link
+		rel="alternate"
+		type="application/rss+xml"
+		title="root. — Writing"
+		href={`${site.url}/feed.xml`}
+	/>
 	{#if !page.error}
 		<link rel="canonical" href={canonical} />
 	{/if}

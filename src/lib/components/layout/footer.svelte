@@ -27,7 +27,7 @@ places. Visible top border separates it from the page above.
 		</nav>
 
 		<span class="font-sans text-[13px] text-drift">
-			© {site.year} root.site
+			© {site.year} root.site · a service of {site.legal.entity}, {site.legal.state}
 		</span>
 	</div>
 </footer>

@@ -32,6 +32,7 @@ export const GET = async () => {
 		entry('/about', byPath.get('/about')!),
 		entry('/whats-included', byPath.get('/whats-included')!),
 		entry('/pricing', byPath.get('/pricing')!),
+		entry('/standards', byPath.get('/standards')!),
 		entry('/free-resources', byPath.get('/free-resources')!),
 		// The index changes whenever a post is added or updated.
 		entry('/writing', newestPost),

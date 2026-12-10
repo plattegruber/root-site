@@ -20,7 +20,7 @@ complete. The title flips to the warm accent on hover.
 	<Container>
 		<div class="mb-2 flex items-baseline justify-between gap-4">
 			<h2 class="m-0 font-serif text-[22px] leading-[1.3] font-normal text-ink">{heading}</h2>
-			<span class="font-mono text-[12px] tracking-[0.03em] text-drift">{posts.length} posts</span>
+			<span class="font-mono text-[12px] tracking-[0.03em] text-clay">{posts.length} posts</span>
 		</div>
 		<ul class="m-0 flex list-none flex-col p-0">
 			{#each posts as post (post.slug)}
@@ -30,7 +30,7 @@ complete. The title flips to the warm accent on hover.
 						class="group block border-t border-stone py-7 no-underline"
 					>
 						<p
-							class="m-0 mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-drift"
+							class="m-0 mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-clay"
 						>
 							<time datetime={post.date}>{post.dateDisplay}</time>
 							<span aria-hidden="true">·</span>

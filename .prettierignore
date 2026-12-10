@@ -15,3 +15,6 @@ scripts/guide/
 
 # Local Claude Code worktrees
 .claude/worktrees/
+
+# Written by scripts/standards-check.mjs; machine output, not hand-formatted
+src/lib/data/standards-report.json

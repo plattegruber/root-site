@@ -29,7 +29,7 @@ deal, not a discount brand.
 			<span class="font-serif text-(length:--price-numeral-size) leading-none text-ink"
 				>{amount}</span
 			>
-			<span class="font-mono text-[15px] text-drift">{unit}</span>
+			<span class="font-mono text-[15px] text-clay">{unit}</span>
 		</div>
 		<p class="mt-3.5 mb-0 font-mono text-[14px] leading-[1.6] text-clay">{note}</p>
 	</div>
@@ -52,7 +52,7 @@ deal, not a discount brand.
 									i > 0 && 'border-t border-stone'
 								)}
 							>
-								<span class="w-[18px] shrink-0 pt-0.5 font-mono text-[12px] text-root-light">
+								<span class="w-[18px] shrink-0 pt-0.5 font-mono text-[12px] text-root">
 									{String(i + 1).padStart(2, '0')}
 								</span>
 								{item}

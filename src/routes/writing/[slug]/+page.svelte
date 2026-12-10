@@ -33,7 +33,7 @@ picks, else the other pillar guides.
 		<Container>
 			<header class="mb-10">
 				<p
-					class="m-0 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-drift"
+					class="m-0 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-clay"
 				>
 					{#if post.pillar}
 						<span
@@ -83,13 +83,13 @@ picks, else the other pillar guides.
 					aria-label="In this guide"
 					class="mb-10 max-w-[640px] rounded-md border border-stone bg-linen px-6 py-5"
 				>
-					<p class="m-0 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+					<p class="m-0 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 						In this guide
 					</p>
 					<ol class="m-0 mt-3 flex list-none flex-col gap-1.5 p-0">
 						{#each headings as h, i (h.id)}
 							<li class="flex gap-3 font-sans text-[15px] leading-[1.5]">
-								<span class="w-5 shrink-0 font-mono text-[12px] text-drift" aria-hidden="true"
+								<span class="w-5 shrink-0 font-mono text-[12px] text-clay" aria-hidden="true"
 									>{String(i + 1).padStart(2, '0')}</span
 								>
 								<a
@@ -139,7 +139,7 @@ picks, else the other pillar guides.
 									class="group block border-t border-stone py-5 no-underline"
 								>
 									<p
-										class="m-0 mb-1 flex flex-wrap items-center gap-x-3 font-mono text-[12px] text-drift"
+										class="m-0 mb-1 flex flex-wrap items-center gap-x-3 font-mono text-[12px] text-clay"
 									>
 										{#if r.pillar}<span class="text-root">Pillar guide</span><span
 												aria-hidden="true">·</span

@@ -29,6 +29,7 @@ Source: https://root.site/ and https://root.site/whats-included (checked on 2026
 - Included: custom website, designed and built for your practice; copywriting; hosting, backups and maintenance; updates whenever you need them; Google Business Profile management; local SEO fundamentals; articles reviewed by a dentist (optional); a person who answers.
 - Founding practices: the first 10 practices get the complete service for $100 a month, for as long as they stay. Same service, no reduced tier. The price does not go up later. This offer is open as of 2026-12-05 and will be removed from the site when it closes.
 - Pricing page, with what is not included and a dated table of other dental website vendors' published prices, contract terms and exit terms (checked on 2026-12-07): https://root.site/pricing
+- The root standard: the written rules every root site has to meet, how each is checked, and the latest dated results for every live site: https://root.site/standards
 
 ## What's included
 
@@ -176,3 +177,9 @@ Source: https://root.site/writing (checked on 2026-12-05). Long guides on dental
 Source: https://root.site/#contact (checked on 2026-12-05)
 
 The contact form on the homepage is the one way to start. Describe the practice and include the current website; Platte reviews it by hand and replies with what they would fix or build. Email: platte@root.site. Operated by Ook Studio LLC, Nebraska, United States.
+
+## The root standard
+
+Source: https://root.site/standards (checked on 2026-12-10)
+
+Every website root. looks after is held to the same written rules, checked with named tools before every launch, after every change and at least once a month, with the results published on the page with the date of the run. The rules: the largest thing on the page shows within 2.5 seconds on a slow 4G phone with no layout shift and a Lighthouse performance score of at least 90 (Lighthouse, mobile emulation); the home page HTML answers in under 800 ms uncached; no WordPress, page builder or plugins; every automatable accessibility rule passes (Lighthouse accessibility 100, the axe-core WCAG 2.x A and AA rule set), with a keyboard, 200% text and screen-reader walk by hand before launch and quarterly; no accessibility overlay or widget; prefers-reduced-motion honoured; every image has alt text; every page declares its language and a mobile viewport; HTTPS only with plain HTTP redirecting; Strict-Transport-Security of at least one year with includeSubDomains and preload; nosniff, frame-ancestors none, Referrer-Policy and Permissions-Policy headers; valid Schema.org JSON-LD on every page, and a Dentist node with address, hours and phone on a practice site; a unique title and description per page; a self-referencing canonical; robots.txt and a sitemap whose lastmod moves only on a real change, announced to IndexNow on deploy; no dead internal links; on root.site, an llms.txt and a dated check on every price and competitor claim; on a practice site, a tap-to-call number in the header, insurance named on the home page, and a booking action on the home page. Written into the agreement rather than checked by script: the domain is registered in the practice's name, the Google Business Profile is owned by the practice, and on leaving the practice gets the files and the content while the site stays live. The two demo practices (Stillwater, Treehouse) are checked exactly as a client site would be and appear in the published table. The checker script and the thresholds are public in the site's repository.

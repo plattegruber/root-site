@@ -24,7 +24,9 @@
 		"gen:favicon": "node scripts/generate-favicon.mjs",
 		"gen:guide-pages": "node scripts/generate-guide-pages.mjs",
 		"gen:post-images": "node scripts/generate-post-images.mjs",
-		"gen:resource-images": "node scripts/generate-resource-images.mjs"
+		"gen:resource-images": "node scripts/generate-resource-images.mjs",
+		"standards": "node scripts/standards-check.mjs",
+		"standards:quick": "node scripts/standards-check.mjs --no-lighthouse --no-fail"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^2.0.4",
@@ -34,10 +36,12 @@
 		"@sveltejs/vite-plugin-svelte": "^7.0.0",
 		"@tailwindcss/vite": "^4.2.2",
 		"@types/node": "^24",
+		"chrome-launcher": "^1.2.3",
 		"eslint": "^10.2.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.17.0",
 		"globals": "^17.4.0",
+		"lighthouse": "^13.7.0",
 		"mdsvex": "^0.12.7",
 		"prettier": "^3.8.1",
 		"prettier-plugin-svelte": "^3.5.1",

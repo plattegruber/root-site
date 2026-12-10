@@ -33,14 +33,14 @@ coming is visible without a dead link.
 							}}
 							class="group block border-t border-stone py-7 no-underline"
 						>
-							<span class="mb-2 block font-mono text-[13px] text-drift">{demo.category}</span>
+							<span class="mb-2 block font-mono text-[13px] text-clay">{demo.category}</span>
 							<h2
 								class="m-0 mb-2 flex items-center gap-2 font-serif text-[22px] leading-[1.3] font-normal text-ink transition-colors duration-150 group-hover:text-root"
 							>
 								{demo.name}
 								<span
 									aria-hidden="true"
-									class="font-sans text-[15px] text-drift transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-root"
+									class="font-sans text-[15px] text-clay transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-root"
 									>↗</span
 								>
 							</h2>
@@ -50,7 +50,7 @@ coming is visible without a dead link.
 						</a>
 					{:else}
 						<div class="block border-t border-stone py-7">
-							<span class="mb-2 block font-mono text-[13px] text-drift">{demo.category}</span>
+							<span class="mb-2 block font-mono text-[13px] text-clay">{demo.category}</span>
 							<h2 class="m-0 mb-2 font-serif text-[22px] leading-[1.3] font-normal text-drift">
 								{demo.name}
 							</h2>

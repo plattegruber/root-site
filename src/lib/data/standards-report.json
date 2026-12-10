@@ -1,0 +1,585 @@
+{
+	"generatedAt": "2026-12-10T20:53:22.477Z",
+	"tool": "scripts/standards-check.mjs",
+	"lighthouseVersion": "13.7.0",
+	"thresholds": {
+		"hstsMaxAge": 31536000,
+		"lcpMs": 2500,
+		"cls": 0.1,
+		"tbtMs": 200,
+		"performance": 0.9,
+		"accessibility": 1,
+		"seo": 0.9,
+		"ttfbMs": 800
+	},
+	"sites": [
+		{
+			"id": "root-site",
+			"name": "root.site",
+			"kind": "agency",
+			"origin": "https://root.site",
+			"indexable": true,
+			"pagesChecked": [
+				"https://root.site/",
+				"https://root.site/pricing",
+				"https://root.site/whats-included",
+				"https://root.site/about",
+				"https://root.site/standards",
+				"https://root.site/writing"
+			],
+			"checks": [
+				{
+					"id": "pages-reachable",
+					"status": "fail",
+					"value": "5/6",
+					"detail": "https://root.site/standards → 404"
+				},
+				{
+					"id": "https",
+					"status": "pass",
+					"value": "http → 301 https://root.site/",
+					"detail": "Plain HTTP redirects to HTTPS; HTTPS serves the page."
+				},
+				{
+					"id": "hsts",
+					"status": "pass",
+					"value": "max-age=31536000; includeSubDomains; preload",
+					"detail": "max-age 31536000 (≥ 31536000)"
+				},
+				{
+					"id": "security-headers",
+					"status": "pass",
+					"value": "4/4",
+					"detail": "nosniff, frame protection, Referrer-Policy and Permissions-Policy present."
+				},
+				{
+					"id": "no-cms",
+					"status": "pass",
+					"value": "none",
+					"detail": "No WordPress, builder or plugin fingerprints; no X-Powered-By header."
+				},
+				{
+					"id": "no-overlay",
+					"status": "pass",
+					"value": "none",
+					"detail": "No overlay or widget scripts; accessibility is in the code."
+				},
+				{
+					"id": "lang",
+					"status": "pass",
+					"value": "5/5",
+					"detail": "Every page declares its language."
+				},
+				{
+					"id": "viewport",
+					"status": "pass",
+					"value": "5/5",
+					"detail": "Every page sets a mobile viewport."
+				},
+				{
+					"id": "title-description",
+					"status": "pass",
+					"value": "5/5",
+					"detail": "Every page has its own title and description."
+				},
+				{
+					"id": "canonical",
+					"status": "pass",
+					"value": "5/5",
+					"detail": "Every page names itself as canonical."
+				},
+				{
+					"id": "structured-data",
+					"status": "pass",
+					"value": "5/5",
+					"detail": "Valid JSON-LD on every page (AboutPage, Answer, Audience, BreadcrumbList, CollectionPage, ContactPoint, Country, FAQPage, ImageObject, ItemList, ListItem, Offer, Organization, Person, Place, PostalAddress, QuantitativeValue, Question, Service, UnitPriceSpecification, WebPage, WebSite)."
+				},
+				{
+					"id": "img-alt",
+					"status": "pass",
+					"value": "all",
+					"detail": "Every image carries an alt attribute."
+				},
+				{
+					"id": "links",
+					"status": "pass",
+					"value": "40/40",
+					"detail": "All 40 internal links on the checked pages return 200."
+				},
+				{
+					"id": "robots-sitemap",
+					"status": "pass",
+					"value": "44 URLs, 44 dated",
+					"detail": "robots.txt and sitemap.xml serve; every URL carries a lastmod."
+				},
+				{
+					"id": "llms-txt",
+					"status": "pass",
+					"value": "200",
+					"detail": "llms.txt serves, with a dated price line."
+				},
+				{
+					"id": "dated-prices",
+					"status": "pass",
+					"value": "dated",
+					"detail": "The pricing page states the day the other vendors’ prices were read."
+				},
+				{
+					"id": "phone-first-view",
+					"status": "na",
+					"value": "—",
+					"detail": "Practice sites only."
+				},
+				{
+					"id": "insurance-findable",
+					"status": "na",
+					"value": "—",
+					"detail": "Practice sites only."
+				},
+				{
+					"id": "booking-visible",
+					"status": "na",
+					"value": "—",
+					"detail": "Practice sites only."
+				},
+				{
+					"id": "reduced-motion",
+					"status": "pass",
+					"value": "honoured",
+					"detail": "Stylesheets honour prefers-reduced-motion."
+				},
+				{
+					"id": "ttfb",
+					"status": "pass",
+					"value": "26 ms",
+					"detail": "Home page HTML answered in 26 ms from the checking machine (threshold 800 ms, uncached)."
+				},
+				{
+					"id": "core-web-vitals",
+					"status": "pass",
+					"value": "LCP 0.9 s · CLS 0.006 · TBT 29 ms · perf 100",
+					"detail": "Mobile, simulated slow 4G, worst page of 2. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
+				},
+				{
+					"id": "accessibility-audit",
+					"status": "fail",
+					"value": "95/100",
+					"detail": "Failing audits: color-contrast"
+				},
+				{
+					"id": "lighthouse-seo",
+					"status": "pass",
+					"value": "100/100",
+					"detail": "Crawlable, indexable, readable on a phone."
+				}
+			],
+			"lighthouse": {
+				"https://root.site/": {
+					"a11yNodes": {
+						"color-contrast": [
+							"div.reveal > div.grid > div.flex > span.text-[12px]",
+							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
+							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
+							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
+							"footer.border-t > div.mx-auto > nav.flex > a.font-sans"
+						]
+					},
+					"fetchTime": "2026-12-10T20:53:26.382Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 1,
+						"accessibility": 0.96,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 938.4110000000001,
+						"cls": 0.0004898166035874178,
+						"tbt": 27,
+						"fcp": 938.4110000000001
+					},
+					"failing": {
+						"accessibility": [
+							"color-contrast"
+						],
+						"seo": [],
+						"performance": [
+							"cache-insight",
+							"image-delivery-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"interactive",
+							"max-potential-fid",
+							"unused-javascript"
+						]
+					}
+				},
+				"https://root.site/pricing": {
+					"a11yNodes": {
+						"color-contrast": [
+							"main#main > section#price > div.mx-auto > h2.mt-0",
+							"div.pricing-grid > div > div.flex > span.font-mono",
+							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]",
+							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]",
+							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]"
+						]
+					},
+					"fetchTime": "2026-12-10T20:53:32.944Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 1,
+						"accessibility": 0.95,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 935.2737999999999,
+						"cls": 0.006150256436486452,
+						"tbt": 29,
+						"fcp": 935.2737999999999
+					},
+					"failing": {
+						"accessibility": [
+							"color-contrast"
+						],
+						"seo": [],
+						"performance": [
+							"cache-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"interactive",
+							"max-potential-fid",
+							"unused-javascript"
+						]
+					}
+				}
+			}
+		},
+		{
+			"id": "stillwater",
+			"name": "Stillwater Dental Co. (demo)",
+			"kind": "practice",
+			"origin": "https://stillwater.demo.root.site",
+			"indexable": false,
+			"pagesChecked": [
+				"https://stillwater.demo.root.site/",
+				"https://stillwater.demo.root.site/your-first-visit",
+				"https://stillwater.demo.root.site/what-we-do",
+				"https://stillwater.demo.root.site/our-story",
+				"https://stillwater.demo.root.site/questions",
+				"https://stillwater.demo.root.site/book"
+			],
+			"checks": [
+				{
+					"id": "pages-reachable",
+					"status": "pass",
+					"value": "6/6",
+					"detail": "6 pages returned 200"
+				},
+				{
+					"id": "https",
+					"status": "pass",
+					"value": "http → 301 https://stillwater.demo.root.site/",
+					"detail": "Plain HTTP redirects to HTTPS; HTTPS serves the page."
+				},
+				{
+					"id": "hsts",
+					"status": "fail",
+					"value": "absent",
+					"detail": "Strict-Transport-Security missing or under one year."
+				},
+				{
+					"id": "security-headers",
+					"status": "fail",
+					"value": "0/4",
+					"detail": "Missing: X-Content-Type-Options, Frame protection, Referrer-Policy, Permissions-Policy"
+				},
+				{
+					"id": "no-cms",
+					"status": "pass",
+					"value": "none",
+					"detail": "No WordPress, builder or plugin fingerprints; no X-Powered-By header."
+				},
+				{
+					"id": "no-overlay",
+					"status": "pass",
+					"value": "none",
+					"detail": "No overlay or widget scripts; accessibility is in the code."
+				},
+				{
+					"id": "lang",
+					"status": "pass",
+					"value": "6/6",
+					"detail": "Every page declares its language."
+				},
+				{
+					"id": "viewport",
+					"status": "pass",
+					"value": "6/6",
+					"detail": "Every page sets a mobile viewport."
+				},
+				{
+					"id": "title-description",
+					"status": "pass",
+					"value": "6/6",
+					"detail": "Every page has its own title and description."
+				},
+				{
+					"id": "canonical",
+					"status": "na",
+					"value": "demo",
+					"detail": "Kept out of search on purpose (noindex), so canonicals are not required."
+				},
+				{
+					"id": "structured-data",
+					"status": "fail",
+					"value": "0/6",
+					"detail": "no JSON-LD: https://stillwater.demo.root.site/, https://stillwater.demo.root.site/your-first-visit, https://stillwater.demo.root.site/what-we-do, https://stillwater.demo.root.site/our-story, https://stillwater.demo.root.site/questions, https://stillwater.demo.root.site/book; no Dentist/LocalBusiness node"
+				},
+				{
+					"id": "img-alt",
+					"status": "pass",
+					"value": "all",
+					"detail": "Every image carries an alt attribute."
+				},
+				{
+					"id": "links",
+					"status": "pass",
+					"value": "6/6",
+					"detail": "All 6 internal links on the checked pages return 200."
+				},
+				{
+					"id": "robots-sitemap",
+					"status": "na",
+					"value": "demo",
+					"detail": "Kept out of search on purpose."
+				},
+				{
+					"id": "llms-txt",
+					"status": "na",
+					"value": "—",
+					"detail": "Agency site only."
+				},
+				{
+					"id": "dated-prices",
+					"status": "na",
+					"value": "—",
+					"detail": "Agency site only."
+				},
+				{
+					"id": "phone-first-view",
+					"status": "fail",
+					"value": "no tel: link in header",
+					"detail": "No tel: link found in the header."
+				},
+				{
+					"id": "insurance-findable",
+					"status": "pass",
+					"value": "found",
+					"detail": "Insurance is named on the home page or in its navigation."
+				},
+				{
+					"id": "booking-visible",
+					"status": "pass",
+					"value": "found",
+					"detail": "A booking or appointment action is on the home page."
+				},
+				{
+					"id": "reduced-motion",
+					"status": "pass",
+					"value": "honoured",
+					"detail": "Stylesheets honour prefers-reduced-motion."
+				},
+				{
+					"id": "ttfb",
+					"status": "pass",
+					"value": "22 ms",
+					"detail": "Home page HTML answered in 22 ms from the checking machine (threshold 800 ms, uncached)."
+				},
+				{
+					"id": "core-web-vitals",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				},
+				{
+					"id": "accessibility-audit",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				},
+				{
+					"id": "lighthouse-seo",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				}
+			],
+			"lighthouse": {}
+		},
+		{
+			"id": "treehouse",
+			"name": "Treehouse Pediatric Dentistry (demo)",
+			"kind": "practice",
+			"origin": "https://treehouse.demo.root.site",
+			"indexable": true,
+			"pagesChecked": [
+				"https://treehouse.demo.root.site/",
+				"https://treehouse.demo.root.site/services",
+				"https://treehouse.demo.root.site/nervous-kids",
+				"https://treehouse.demo.root.site/meet-dr-priya",
+				"https://treehouse.demo.root.site/for-parents",
+				"https://treehouse.demo.root.site/reviews",
+				"https://treehouse.demo.root.site/book",
+				"https://treehouse.demo.root.site/parent-education"
+			],
+			"checks": [
+				{
+					"id": "pages-reachable",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "8 pages returned 200"
+				},
+				{
+					"id": "https",
+					"status": "pass",
+					"value": "http → 301 https://treehouse.demo.root.site/",
+					"detail": "Plain HTTP redirects to HTTPS; HTTPS serves the page."
+				},
+				{
+					"id": "hsts",
+					"status": "fail",
+					"value": "absent",
+					"detail": "Strict-Transport-Security missing or under one year."
+				},
+				{
+					"id": "security-headers",
+					"status": "fail",
+					"value": "0/4",
+					"detail": "Missing: X-Content-Type-Options, Frame protection, Referrer-Policy, Permissions-Policy"
+				},
+				{
+					"id": "no-cms",
+					"status": "pass",
+					"value": "none",
+					"detail": "No WordPress, builder or plugin fingerprints; no X-Powered-By header."
+				},
+				{
+					"id": "no-overlay",
+					"status": "pass",
+					"value": "none",
+					"detail": "No overlay or widget scripts; accessibility is in the code."
+				},
+				{
+					"id": "lang",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "Every page declares its language."
+				},
+				{
+					"id": "viewport",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "Every page sets a mobile viewport."
+				},
+				{
+					"id": "title-description",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "Every page has its own title and description."
+				},
+				{
+					"id": "canonical",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "Every page names itself as canonical."
+				},
+				{
+					"id": "structured-data",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "Valid JSON-LD on every page (Dentist, OpeningHoursSpecification, PostalAddress)."
+				},
+				{
+					"id": "img-alt",
+					"status": "pass",
+					"value": "all",
+					"detail": "Every image carries an alt attribute."
+				},
+				{
+					"id": "links",
+					"status": "pass",
+					"value": "8/8",
+					"detail": "All 8 internal links on the checked pages return 200."
+				},
+				{
+					"id": "robots-sitemap",
+					"status": "fail",
+					"value": "8 URLs, 0 dated",
+					"detail": "robots 200, sitemap 200, 8 URLs, 0 with lastmod."
+				},
+				{
+					"id": "llms-txt",
+					"status": "na",
+					"value": "—",
+					"detail": "Agency site only."
+				},
+				{
+					"id": "dated-prices",
+					"status": "na",
+					"value": "—",
+					"detail": "Agency site only."
+				},
+				{
+					"id": "phone-first-view",
+					"status": "pass",
+					"value": "tap-to-call in header",
+					"detail": "A tap-to-call phone number is in the header, before any scrolling."
+				},
+				{
+					"id": "insurance-findable",
+					"status": "fail",
+					"value": "not found",
+					"detail": "The word \"insurance\" does not appear on the home page."
+				},
+				{
+					"id": "booking-visible",
+					"status": "pass",
+					"value": "found",
+					"detail": "A booking or appointment action is on the home page."
+				},
+				{
+					"id": "reduced-motion",
+					"status": "pass",
+					"value": "honoured",
+					"detail": "Stylesheets honour prefers-reduced-motion."
+				},
+				{
+					"id": "ttfb",
+					"status": "pass",
+					"value": "26 ms",
+					"detail": "Home page HTML answered in 26 ms from the checking machine (threshold 800 ms, uncached)."
+				},
+				{
+					"id": "core-web-vitals",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				},
+				{
+					"id": "accessibility-audit",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				},
+				{
+					"id": "lighthouse-seo",
+					"status": "not_measured",
+					"value": "—",
+					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+				}
+			],
+			"lighthouse": {}
+		}
+	]
+}

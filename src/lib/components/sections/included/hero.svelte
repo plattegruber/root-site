@@ -33,9 +33,15 @@ explains the grey jargon labels in the list below.
 				>
 			</p>
 		{/if}
-		<p class="m-0 max-w-[520px] font-sans text-[15px] leading-[1.6] text-pretty text-drift">
+		<p class="m-0 max-w-[520px] font-sans text-[15px] leading-[1.6] text-pretty text-clay">
 			Where the industry has a name for something, it’s in grey next to ours. Useful if you’re
-			comparing root to the big companies.
+			comparing root to the big companies. The rules every root site has to meet, and the latest
+			checked results, are on
+			<a
+				href="/standards"
+				class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
+				>the standards page</a
+			>.
 		</p>
 	</Container>
 </section>

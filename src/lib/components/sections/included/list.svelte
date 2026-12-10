@@ -161,7 +161,7 @@ rankings or a response-time SLA; it describes what gets done.
 		<div class="flex flex-col">
 			{#each groups as group (group.heading)}
 				<h2
-					class="mt-12 mb-4 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase first:mt-0"
+					class="mt-12 mb-4 font-mono text-[12px] tracking-[0.04em] text-root uppercase first:mt-0"
 				>
 					{group.heading}
 				</h2>

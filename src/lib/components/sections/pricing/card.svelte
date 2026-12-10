@@ -23,7 +23,7 @@ visible above it so the offer reads as an early-customer deal.
 			<span class="font-serif text-(length:--price-numeral-size) leading-none text-ink"
 				>{amount}</span
 			>
-			<span class="font-mono text-[15px] text-drift">{unit}</span>
+			<span class="font-mono text-[15px] text-clay">{unit}</span>
 		</div>
 		<p class="mt-3.5 mb-0 font-mono text-[14px] leading-[1.6] text-clay">{note}</p>
 	</div>
@@ -31,7 +31,7 @@ visible above it so the offer reads as an early-customer deal.
 
 <section id="price" style="padding-bottom: var(--section-v-padding)">
 	<Container>
-		<h2 class="mt-0 mb-6 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+		<h2 class="mt-0 mb-6 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 			One price. Everything included.
 		</h2>
 
@@ -46,7 +46,7 @@ visible above it so the offer reads as an early-customer deal.
 							i > 0 && 'border-t border-stone'
 						)}
 					>
-						<span class="w-[18px] shrink-0 pt-0.5 font-mono text-[12px] text-root-light">
+						<span class="w-[18px] shrink-0 pt-0.5 font-mono text-[12px] text-root">
 							{String(i + 1).padStart(2, '0')}
 						</span>
 						{item}
@@ -69,7 +69,7 @@ visible above it so the offer reads as an early-customer deal.
 				<Divider />
 			</div>
 
-			<h2 class="mt-0 mb-6 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+			<h2 class="mt-0 mb-6 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 				Founding practices
 			</h2>
 

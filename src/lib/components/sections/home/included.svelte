@@ -65,7 +65,7 @@ full spec sheet lives on /whats-included.
 				>
 					{#each steps as step, i (step)}
 						<li class="flex items-baseline gap-3 font-sans text-[15px] text-charcoal">
-							<span class="font-mono text-[12px] text-root-light" aria-hidden="true"
+							<span class="font-mono text-[12px] text-root" aria-hidden="true"
 								>{String(i + 1).padStart(2, '0')}</span
 							>
 							{step}
@@ -80,7 +80,12 @@ full spec sheet lives on /whats-included.
 						class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
 					>
 						what’s included</a
-					>. Everything there comes with every site.
+					>. Everything there comes with every site, and every site is checked against
+					<a
+						href="/standards"
+						class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
+						>a published standard</a
+					>.
 				</p>
 			</MarginRow>
 		</Reveal>

@@ -29,7 +29,7 @@ Optional `children` render after the list (a closing line or a link).
 
 <section id="questions" style="padding-bottom: var(--section-v-padding)">
 	<Container>
-		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 			{heading}
 		</h2>
 		<div class="flex flex-col">

@@ -35,7 +35,7 @@ is a new promise.
 
 <section id="not-included" style="padding-bottom: var(--section-v-padding)">
 	<Container>
-		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 			What is not included
 		</h2>
 		<div class="flex flex-col">

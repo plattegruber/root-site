@@ -39,18 +39,18 @@ there so the page reads as a small catalogue rather than a lone list.
 						href={`#${tool.id}`}
 						class="group flex items-baseline gap-5 py-4 no-underline transition-colors duration-150"
 					>
-						<span class="w-6 shrink-0 font-mono text-[13px] text-root-light"
+						<span class="w-6 shrink-0 font-mono text-[13px] text-root"
 							>{String(i + 1).padStart(2, '0')}</span
 						>
 						<span class="font-serif text-[22px] leading-[1.3] text-ink group-hover:text-root"
 							>{tool.name}</span
 						>
-						<span class="ml-auto hidden shrink-0 font-mono text-[12px] text-drift sm:inline"
+						<span class="ml-auto hidden shrink-0 font-mono text-[12px] text-clay sm:inline"
 							>{tool.kind}</span
 						>
 						<span
 							aria-hidden="true"
-							class="shrink-0 font-sans text-[15px] text-drift transition-transform duration-150 group-hover:translate-y-0.5 group-hover:text-root"
+							class="shrink-0 font-sans text-[15px] text-clay transition-transform duration-150 group-hover:translate-y-0.5 group-hover:text-root"
 							>↓</span
 						>
 					</a>

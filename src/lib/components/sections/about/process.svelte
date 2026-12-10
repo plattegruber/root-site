@@ -37,7 +37,7 @@ so the copy can stay conversational.
 		<ol class="m-0 flex list-none flex-col gap-0 p-0">
 			{#each steps as step, i (step.title)}
 				<li class="flex items-start gap-5 py-6 {i === 0 ? '' : 'border-t border-stone'}">
-					<span class="w-6 shrink-0 pt-0.5 font-mono text-[13px] text-drift" aria-hidden="true">
+					<span class="w-6 shrink-0 pt-0.5 font-mono text-[13px] text-clay" aria-hidden="true">
 						{String(i + 1).padStart(2, '0')}
 					</span>
 					<div>

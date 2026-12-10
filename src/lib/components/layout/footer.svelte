@@ -19,14 +19,14 @@ places. Visible top border separates it from the page above.
 			{#each nav as link (link.id)}
 				<a
 					href={link.href}
-					class="font-sans text-[13px] text-drift no-underline transition-colors duration-150 hover:text-charcoal"
+					class="font-sans text-[13px] text-clay no-underline transition-colors duration-150 hover:text-charcoal"
 				>
 					{link.label}
 				</a>
 			{/each}
 		</nav>
 
-		<span class="font-sans text-[13px] text-drift">
+		<span class="font-sans text-[13px] text-clay">
 			© {site.year} root.site · a service of {site.legal.entity}, {site.legal.state}
 		</span>
 	</div>

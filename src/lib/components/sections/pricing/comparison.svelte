@@ -173,9 +173,7 @@ Update CHECKED_ON and the cells together, never one without the other.
 
 <section id="compared" style="padding-bottom: var(--section-v-padding)">
 	<Container>
-		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
-			Compared
-		</h2>
+		<h2 class="mt-0 mb-4 font-mono text-[12px] tracking-[0.04em] text-root uppercase">Compared</h2>
 		<h3
 			class="m-0 mb-4 max-w-[560px] font-serif text-[28px] leading-[1.25] font-normal text-balance text-ink"
 		>
@@ -225,7 +223,7 @@ Update CHECKED_ON and the cells together, never one without the other.
 			</table>
 		</div>
 
-		<p class="mt-6 mb-0 max-w-[520px] font-sans text-[14px] leading-[1.6] text-pretty text-drift">
+		<p class="mt-6 mb-0 max-w-[520px] font-sans text-[14px] leading-[1.6] text-pretty text-clay">
 			Fourteen companies, including the ones above, sit side by side in
 			<a href="/writing/dental-website-companies-compared" class={sourceLink}
 				>dental website companies compared</a

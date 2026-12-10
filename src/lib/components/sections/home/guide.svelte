@@ -39,7 +39,7 @@ Linen band between cream Care and cream "Small on purpose".
 					</a>
 
 					<div class="min-w-0">
-						<p class="m-0 font-mono text-[12px] tracking-[0.04em] text-root-light uppercase">
+						<p class="m-0 font-mono text-[12px] tracking-[0.04em] text-root uppercase">
 							Free guide · {guide.pages}-page PDF
 						</p>
 						<h2

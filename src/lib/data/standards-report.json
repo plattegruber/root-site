@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-10T21:05:37.038Z",
+	"generatedAt": "2026-12-10T21:09:15.518Z",
 	"tool": "scripts/standards-check.mjs",
 	"lighthouseVersion": "13.7.0",
 	"thresholds": {
@@ -521,7 +521,7 @@
 			"name": "Treehouse Pediatric Dentistry (demo)",
 			"kind": "practice",
 			"origin": "https://treehouse.demo.root.site",
-			"indexable": true,
+			"indexable": false,
 			"pagesChecked": [
 				"https://treehouse.demo.root.site/",
 				"https://treehouse.demo.root.site/services",
@@ -589,9 +589,9 @@
 				},
 				{
 					"id": "canonical",
-					"status": "pass",
-					"value": "8/8",
-					"detail": "Every page names itself as canonical."
+					"status": "na",
+					"value": "demo",
+					"detail": "Kept out of search on purpose (noindex), so canonicals are not required."
 				},
 				{
 					"id": "structured-data",
@@ -613,9 +613,9 @@
 				},
 				{
 					"id": "robots-sitemap",
-					"status": "pass",
-					"value": "8 URLs, 8 dated",
-					"detail": "robots.txt and sitemap.xml serve; every URL carries a lastmod."
+					"status": "na",
+					"value": "demo",
+					"detail": "Kept out of search on purpose."
 				},
 				{
 					"id": "llms-txt",
@@ -656,13 +656,13 @@
 				{
 					"id": "ttfb",
 					"status": "pass",
-					"value": "37 ms",
-					"detail": "Home page HTML answered in 37 ms from the checking machine (threshold 800 ms, uncached)."
+					"value": "31 ms",
+					"detail": "Home page HTML answered in 31 ms from the checking machine (threshold 800 ms, uncached)."
 				},
 				{
 					"id": "core-web-vitals",
 					"status": "pass",
-					"value": "LCP 1.7 s · CLS 0.008 · TBT 0 ms · perf 99",
+					"value": "LCP 1.7 s · CLS 0.013 · TBT 0 ms · perf 99",
 					"detail": "Mobile, simulated slow 4G, worst page of 1. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
 				},
 				{
@@ -673,30 +673,32 @@
 				},
 				{
 					"id": "lighthouse-seo",
-					"status": "pass",
-					"value": "100/100",
-					"detail": "Crawlable, indexable, readable on a phone."
+					"status": "na",
+					"value": "69/100",
+					"detail": "Kept out of search on purpose (noindex), which Lighthouse scores down; every other SEO audit passes."
 				}
 			],
 			"lighthouse": {
 				"https://treehouse.demo.root.site/": {
 					"a11yNodes": {},
-					"fetchTime": "2026-12-10T21:04:49.398Z",
+					"fetchTime": "2026-12-10T21:09:19.277Z",
 					"version": "13.7.0",
 					"scores": {
 						"performance": 0.99,
 						"accessibility": 1,
-						"seo": 1
+						"seo": 0.69
 					},
 					"metrics": {
-						"lcp": 1686.7143999999998,
-						"cls": 0.008341146073686754,
+						"lcp": 1677.626,
+						"cls": 0.0132056147766175,
 						"tbt": 0,
-						"fcp": 1686.7143999999998
+						"fcp": 1677.626
 					},
 					"failing": {
 						"accessibility": [],
-						"seo": [],
+						"seo": [
+							"is-crawlable"
+						],
 						"performance": [
 							"first-contentful-paint",
 							"largest-contentful-paint",

@@ -62,7 +62,7 @@ const SITES = [
 		name: 'Treehouse Pediatric Dentistry (demo)',
 		kind: 'practice',
 		origin: 'https://treehouse.demo.root.site',
-		indexable: true,
+		indexable: false,
 		pages: ['/']
 	}
 ];
@@ -633,7 +633,9 @@ async function checkSite(site, lighthouse) {
 					'lighthouse-seo',
 					worst('seo') >= T.seo ? 'pass' : 'fail',
 					`${Math.round(worst('seo') * 100)}/100`,
-					seoFails.length ? `Failing: ${seoFails.join(', ')}` : 'Crawlable, indexable, readable on a phone.'
+					seoFails.length
+						? `Failing: ${seoFails.join(', ')}`
+						: 'Crawlable, indexable, readable on a phone.'
 				)
 			);
 	}

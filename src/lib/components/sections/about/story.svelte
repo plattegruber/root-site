@@ -82,6 +82,14 @@ linen-colored placeholder so the page composition is intact.
 						more thing you have to manage. Small on purpose: one practice, one website, one
 						relationship, one monthly price.
 					</p>
+					<p class="m-0 font-sans text-[17px] leading-[1.65] text-clay">
+						Small doesn’t mean loose. Every site I look after is checked against
+						<a
+							href="/standards"
+							class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
+							>the same written standard</a
+						>, with the results and the date posted where you can read them.
+					</p>
 				</div>
 			</div>
 		</div>

@@ -110,15 +110,44 @@ export const site = {
 	}
 } as const;
 
+/**
+ * The header menu. Kept to the questions a dentist arrives with (what it
+ * looks like, what's included, what it costs, who you are, what you've
+ * written); the wordmark is the way home. Everything else lives in the
+ * footer and in sentences on the pages where it matters, which is also
+ * where assistants pick it up: a link's surrounding copy is what gets
+ * quoted, not a menu word.
+ */
 export const nav = [
-	{ label: 'Home', href: '/', id: 'home' },
 	{ label: 'Demos', href: '/demos', id: 'demos' },
-	{ label: 'About', href: '/about', id: 'about' },
 	{ label: 'What’s included', href: '/whats-included', id: 'included' },
 	{ label: 'Pricing', href: '/pricing', id: 'pricing' },
-	{ label: 'Standards', href: '/standards', id: 'standards' },
-	{ label: 'Free resources', href: '/free-resources', id: 'resources' },
+	{ label: 'About', href: '/about', id: 'about' },
 	{ label: 'Writing', href: '/writing', id: 'writing' }
 ] as const;
 
-export type NavId = (typeof nav)[number]['id'];
+/**
+ * The footer: the header menu again, then the pages a visitor looks for
+ * once they are already interested. Every page links to all of them, so
+ * crawlers see a sitewide link to each without the header carrying it.
+ */
+export const footerNav = [
+	{
+		heading: 'root.',
+		links: [{ label: 'Home', href: '/', id: 'home' }, ...nav]
+	},
+	{
+		heading: 'The fine print',
+		links: [
+			{ label: 'The standard every site is checked against', href: '/standards', id: 'standards' },
+			{ label: 'Free resources', href: '/free-resources', id: 'resources' },
+			{ label: 'Dental Website Review for ChatGPT', href: '/dental-website-review', id: 'review' },
+			{ label: 'Plugin support', href: '/dental-website-review/support', id: 'review-support' },
+			{ label: 'Plugin privacy', href: '/dental-website-review/privacy', id: 'review-privacy' },
+			{ label: 'Plugin terms', href: '/dental-website-review/terms', id: 'review-terms' }
+		]
+	}
+] as const;
+
+/** Any page id the header or footer knows; the header highlights only its own. */
+export type NavId = (typeof nav)[number]['id'] | (typeof footerNav)[number]['links'][number]['id'];

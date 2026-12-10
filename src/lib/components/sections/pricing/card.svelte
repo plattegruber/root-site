@@ -61,7 +61,12 @@ visible above it so the offer reads as an early-customer deal.
 				href="/whats-included"
 				class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
 				>what’s included</a
-			>. Nothing there is an upgrade.
+			>. Nothing there is an upgrade. Every site is held to
+			<a
+				href="/standards"
+				class="text-root underline decoration-root/30 underline-offset-[3px] transition-colors hover:text-root-dark"
+				>a published standard</a
+			>, checked before launch and every month, with the results posted.
 		</p>
 
 		{#if founding.active}

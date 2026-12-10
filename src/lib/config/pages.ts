@@ -19,11 +19,11 @@
  * changed their titles, descriptions, structured data and copy.
  */
 export const staticPages = [
-	{ path: '/', modified: '2026-12-06' },
+	{ path: '/', modified: '2026-12-10' },
 	{ path: '/demos', modified: '2026-12-06' },
-	{ path: '/about', modified: '2026-12-06' },
-	{ path: '/whats-included', modified: '2026-12-06' },
-	{ path: '/pricing', modified: '2026-12-07' },
+	{ path: '/about', modified: '2026-12-10' },
+	{ path: '/whats-included', modified: '2026-12-10' },
+	{ path: '/pricing', modified: '2026-12-10' },
 	{ path: '/standards', modified: '2026-12-10' },
 	{ path: '/free-resources', modified: '2026-12-06' },
 	{ path: '/dental-website-review', modified: '2026-12-06' },

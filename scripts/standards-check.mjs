@@ -254,12 +254,14 @@ async function checkSite(site, lighthouse) {
 	);
 
 	// 5. No accessibility overlay widgets.
+	// Only script sources and inline script text count: the standard's own
+	// page names these vendors in prose.
 	const overlays = [];
+	const overlayRe = /accessibe|userway|audioeye|equalweb|accessiway|acsbapp|enable-accessibility/i;
 	for (const [u, r] of ok) {
-		const m = r.body.match(
-			/accessibe|userway|audioeye|equalweb|accessiway|enable-?accessibility|acsbapp/i
-		);
-		if (m) overlays.push(`${u}: ${m[0]}`);
+		const scripts = r.body.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) ?? [];
+		const hit = scripts.map((t) => t.match(overlayRe)?.[0]).find(Boolean);
+		if (hit) overlays.push(`${u}: ${hit}`);
 	}
 	checks.push(
 		result(
@@ -613,17 +615,27 @@ async function checkSite(site, lighthouse) {
 					: `Every automatable WCAG 2.x A/AA audit passes on ${runs.length} page(s).`
 			)
 		);
-		const seoFails = [...new Set(runs.flatMap(([, r]) => r.failing.seo))];
-		checks.push(
-			result(
-				'lighthouse-seo',
-				worst('seo') >= T.seo ? 'pass' : 'fail',
-				`${Math.round(worst('seo') * 100)}/100`,
-				seoFails.length
-					? `Failing: ${seoFails.join(', ')}`
-					: 'Crawlable, indexable, readable on a phone.'
-			)
+		const seoFails = [...new Set(runs.flatMap(([, r]) => r.failing.seo))].filter(
+			(id) => site.indexable || id !== 'is-crawlable'
 		);
+		if (!site.indexable && seoFails.length === 0)
+			checks.push(
+				result(
+					'lighthouse-seo',
+					'na',
+					`${Math.round(worst('seo') * 100)}/100`,
+					'Kept out of search on purpose (noindex), which Lighthouse scores down; every other SEO audit passes.'
+				)
+			);
+		else
+			checks.push(
+				result(
+					'lighthouse-seo',
+					worst('seo') >= T.seo ? 'pass' : 'fail',
+					`${Math.round(worst('seo') * 100)}/100`,
+					seoFails.length ? `Failing: ${seoFails.join(', ')}` : 'Crawlable, indexable, readable on a phone.'
+				)
+			);
 	}
 
 	return {

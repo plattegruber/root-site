@@ -171,7 +171,7 @@ rankings or a response-time SLA; it describes what gets done.
 							<h3 class="m-0 mb-1.5 font-serif text-[22px] leading-[1.3] font-normal text-ink">
 								{item.term}
 							</h3>
-							<span class="block font-mono text-[13px] leading-[1.5] text-drift">{item.jargon}</span
+							<span class="block font-mono text-[13px] leading-[1.5] text-clay">{item.jargon}</span
 							>
 						</div>
 						<div class="flex max-w-[480px] min-w-[260px] flex-1 flex-col gap-3">

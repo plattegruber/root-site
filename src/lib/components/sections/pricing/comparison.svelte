@@ -304,7 +304,7 @@ Update CHECKED_ON and the cells together, never one without the other.
 		font-size: 0.75rem;
 		letter-spacing: 0.02em;
 		text-transform: uppercase;
-		color: var(--color-root-light);
+		color: var(--color-root);
 	}
 
 	.sources {

@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-10T20:53:22.477Z",
+	"generatedAt": "2026-12-10T21:05:37.038Z",
 	"tool": "scripts/standards-check.mjs",
 	"lighthouseVersion": "13.7.0",
 	"thresholds": {
@@ -30,9 +30,9 @@
 			"checks": [
 				{
 					"id": "pages-reachable",
-					"status": "fail",
-					"value": "5/6",
-					"detail": "https://root.site/standards → 404"
+					"status": "pass",
+					"value": "6/6",
+					"detail": "6 pages returned 200"
 				},
 				{
 					"id": "https",
@@ -67,31 +67,31 @@
 				{
 					"id": "lang",
 					"status": "pass",
-					"value": "5/5",
+					"value": "6/6",
 					"detail": "Every page declares its language."
 				},
 				{
 					"id": "viewport",
 					"status": "pass",
-					"value": "5/5",
+					"value": "6/6",
 					"detail": "Every page sets a mobile viewport."
 				},
 				{
 					"id": "title-description",
 					"status": "pass",
-					"value": "5/5",
+					"value": "6/6",
 					"detail": "Every page has its own title and description."
 				},
 				{
 					"id": "canonical",
 					"status": "pass",
-					"value": "5/5",
+					"value": "6/6",
 					"detail": "Every page names itself as canonical."
 				},
 				{
 					"id": "structured-data",
 					"status": "pass",
-					"value": "5/5",
+					"value": "6/6",
 					"detail": "Valid JSON-LD on every page (AboutPage, Answer, Audience, BreadcrumbList, CollectionPage, ContactPoint, Country, FAQPage, ImageObject, ItemList, ListItem, Offer, Organization, Person, Place, PostalAddress, QuantitativeValue, Question, Service, UnitPriceSpecification, WebPage, WebSite)."
 				},
 				{
@@ -103,13 +103,13 @@
 				{
 					"id": "links",
 					"status": "pass",
-					"value": "40/40",
-					"detail": "All 40 internal links on the checked pages return 200."
+					"value": "41/41",
+					"detail": "All 41 internal links on the checked pages return 200."
 				},
 				{
 					"id": "robots-sitemap",
 					"status": "pass",
-					"value": "44 URLs, 44 dated",
+					"value": "45 URLs, 45 dated",
 					"detail": "robots.txt and sitemap.xml serve; every URL carries a lastmod."
 				},
 				{
@@ -151,20 +151,20 @@
 				{
 					"id": "ttfb",
 					"status": "pass",
-					"value": "26 ms",
-					"detail": "Home page HTML answered in 26 ms from the checking machine (threshold 800 ms, uncached)."
+					"value": "25 ms",
+					"detail": "Home page HTML answered in 25 ms from the checking machine (threshold 800 ms, uncached)."
 				},
 				{
 					"id": "core-web-vitals",
 					"status": "pass",
-					"value": "LCP 0.9 s · CLS 0.006 · TBT 29 ms · perf 100",
-					"detail": "Mobile, simulated slow 4G, worst page of 2. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
+					"value": "LCP 0.9 s · CLS 0.035 · TBT 56 ms · perf 100",
+					"detail": "Mobile, simulated slow 4G, worst page of 5. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
 				},
 				{
 					"id": "accessibility-audit",
-					"status": "fail",
-					"value": "95/100",
-					"detail": "Failing audits: color-contrast"
+					"status": "pass",
+					"value": "100/100",
+					"detail": "Every automatable WCAG 2.x A/AA audit passes on 5 page(s)."
 				},
 				{
 					"id": "lighthouse-seo",
@@ -175,32 +175,22 @@
 			],
 			"lighthouse": {
 				"https://root.site/": {
-					"a11yNodes": {
-						"color-contrast": [
-							"div.reveal > div.grid > div.flex > span.text-[12px]",
-							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
-							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
-							"footer.border-t > div.mx-auto > nav.flex > a.font-sans",
-							"footer.border-t > div.mx-auto > nav.flex > a.font-sans"
-						]
-					},
-					"fetchTime": "2026-12-10T20:53:26.382Z",
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:05:45.412Z",
 					"version": "13.7.0",
 					"scores": {
 						"performance": 1,
-						"accessibility": 0.96,
+						"accessibility": 1,
 						"seo": 1
 					},
 					"metrics": {
-						"lcp": 938.4110000000001,
-						"cls": 0.0004898166035874178,
-						"tbt": 27,
-						"fcp": 938.4110000000001
+						"lcp": 937.562,
+						"cls": 0.0004893711341494755,
+						"tbt": 55.5,
+						"fcp": 937.562
 					},
 					"failing": {
-						"accessibility": [
-							"color-contrast"
-						],
+						"accessibility": [],
 						"seo": [],
 						"performance": [
 							"cache-insight",
@@ -215,32 +205,109 @@
 					}
 				},
 				"https://root.site/pricing": {
-					"a11yNodes": {
-						"color-contrast": [
-							"main#main > section#price > div.mx-auto > h2.mt-0",
-							"div.pricing-grid > div > div.flex > span.font-mono",
-							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]",
-							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]",
-							"div.pricing-grid > ul.m-0 > li.flex > span.w-[18px]"
-						]
-					},
-					"fetchTime": "2026-12-10T20:53:32.944Z",
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:05:52.157Z",
 					"version": "13.7.0",
 					"scores": {
 						"performance": 1,
-						"accessibility": 0.95,
+						"accessibility": 1,
 						"seo": 1
 					},
 					"metrics": {
-						"lcp": 935.2737999999999,
-						"cls": 0.006150256436486452,
-						"tbt": 29,
-						"fcp": 935.2737999999999
+						"lcp": 931.3866,
+						"cls": 0.006937181166168161,
+						"tbt": 33,
+						"fcp": 931.3866
 					},
 					"failing": {
-						"accessibility": [
-							"color-contrast"
-						],
+						"accessibility": [],
+						"seo": [],
+						"performance": [
+							"cache-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"interactive",
+							"max-potential-fid",
+							"unused-javascript"
+						]
+					}
+				},
+				"https://root.site/whats-included": {
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:05:58.245Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 1,
+						"accessibility": 1,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 932.3886,
+						"cls": 0.0261083509853603,
+						"tbt": 28,
+						"fcp": 932.3886
+					},
+					"failing": {
+						"accessibility": [],
+						"seo": [],
+						"performance": [
+							"cache-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"interactive",
+							"max-potential-fid",
+							"unused-javascript"
+						]
+					}
+				},
+				"https://root.site/standards": {
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:06:04.352Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 1,
+						"accessibility": 1,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 930.6654000000001,
+						"cls": 0.0001422245727997811,
+						"tbt": 33,
+						"fcp": 930.6654000000001
+					},
+					"failing": {
+						"accessibility": [],
+						"seo": [],
+						"performance": [
+							"cache-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"interactive",
+							"max-potential-fid",
+							"unused-javascript"
+						]
+					}
+				},
+				"https://root.site/writing/dental-website-accessibility-checklist": {
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:06:10.481Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 1,
+						"accessibility": 1,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 930.4915999999998,
+						"cls": 0.03458894920610277,
+						"tbt": 30,
+						"fcp": 930.4915999999998
+					},
+					"failing": {
+						"accessibility": [],
 						"seo": [],
 						"performance": [
 							"cache-insight",
@@ -284,15 +351,15 @@
 				},
 				{
 					"id": "hsts",
-					"status": "fail",
-					"value": "absent",
-					"detail": "Strict-Transport-Security missing or under one year."
+					"status": "pass",
+					"value": "max-age=31536000; includeSubDomains; preload",
+					"detail": "max-age 31536000 (≥ 31536000)"
 				},
 				{
 					"id": "security-headers",
-					"status": "fail",
-					"value": "0/4",
-					"detail": "Missing: X-Content-Type-Options, Frame protection, Referrer-Policy, Permissions-Policy"
+					"status": "pass",
+					"value": "4/4",
+					"detail": "nosniff, frame protection, Referrer-Policy and Permissions-Policy present."
 				},
 				{
 					"id": "no-cms",
@@ -332,9 +399,9 @@
 				},
 				{
 					"id": "structured-data",
-					"status": "fail",
-					"value": "0/6",
-					"detail": "no JSON-LD: https://stillwater.demo.root.site/, https://stillwater.demo.root.site/your-first-visit, https://stillwater.demo.root.site/what-we-do, https://stillwater.demo.root.site/our-story, https://stillwater.demo.root.site/questions, https://stillwater.demo.root.site/book; no Dentist/LocalBusiness node"
+					"status": "pass",
+					"value": "6/6",
+					"detail": "Valid JSON-LD on every page (Dentist, OpeningHoursSpecification, PostalAddress)."
 				},
 				{
 					"id": "img-alt",
@@ -368,9 +435,9 @@
 				},
 				{
 					"id": "phone-first-view",
-					"status": "fail",
-					"value": "no tel: link in header",
-					"detail": "No tel: link found in the header."
+					"status": "pass",
+					"value": "tap-to-call in header",
+					"detail": "A tap-to-call phone number is in the header, before any scrolling."
 				},
 				{
 					"id": "insurance-findable",
@@ -393,29 +460,61 @@
 				{
 					"id": "ttfb",
 					"status": "pass",
-					"value": "22 ms",
-					"detail": "Home page HTML answered in 22 ms from the checking machine (threshold 800 ms, uncached)."
+					"value": "26 ms",
+					"detail": "Home page HTML answered in 26 ms from the checking machine (threshold 800 ms, uncached)."
 				},
 				{
 					"id": "core-web-vitals",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "pass",
+					"value": "LCP 1.8 s · CLS 0.000 · TBT 0 ms · perf 98",
+					"detail": "Mobile, simulated slow 4G, worst page of 1. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
 				},
 				{
 					"id": "accessibility-audit",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "pass",
+					"value": "100/100",
+					"detail": "Every automatable WCAG 2.x A/AA audit passes on 1 page(s)."
 				},
 				{
 					"id": "lighthouse-seo",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "na",
+					"value": "69/100",
+					"detail": "Kept out of search on purpose (noindex), which Lighthouse scores down; every other SEO audit passes."
 				}
 			],
-			"lighthouse": {}
+			"lighthouse": {
+				"https://stillwater.demo.root.site/": {
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:04:40.247Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 0.98,
+						"accessibility": 1,
+						"seo": 0.69
+					},
+					"metrics": {
+						"lcp": 1846.7702000000004,
+						"cls": 0,
+						"tbt": 0,
+						"fcp": 1846.7702000000004
+					},
+					"failing": {
+						"accessibility": [],
+						"seo": [
+							"is-crawlable"
+						],
+						"performance": [
+							"first-contentful-paint",
+							"largest-contentful-paint",
+							"cache-insight",
+							"image-delivery-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight"
+						]
+					}
+				}
+			}
 		},
 		{
 			"id": "treehouse",
@@ -448,15 +547,15 @@
 				},
 				{
 					"id": "hsts",
-					"status": "fail",
-					"value": "absent",
-					"detail": "Strict-Transport-Security missing or under one year."
+					"status": "pass",
+					"value": "max-age=31536000; includeSubDomains; preload",
+					"detail": "max-age 31536000 (≥ 31536000)"
 				},
 				{
 					"id": "security-headers",
-					"status": "fail",
-					"value": "0/4",
-					"detail": "Missing: X-Content-Type-Options, Frame protection, Referrer-Policy, Permissions-Policy"
+					"status": "pass",
+					"value": "4/4",
+					"detail": "nosniff, frame protection, Referrer-Policy and Permissions-Policy present."
 				},
 				{
 					"id": "no-cms",
@@ -514,9 +613,9 @@
 				},
 				{
 					"id": "robots-sitemap",
-					"status": "fail",
-					"value": "8 URLs, 0 dated",
-					"detail": "robots 200, sitemap 200, 8 URLs, 0 with lastmod."
+					"status": "pass",
+					"value": "8 URLs, 8 dated",
+					"detail": "robots.txt and sitemap.xml serve; every URL carries a lastmod."
 				},
 				{
 					"id": "llms-txt",
@@ -538,9 +637,9 @@
 				},
 				{
 					"id": "insurance-findable",
-					"status": "fail",
-					"value": "not found",
-					"detail": "The word \"insurance\" does not appear on the home page."
+					"status": "pass",
+					"value": "found",
+					"detail": "Insurance is named on the home page or in its navigation."
 				},
 				{
 					"id": "booking-visible",
@@ -557,29 +656,60 @@
 				{
 					"id": "ttfb",
 					"status": "pass",
-					"value": "26 ms",
-					"detail": "Home page HTML answered in 26 ms from the checking machine (threshold 800 ms, uncached)."
+					"value": "37 ms",
+					"detail": "Home page HTML answered in 37 ms from the checking machine (threshold 800 ms, uncached)."
 				},
 				{
 					"id": "core-web-vitals",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "pass",
+					"value": "LCP 1.7 s · CLS 0.008 · TBT 0 ms · perf 99",
+					"detail": "Mobile, simulated slow 4G, worst page of 1. Thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, performance ≥ 90."
 				},
 				{
 					"id": "accessibility-audit",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "pass",
+					"value": "100/100",
+					"detail": "Every automatable WCAG 2.x A/AA audit passes on 1 page(s)."
 				},
 				{
 					"id": "lighthouse-seo",
-					"status": "not_measured",
-					"value": "—",
-					"detail": "Lighthouse not run (--no-lighthouse or Chrome unavailable)"
+					"status": "pass",
+					"value": "100/100",
+					"detail": "Crawlable, indexable, readable on a phone."
 				}
 			],
-			"lighthouse": {}
+			"lighthouse": {
+				"https://treehouse.demo.root.site/": {
+					"a11yNodes": {},
+					"fetchTime": "2026-12-10T21:04:49.398Z",
+					"version": "13.7.0",
+					"scores": {
+						"performance": 0.99,
+						"accessibility": 1,
+						"seo": 1
+					},
+					"metrics": {
+						"lcp": 1686.7143999999998,
+						"cls": 0.008341146073686754,
+						"tbt": 0,
+						"fcp": 1686.7143999999998
+					},
+					"failing": {
+						"accessibility": [],
+						"seo": [],
+						"performance": [
+							"first-contentful-paint",
+							"largest-contentful-paint",
+							"cache-insight",
+							"image-delivery-insight",
+							"legacy-javascript-insight",
+							"network-dependency-tree-insight",
+							"render-blocking-insight",
+							"unsized-images"
+						]
+					}
+				}
+			}
 		}
 	]
 }

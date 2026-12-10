@@ -24,13 +24,18 @@ into a single horizontal row above the content.
 	{#if icon}
 		<Icon name={icon} class="text-[19px] leading-none text-root-light" />
 	{:else if number}
-		<span class="text-[13px] tracking-[0.04em] text-root-light">{number}</span>
+		<span class={cn('text-[13px] tracking-[0.04em]', dark ? 'text-root-light' : 'text-root')}
+			>{number}</span
+		>
 	{/if}
 
 	<span class={cn('h-px w-7 max-md:max-w-10 max-md:flex-1', dark ? 'bg-cream/[0.18]' : 'bg-stone')}
 	></span>
 
 	{#if label}
-		<span class="text-[12px] leading-[1.4] tracking-[0.02em] text-drift">{label}</span>
+		<span
+			class={cn('text-[12px] leading-[1.4] tracking-[0.02em]', dark ? 'text-drift' : 'text-clay')}
+			>{label}</span
+		>
 	{/if}
 </div>
